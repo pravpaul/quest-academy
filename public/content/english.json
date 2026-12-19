@@ -1,0 +1,1337 @@
+{
+ "game": "english",
+ "title": "Word Quest",
+ "contentVersion": 1,
+ "_note": "Question ids are permanent: never reuse or renumber an id. To retire a question add \"retired\": true instead of deleting it.",
+ "topics": {
+  "spelling": "Spelling",
+  "tense": "Tenses",
+  "sva": "Subject–verb agreement",
+  "article": "Articles",
+  "prep": "Prepositions",
+  "punct": "Punctuation & capitals",
+  "order": "Sentence building",
+  "adj": "Comparisons",
+  "pron": "Pronouns"
+ },
+ "items": [
+  {
+   "id": "t1",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 1,
+   "q": "She ___ to school every day.",
+   "o": [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   "a": 1,
+   "tip": "In the simple present, he/she/it takes -s or -es: she goes."
+  },
+  {
+   "id": "t2",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 1,
+   "q": "Yesterday we ___ a film at home.",
+   "o": [
+    "watch",
+    "watched",
+    "are watching",
+    "have watched"
+   ],
+   "a": 1,
+   "tip": "'Yesterday' is finished time, so use the simple past."
+  },
+  {
+   "id": "t3",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 1,
+   "q": "Look! The baby ___.",
+   "o": [
+    "sleeps",
+    "is sleeping",
+    "slept",
+    "sleep"
+   ],
+   "a": 1,
+   "tip": "'Look!' means it is happening right now: present continuous (is + -ing)."
+  },
+  {
+   "id": "t4",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 1,
+   "q": "Water ___ at 100 degrees Celsius.",
+   "o": [
+    "boil",
+    "boils",
+    "is boiling",
+    "boiled"
+   ],
+   "a": 1,
+   "tip": "Facts that are always true use the simple present."
+  },
+  {
+   "id": "t5",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 1,
+   "q": "Tomorrow I ___ my cousins.",
+   "o": [
+    "visit",
+    "visited",
+    "will visit",
+    "have visited"
+   ],
+   "a": 2,
+   "tip": "'Tomorrow' is the future: will + verb."
+  },
+  {
+   "id": "t6",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 2,
+   "q": "I ___ my homework already.",
+   "o": [
+    "finished",
+    "have finished",
+    "finish",
+    "am finishing"
+   ],
+   "a": 1,
+   "tip": "'Already' usually goes with the present perfect: have/has + past participle."
+  },
+  {
+   "id": "t7",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 2,
+   "q": "They ___ cricket when it started to rain.",
+   "o": [
+    "played",
+    "were playing",
+    "are playing",
+    "play"
+   ],
+   "a": 1,
+   "tip": "An action in progress in the past that was interrupted: past continuous (was/were + -ing)."
+  },
+  {
+   "id": "t8",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 2,
+   "q": "My grandmother ___ in Chennai since 1990.",
+   "o": [
+    "lives",
+    "is living",
+    "has lived",
+    "lived"
+   ],
+   "a": 2,
+   "tip": "'Since' + a starting point goes with the present perfect."
+  },
+  {
+   "id": "t9",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 2,
+   "q": "He ___ his keys, so he can't open the door.",
+   "o": [
+    "lost",
+    "has lost",
+    "loses",
+    "had lose"
+   ],
+   "a": 1,
+   "tip": "The result matters now (he can't open the door): present perfect."
+  },
+  {
+   "id": "t10",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 2,
+   "q": "While I ___ dinner, the lights went out.",
+   "o": [
+    "cooked",
+    "was cooking",
+    "am cooking",
+    "cook"
+   ],
+   "a": 1,
+   "tip": "'While' + an action in progress in the past: past continuous."
+  },
+  {
+   "id": "t11",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 3,
+   "q": "By the time we reached the station, the train ___.",
+   "o": [
+    "left",
+    "had left",
+    "has left",
+    "leaves"
+   ],
+   "a": 1,
+   "tip": "The earlier of two past actions takes the past perfect: had + past participle."
+  },
+  {
+   "id": "t12",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 3,
+   "q": "If it rains tomorrow, we ___ indoors.",
+   "o": [
+    "stay",
+    "will stay",
+    "stayed",
+    "would stay"
+   ],
+   "a": 1,
+   "tip": "If + present tense, then will + verb."
+  },
+  {
+   "id": "t13",
+   "type": "mcq",
+   "topic": "tense",
+   "lvl": 3,
+   "q": "She ___ the piano for two hours before her teacher arrived.",
+   "o": [
+    "had been practising",
+    "has practised",
+    "practises",
+    "is practising"
+   ],
+   "a": 0,
+   "tip": "An action that went on up to a moment in the past: past perfect continuous (had been + -ing)."
+  },
+  {
+   "id": "s1",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 1,
+   "q": "The dogs ___ loudly at night.",
+   "o": [
+    "bark",
+    "barks"
+   ],
+   "a": 0,
+   "tip": "Plural subject (dogs) → verb without -s."
+  },
+  {
+   "id": "s2",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 1,
+   "q": "My brother and I ___ going to the park.",
+   "o": [
+    "am",
+    "is",
+    "are"
+   ],
+   "a": 2,
+   "tip": "Two subjects joined by 'and' are plural → are."
+  },
+  {
+   "id": "s3",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 1,
+   "q": "There ___ many birds in the garden.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 1,
+   "tip": "'Many birds' is plural → are."
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 2,
+   "q": "Each of the students ___ a book.",
+   "o": [
+    "have",
+    "has"
+   ],
+   "a": 1,
+   "tip": "'Each' is singular → has."
+  },
+  {
+   "id": "s5",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 2,
+   "q": "The box of chocolates ___ on the table.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "tip": "The subject is 'box', not 'chocolates' → is."
+  },
+  {
+   "id": "s6",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 2,
+   "q": "Mathematics ___ my favourite subject.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "tip": "School subjects like mathematics and physics are singular."
+  },
+  {
+   "id": "s7",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 2,
+   "q": "Everybody ___ to win the prize.",
+   "o": [
+    "want",
+    "wants"
+   ],
+   "a": 1,
+   "tip": "'Everybody' and 'everyone' are singular."
+  },
+  {
+   "id": "s8",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 2,
+   "q": "One of my friends ___ a pet rabbit.",
+   "o": [
+    "have",
+    "has"
+   ],
+   "a": 1,
+   "tip": "The subject is 'one' → singular."
+  },
+  {
+   "id": "s9",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 3,
+   "q": "Neither Riya nor her friends ___ coming.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 1,
+   "tip": "With neither…nor, the verb agrees with the nearer subject (friends → are)."
+  },
+  {
+   "id": "s10",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 3,
+   "q": "The teacher, along with her students, ___ planting trees.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "tip": "'Along with' does not change the subject: the teacher → is."
+  },
+  {
+   "id": "s11",
+   "type": "mcq",
+   "topic": "sva",
+   "lvl": 3,
+   "q": "The news ___ very exciting today.",
+   "o": [
+    "is",
+    "are"
+   ],
+   "a": 0,
+   "tip": "'News' is uncountable and takes a singular verb."
+  },
+  {
+   "id": "a1",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 1,
+   "q": "I saw ___ elephant at the zoo.",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 1,
+   "tip": "Use 'an' before a vowel sound."
+  },
+  {
+   "id": "a2",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 1,
+   "q": "He wants to be ___ engineer.",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 1,
+   "tip": "'Engineer' starts with a vowel sound → an."
+  },
+  {
+   "id": "a3",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 1,
+   "q": "___ sun rises in the east.",
+   "o": [
+    "A",
+    "An",
+    "The"
+   ],
+   "a": 2,
+   "tip": "There is only one sun → the."
+  },
+  {
+   "id": "a4",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 1,
+   "q": "This is ___ best day of my life!",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 2,
+   "tip": "Superlatives (best, tallest) take 'the'."
+  },
+  {
+   "id": "a5",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 2,
+   "q": "She is ___ honest girl.",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 1,
+   "tip": "In 'honest' the h is silent, so it starts with a vowel sound → an."
+  },
+  {
+   "id": "a6",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 2,
+   "q": "My uncle is ___ university professor.",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 0,
+   "tip": "'University' starts with a 'yoo' sound, so use 'a'."
+  },
+  {
+   "id": "a7",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 2,
+   "q": "We waited for ___ hour.",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 1,
+   "tip": "'Hour' starts with a vowel sound (silent h) → an."
+  },
+  {
+   "id": "a8",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 2,
+   "q": "___ Ganga is a holy river.",
+   "o": [
+    "A",
+    "An",
+    "The"
+   ],
+   "a": 2,
+   "tip": "Use 'the' before the names of rivers."
+  },
+  {
+   "id": "a9",
+   "type": "mcq",
+   "topic": "article",
+   "lvl": 3,
+   "q": "Can you play ___ guitar?",
+   "o": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": 2,
+   "tip": "Use 'the' before musical instruments: play the guitar."
+  },
+  {
+   "id": "p1",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 1,
+   "q": "The cat is hiding ___ the bed.",
+   "o": [
+    "under",
+    "on",
+    "at",
+    "of"
+   ],
+   "a": 0
+  },
+  {
+   "id": "p2",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 1,
+   "q": "My birthday is ___ March.",
+   "o": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 0,
+   "tip": "Use 'in' for months and years."
+  },
+  {
+   "id": "p3",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 1,
+   "q": "We will meet ___ Monday.",
+   "o": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 1,
+   "tip": "Use 'on' for days and dates."
+  },
+  {
+   "id": "p4",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 1,
+   "q": "The film starts ___ 6 o'clock.",
+   "o": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 2,
+   "tip": "Use 'at' for exact times."
+  },
+  {
+   "id": "p5",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 2,
+   "q": "She is good ___ drawing.",
+   "o": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "a": 1,
+   "tip": "We say 'good at' something."
+  },
+  {
+   "id": "p6",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 2,
+   "q": "He shared the sweets ___ his two sisters.",
+   "o": [
+    "among",
+    "between"
+   ],
+   "a": 1,
+   "tip": "'Between' for two people; 'among' for more than two."
+  },
+  {
+   "id": "p7",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 2,
+   "q": "I have been waiting ___ two hours.",
+   "o": [
+    "since",
+    "for"
+   ],
+   "a": 1,
+   "tip": "'For' + a length of time; 'since' + a starting point."
+  },
+  {
+   "id": "p8",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 2,
+   "q": "She is afraid ___ spiders.",
+   "o": [
+    "from",
+    "of",
+    "with",
+    "by"
+   ],
+   "a": 1,
+   "tip": "We say 'afraid of'."
+  },
+  {
+   "id": "p9",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 2,
+   "q": "He has been ill ___ last Friday.",
+   "o": [
+    "for",
+    "since",
+    "from"
+   ],
+   "a": 1,
+   "tip": "'Last Friday' is a starting point → since."
+  },
+  {
+   "id": "p10",
+   "type": "mcq",
+   "topic": "prep",
+   "lvl": 3,
+   "q": "The boy jumped ___ the pool.",
+   "o": [
+    "in",
+    "into"
+   ],
+   "a": 1,
+   "tip": "'Into' shows movement from outside to inside."
+  },
+  {
+   "id": "u1",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 1,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "where are you going?",
+    "Where are you going?",
+    "Where are you going.",
+    "where are you going."
+   ],
+   "a": 1,
+   "tip": "Start with a capital letter. A question ends with a question mark."
+  },
+  {
+   "id": "u2",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 1,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "Riya's bag is red.",
+    "Riyas bag is red.",
+    "Riyas' bag is red.",
+    "Riya's bag is red"
+   ],
+   "a": 0,
+   "tip": "Use an apostrophe + s to show something belongs to someone."
+  },
+  {
+   "id": "u3",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 1,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "I bought apples, bananas and mangoes.",
+    "I bought apples bananas and mangoes.",
+    "I bought, apples, bananas and mangoes.",
+    "I bought apples, bananas, and, mangoes."
+   ],
+   "a": 0,
+   "tip": "Separate the items in a list with commas."
+  },
+  {
+   "id": "u4",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 1,
+   "q": "Which sentence is written correctly?",
+   "o": [
+    "We visited Delhi, Agra and Jaipur last summer.",
+    "we visited delhi, agra and jaipur last summer.",
+    "We visited delhi, agra and jaipur last summer.",
+    "We visited Delhi Agra and Jaipur last summer"
+   ],
+   "a": 0,
+   "tip": "Names of places always begin with capital letters."
+  },
+  {
+   "id": "u5",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 2,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "Its raining today.",
+    "It's raining today.",
+    "Its' raining today.",
+    "It,s raining today."
+   ],
+   "a": 1,
+   "tip": "It's = it is. 'Its' with no apostrophe means 'belonging to it'."
+  },
+  {
+   "id": "u6",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 2,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "What a beautiful day!",
+    "What a beautiful day?",
+    "what a beautiful day!",
+    "What a beautiful day,"
+   ],
+   "a": 0,
+   "tip": "An exclamation ends with an exclamation mark."
+  },
+  {
+   "id": "u7",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 2,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "However, the match was cancelled.",
+    "However the match was cancelled.",
+    "However; the match was cancelled.",
+    "however, the match was cancelled."
+   ],
+   "a": 0,
+   "tip": "Put a comma after 'However' at the start of a sentence."
+  },
+  {
+   "id": "u8",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 3,
+   "q": "Which sentence is punctuated correctly?",
+   "o": [
+    "\"Come here,\" said Mother.",
+    "\"Come here\" said Mother.",
+    "Come here, said Mother.",
+    "\"Come here,\" Said Mother."
+   ],
+   "a": 0,
+   "tip": "Spoken words go inside quotation marks, with a comma before the closing mark."
+  },
+  {
+   "id": "u9",
+   "type": "mcq",
+   "topic": "punct",
+   "lvl": 3,
+   "q": "The hostel belongs to many girls. Which is correct?",
+   "o": [
+    "The girls' hostel is near the gate.",
+    "The girl's hostel is near the gate.",
+    "The girls hostel is near the gate.",
+    "The girls's hostel is near the gate."
+   ],
+   "a": 0,
+   "tip": "For a plural noun ending in s, add only an apostrophe: girls'."
+  },
+  {
+   "id": "e1",
+   "type": "spot",
+   "topic": "sva",
+   "lvl": 1,
+   "parts": [
+    "She don't",
+    "like",
+    "spicy food."
+   ],
+   "a": 0,
+   "fix": "She doesn't like spicy food.",
+   "tip": "She/he/it → doesn't."
+  },
+  {
+   "id": "e2",
+   "type": "spot",
+   "topic": "tense",
+   "lvl": 1,
+   "parts": [
+    "Yesterday",
+    "I go",
+    "to the market."
+   ],
+   "a": 1,
+   "fix": "Yesterday I went to the market.",
+   "tip": "'Yesterday' needs the simple past: went."
+  },
+  {
+   "id": "e3",
+   "type": "spot",
+   "topic": "sva",
+   "lvl": 1,
+   "parts": [
+    "The children",
+    "was playing",
+    "in the park."
+   ],
+   "a": 1,
+   "fix": "The children were playing in the park.",
+   "tip": "'Children' is plural → were."
+  },
+  {
+   "id": "e4",
+   "type": "spot",
+   "topic": "sva",
+   "lvl": 1,
+   "parts": [
+    "The sun",
+    "rise",
+    "in the east."
+   ],
+   "a": 1,
+   "fix": "The sun rises in the east.",
+   "tip": "'The sun' is singular → rises."
+  },
+  {
+   "id": "e5",
+   "type": "spot",
+   "topic": "article",
+   "lvl": 2,
+   "parts": [
+    "He is",
+    "a honest",
+    "man."
+   ],
+   "a": 1,
+   "fix": "He is an honest man.",
+   "tip": "Silent h → vowel sound → an."
+  },
+  {
+   "id": "e6",
+   "type": "spot",
+   "topic": "adj",
+   "lvl": 2,
+   "parts": [
+    "She is",
+    "more taller",
+    "than her sister."
+   ],
+   "a": 1,
+   "fix": "She is taller than her sister.",
+   "tip": "Never use 'more' with an -er word."
+  },
+  {
+   "id": "e7",
+   "type": "spot",
+   "topic": "sva",
+   "lvl": 2,
+   "parts": [
+    "Each of the boys",
+    "have",
+    "a bicycle."
+   ],
+   "a": 1,
+   "fix": "Each of the boys has a bicycle.",
+   "tip": "'Each' is singular → has."
+  },
+  {
+   "id": "e8",
+   "type": "spot",
+   "topic": "tense",
+   "lvl": 2,
+   "parts": [
+    "He",
+    "did not went",
+    "to school today."
+   ],
+   "a": 1,
+   "fix": "He did not go to school today.",
+   "tip": "After did / did not, use the base form: go."
+  },
+  {
+   "id": "e9",
+   "type": "spot",
+   "topic": "prep",
+   "lvl": 2,
+   "parts": [
+    "She is good",
+    "in",
+    "singing."
+   ],
+   "a": 1,
+   "fix": "She is good at singing.",
+   "tip": "We say 'good at'."
+  },
+  {
+   "id": "e10",
+   "type": "spot",
+   "topic": "adj",
+   "lvl": 2,
+   "parts": [
+    "This is",
+    "the most tallest",
+    "building in the city."
+   ],
+   "a": 1,
+   "fix": "This is the tallest building in the city.",
+   "tip": "Never use 'most' with an -est word."
+  },
+  {
+   "id": "e11",
+   "type": "spot",
+   "topic": "pron",
+   "lvl": 2,
+   "parts": [
+    "Rahul and me",
+    "went",
+    "to the library."
+   ],
+   "a": 0,
+   "fix": "Rahul and I went to the library.",
+   "tip": "Use 'I' in the subject. Test it: 'me went' sounds wrong, 'I went' is right."
+  },
+  {
+   "id": "e12",
+   "type": "spot",
+   "topic": "tense",
+   "lvl": 3,
+   "parts": [
+    "I have seen",
+    "him",
+    "yesterday."
+   ],
+   "a": 0,
+   "fix": "I saw him yesterday.",
+   "tip": "Don't use the present perfect with a finished time like 'yesterday'."
+  },
+  {
+   "id": "e13",
+   "type": "spot",
+   "topic": "tense",
+   "lvl": 3,
+   "parts": [
+    "My father",
+    "is working",
+    "in this company since 2010."
+   ],
+   "a": 1,
+   "fix": "My father has been working in this company since 2010.",
+   "tip": "'Since 2010' → present perfect continuous: has been working."
+  },
+  {
+   "id": "e14",
+   "type": "spot",
+   "topic": "prep",
+   "lvl": 3,
+   "parts": [
+    "We discussed",
+    "about",
+    "the problem."
+   ],
+   "a": 1,
+   "fix": "We discussed the problem.",
+   "tip": "'Discuss' needs no preposition."
+  },
+  {
+   "id": "e15",
+   "type": "spot",
+   "topic": "pron",
+   "lvl": 3,
+   "parts": [
+    "Between you and I,",
+    "this cake",
+    "is delicious."
+   ],
+   "a": 0,
+   "fix": "Between you and me, this cake is delicious.",
+   "tip": "After a preposition (between), use 'me', not 'I'."
+  },
+  {
+   "id": "j1",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 1,
+   "w": [
+    "The",
+    "cat",
+    "is",
+    "sleeping",
+    "on",
+    "the",
+    "sofa."
+   ]
+  },
+  {
+   "id": "j2",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 1,
+   "w": [
+    "My",
+    "mother",
+    "cooks",
+    "delicious",
+    "food."
+   ]
+  },
+  {
+   "id": "j3",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 1,
+   "w": [
+    "We",
+    "went",
+    "to",
+    "the",
+    "beach",
+    "last",
+    "Sunday."
+   ],
+   "alt": [
+    "Last Sunday we went to the beach."
+   ]
+  },
+  {
+   "id": "j4",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 1,
+   "w": [
+    "Please",
+    "close",
+    "the",
+    "door",
+    "quietly."
+   ],
+   "alt": [
+    "Please quietly close the door."
+   ]
+  },
+  {
+   "id": "j5",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 2,
+   "w": [
+    "Did",
+    "you",
+    "finish",
+    "your",
+    "homework?"
+   ],
+   "tip": "A question with 'did' starts with Did + subject + base verb."
+  },
+  {
+   "id": "j6",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 2,
+   "w": [
+    "The",
+    "children",
+    "were",
+    "playing",
+    "in",
+    "the",
+    "garden."
+   ]
+  },
+  {
+   "id": "j7",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 2,
+   "w": [
+    "The",
+    "old",
+    "man",
+    "walked",
+    "slowly",
+    "across",
+    "the",
+    "road."
+   ],
+   "alt": [
+    "The old man slowly walked across the road."
+   ]
+  },
+  {
+   "id": "j8",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 3,
+   "w": [
+    "She",
+    "has",
+    "been",
+    "learning",
+    "the",
+    "piano",
+    "for",
+    "two",
+    "years."
+   ]
+  },
+  {
+   "id": "j9",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 3,
+   "w": [
+    "Although",
+    "it",
+    "was",
+    "raining,",
+    "we",
+    "went",
+    "for",
+    "a",
+    "walk."
+   ]
+  },
+  {
+   "id": "j10",
+   "type": "jumble",
+   "topic": "order",
+   "lvl": 3,
+   "w": [
+    "If",
+    "you",
+    "study",
+    "hard,",
+    "you",
+    "will",
+    "pass",
+    "the",
+    "exam."
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "friend",
+   "s": "My best friend lives next door."
+  },
+  {
+   "id": "w2",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "because",
+   "s": "I stayed home because it was raining."
+  },
+  {
+   "id": "w3",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "beautiful",
+   "s": "The sunset was beautiful."
+  },
+  {
+   "id": "w4",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "Wednesday",
+   "s": "We have art class on Wednesday."
+  },
+  {
+   "id": "w5",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "library",
+   "s": "I borrowed a book from the library."
+  },
+  {
+   "id": "w6",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "tomorrow",
+   "s": "See you tomorrow!"
+  },
+  {
+   "id": "w7",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "colour",
+   "s": "Blue is my favourite colour."
+  },
+  {
+   "id": "w8",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "believe",
+   "s": "I believe you can do it."
+  },
+  {
+   "id": "w9",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "island",
+   "s": "They sailed to a small island."
+  },
+  {
+   "id": "w10",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 1,
+   "w": "science",
+   "s": "Science is a fun subject."
+  },
+  {
+   "id": "w11",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "necessary",
+   "s": "It is necessary to wear a helmet."
+  },
+  {
+   "id": "w12",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "separate",
+   "s": "Keep the red and blue pens separate."
+  },
+  {
+   "id": "w13",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "February",
+   "s": "February is the shortest month."
+  },
+  {
+   "id": "w14",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "receive",
+   "s": "Did you receive my letter?"
+  },
+  {
+   "id": "w15",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "neighbour",
+   "s": "Our neighbour has a big dog."
+  },
+  {
+   "id": "w16",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "favourite",
+   "s": "Mango is my favourite fruit."
+  },
+  {
+   "id": "w17",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "height",
+   "s": "What is the height of that tower?"
+  },
+  {
+   "id": "w18",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "business",
+   "s": "My aunt runs a small business."
+  },
+  {
+   "id": "w19",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 2,
+   "w": "environment",
+   "s": "We must protect the environment."
+  },
+  {
+   "id": "w20",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "embarrass",
+   "s": "Please don't embarrass me in front of my friends."
+  },
+  {
+   "id": "w21",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "rhythm",
+   "s": "Clap to the rhythm of the song."
+  },
+  {
+   "id": "w22",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "conscience",
+   "s": "Her conscience told her to tell the truth."
+  },
+  {
+   "id": "w23",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "mischievous",
+   "s": "The mischievous monkey stole a banana."
+  },
+  {
+   "id": "w24",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "definitely",
+   "s": "I will definitely come to your party."
+  },
+  {
+   "id": "w25",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "occurred",
+   "s": "The accident occurred at noon."
+  },
+  {
+   "id": "w26",
+   "type": "spell",
+   "topic": "spelling",
+   "lvl": 3,
+   "w": "privilege",
+   "s": "It is a privilege to meet you."
+  }
+ ]
+}

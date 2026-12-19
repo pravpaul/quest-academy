@@ -1,0 +1,1121 @@
+{
+ "game": "maths",
+ "title": "Ratio Rush",
+ "contentVersion": 1,
+ "_note": "Question ids are permanent: never reuse or renumber an id. To retire a question add \"retired\": true instead of deleting it.",
+ "topics": {
+  "write": "Writing ratios",
+  "units": "Same units first",
+  "simplest": "Simplest form",
+  "equiv": "Equal & comparing ratios",
+  "share": "Sharing in a ratio",
+  "prop": "Is it a proportion?",
+  "missing": "Missing term",
+  "unitary": "Unitary method",
+  "cont": "Continued & mean proportional"
+ },
+ "items": [
+  {
+   "id": "w1",
+   "type": "mcq",
+   "topic": "write",
+   "lvl": 1,
+   "pic": [
+    [
+     3,
+     "#ef4444",
+     "red"
+    ],
+    [
+     5,
+     "#22c55e",
+     "green"
+    ]
+   ],
+   "q": "What is the ratio of red balls to green balls?",
+   "o": [
+    "3:5",
+    "5:3",
+    "3:8",
+    "5:8"
+   ],
+   "a": 0,
+   "tip": "Red comes first in the question, so red goes first: 3 : 5."
+  },
+  {
+   "id": "w2",
+   "type": "num",
+   "topic": "write",
+   "lvl": 1,
+   "pic": [
+    [
+     4,
+     "#3b82f6",
+     "blue"
+    ],
+    [
+     2,
+     "#facc15",
+     "yellow"
+    ]
+   ],
+   "q": "Ratio of yellow balls to blue balls, in simplest form?",
+   "a": [
+    "1:2"
+   ],
+   "tip": "Yellow : blue = 2 : 4. Divide both by 2 to get 1 : 2."
+  },
+  {
+   "id": "w3",
+   "type": "mcq",
+   "topic": "write",
+   "lvl": 1,
+   "q": "A class has 12 boys and 15 girls. What is the ratio of girls to boys?",
+   "o": [
+    "12:15",
+    "15:12",
+    "15:27",
+    "12:27"
+   ],
+   "a": 1,
+   "tip": "Girls first, then boys: 15 : 12 (which simplifies to 5 : 4)."
+  },
+  {
+   "id": "w4",
+   "type": "mcq",
+   "topic": "write",
+   "lvl": 1,
+   "pic": [
+    [
+     2,
+     "#ef4444",
+     "red"
+    ],
+    [
+     6,
+     "#22c55e",
+     "green"
+    ]
+   ],
+   "q": "What is the ratio of red balls to ALL the balls?",
+   "o": [
+    "1:3",
+    "1:4",
+    "3:1",
+    "4:1"
+   ],
+   "a": 1,
+   "tip": "There are 8 balls in all. Red : all = 2 : 8 = 1 : 4."
+  },
+  {
+   "id": "w5",
+   "type": "num",
+   "topic": "write",
+   "lvl": 1,
+   "q": "Riya has 6 pencils and 9 pens. Write the ratio of pencils to pens in simplest form.",
+   "a": [
+    "2:3"
+   ],
+   "tip": "6 : 9. Divide both by 3 → 2 : 3."
+  },
+  {
+   "id": "w6",
+   "type": "mcq",
+   "topic": "write",
+   "lvl": 1,
+   "q": "In the ratio 7 : 4, what is the first term (7) called?",
+   "o": [
+    "Antecedent",
+    "Consequent",
+    "Mean",
+    "Extreme"
+   ],
+   "a": 0,
+   "tip": "First term = antecedent. Second term = consequent."
+  },
+  {
+   "id": "w7",
+   "type": "mcq",
+   "topic": "write",
+   "lvl": 2,
+   "q": "The ratio 5 : 8 written as a fraction is…",
+   "o": [
+    "8/5",
+    "5/8",
+    "5/13",
+    "3/8"
+   ],
+   "a": 1,
+   "tip": "a : b is the same as a/b, so 5 : 8 = 5/8."
+  },
+  {
+   "id": "w8",
+   "type": "num",
+   "topic": "write",
+   "lvl": 2,
+   "q": "There are 20 students and 8 wear glasses. Ratio of students WITHOUT glasses to students WITH glasses, in simplest form?",
+   "a": [
+    "3:2"
+   ],
+   "tip": "Without glasses = 20 − 8 = 12. So 12 : 8 = 3 : 2."
+  },
+  {
+   "id": "u1",
+   "type": "mcq",
+   "topic": "units",
+   "lvl": 1,
+   "q": "Write 50 paise : ₹1 in simplest form.",
+   "o": [
+    "50:1",
+    "1:2",
+    "2:1",
+    "1:50"
+   ],
+   "a": 1,
+   "tip": "₹1 = 100 paise. 50 : 100 = 1 : 2."
+  },
+  {
+   "id": "u2",
+   "type": "num",
+   "topic": "units",
+   "lvl": 1,
+   "q": "Find the ratio 40 cm : 1 m in simplest form.",
+   "a": [
+    "2:5"
+   ],
+   "tip": "1 m = 100 cm. 40 : 100 = 2 : 5."
+  },
+  {
+   "id": "u9",
+   "type": "mcq",
+   "topic": "units",
+   "lvl": 1,
+   "q": "To write 3 kg and 500 g as a ratio, first we must…",
+   "o": [
+    "Add them",
+    "Change both to the same unit",
+    "Multiply them",
+    "Just write 3 : 500"
+   ],
+   "a": 1,
+   "tip": "Both quantities must be in the same unit: 3 kg = 3000 g, so 3000 : 500 = 6 : 1."
+  },
+  {
+   "id": "u3",
+   "type": "num",
+   "topic": "units",
+   "lvl": 2,
+   "q": "Find the ratio of 2 hours to 40 minutes.",
+   "a": [
+    "3:1"
+   ],
+   "tip": "2 hours = 120 minutes. 120 : 40 = 3 : 1."
+  },
+  {
+   "id": "u4",
+   "type": "mcq",
+   "topic": "units",
+   "lvl": 2,
+   "q": "Find the ratio of 750 g to 2 kg.",
+   "o": [
+    "3:8",
+    "375:1",
+    "8:3",
+    "3:4"
+   ],
+   "a": 0,
+   "tip": "2 kg = 2000 g. 750 : 2000 = 3 : 8 (divide by 250)."
+  },
+  {
+   "id": "u5",
+   "type": "num",
+   "topic": "units",
+   "lvl": 2,
+   "q": "Find the ratio of 1 week to 21 days.",
+   "a": [
+    "1:3"
+   ],
+   "tip": "1 week = 7 days. 7 : 21 = 1 : 3."
+  },
+  {
+   "id": "u6",
+   "type": "num",
+   "topic": "units",
+   "lvl": 3,
+   "q": "Find the ratio of 1.5 km to 600 m.",
+   "a": [
+    "5:2"
+   ],
+   "tip": "1.5 km = 1500 m. 1500 : 600 = 5 : 2."
+  },
+  {
+   "id": "u7",
+   "type": "mcq",
+   "topic": "units",
+   "lvl": 3,
+   "q": "Find the ratio of 45 minutes to 1½ hours.",
+   "o": [
+    "1:2",
+    "45:1",
+    "3:2",
+    "1:3"
+   ],
+   "a": 0,
+   "tip": "1½ hours = 90 minutes. 45 : 90 = 1 : 2."
+  },
+  {
+   "id": "u8",
+   "type": "num",
+   "topic": "units",
+   "lvl": 3,
+   "q": "Find the ratio ₹2.50 : 75 paise.",
+   "a": [
+    "10:3"
+   ],
+   "tip": "₹2.50 = 250 paise. 250 : 75 = 10 : 3 (divide by 25)."
+  },
+  {
+   "id": "s1",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 1,
+   "q": "Simplify 10 : 15",
+   "a": [
+    "2:3"
+   ],
+   "tip": "Divide both terms by 5 (their HCF)."
+  },
+  {
+   "id": "s2",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 1,
+   "q": "Simplify 6 : 18",
+   "a": [
+    "1:3"
+   ],
+   "tip": "Divide both terms by 6."
+  },
+  {
+   "id": "s3",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 1,
+   "q": "Simplify 14 : 21",
+   "a": [
+    "2:3"
+   ],
+   "tip": "Divide both terms by 7."
+  },
+  {
+   "id": "s4",
+   "type": "mcq",
+   "topic": "simplest",
+   "lvl": 1,
+   "q": "Which ratio is already in its simplest form?",
+   "o": [
+    "4:6",
+    "9:12",
+    "5:7",
+    "10:20"
+   ],
+   "a": 2,
+   "tip": "5 and 7 have no common factor except 1."
+  },
+  {
+   "id": "s5",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 2,
+   "q": "Simplify 36 : 48",
+   "a": [
+    "3:4"
+   ],
+   "tip": "HCF of 36 and 48 is 12. 36÷12 = 3, 48÷12 = 4."
+  },
+  {
+   "id": "s6",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 2,
+   "q": "Simplify 64 : 80",
+   "a": [
+    "4:5"
+   ],
+   "tip": "HCF is 16. 64÷16 = 4, 80÷16 = 5."
+  },
+  {
+   "id": "s11",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 2,
+   "q": "Simplify 125 : 100",
+   "a": [
+    "5:4"
+   ],
+   "tip": "Divide both by 25."
+  },
+  {
+   "id": "s7",
+   "type": "mcq",
+   "topic": "simplest",
+   "lvl": 2,
+   "q": "Simplify ½ : ⅓",
+   "o": [
+    "1:3",
+    "2:3",
+    "3:2",
+    "1:2"
+   ],
+   "a": 2,
+   "tip": "Multiply both by 6 (LCM of 2 and 3): ½×6 = 3, ⅓×6 = 2. So 3 : 2."
+  },
+  {
+   "id": "s8",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 3,
+   "q": "Simplify 2.5 : 1.5",
+   "a": [
+    "5:3"
+   ],
+   "tip": "Multiply both by 10 → 25 : 15, then divide by 5 → 5 : 3."
+  },
+  {
+   "id": "s9",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 3,
+   "q": "Simplify ¾ : ⅚",
+   "a": [
+    "9:10"
+   ],
+   "tip": "Multiply both by 12 (LCM of 4 and 6): 9 : 10."
+  },
+  {
+   "id": "s10",
+   "type": "num",
+   "topic": "simplest",
+   "lvl": 3,
+   "q": "Simplify 0.36 : 0.48",
+   "a": [
+    "3:4"
+   ],
+   "tip": "Multiply by 100 → 36 : 48, then divide by 12 → 3 : 4."
+  },
+  {
+   "id": "e1",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 1,
+   "q": "Which ratio is equivalent to 2 : 3?",
+   "o": [
+    "4:5",
+    "4:6",
+    "3:2",
+    "6:4"
+   ],
+   "a": 1,
+   "tip": "Multiply both terms by the same number: 2×2 : 3×2 = 4 : 6."
+  },
+  {
+   "id": "e2",
+   "type": "num",
+   "topic": "equiv",
+   "lvl": 1,
+   "q": "Fill the blank: 2 : 5 = 6 : ___",
+   "a": [
+    "15"
+   ],
+   "tip": "2 × 3 = 6, so 5 × 3 = 15."
+  },
+  {
+   "id": "e3",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 1,
+   "q": "Which ratio is NOT equal to 1 : 4?",
+   "o": [
+    "2:8",
+    "3:12",
+    "4:16",
+    "4:1"
+   ],
+   "a": 3,
+   "tip": "Order matters! 4 : 1 is the reverse of 1 : 4."
+  },
+  {
+   "id": "e4",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 2,
+   "q": "Which ratio is greater: 3 : 4 or 5 : 8?",
+   "o": [
+    "3:4",
+    "5:8",
+    "They are equal"
+   ],
+   "a": 0,
+   "tip": "Write as fractions with the same denominator: 3/4 = 6/8, which is more than 5/8."
+  },
+  {
+   "id": "e5",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 2,
+   "q": "Which ratio is greater: 2 : 3 or 3 : 5?",
+   "o": [
+    "2:3",
+    "3:5",
+    "They are equal"
+   ],
+   "a": 0,
+   "tip": "2/3 = 10/15 and 3/5 = 9/15. So 2 : 3 is greater."
+  },
+  {
+   "id": "e6",
+   "type": "num",
+   "topic": "equiv",
+   "lvl": 2,
+   "q": "Write a ratio equal to 3 : 7 whose first term is 12.",
+   "a": [
+    "12:28"
+   ],
+   "tip": "3 × 4 = 12, so 7 × 4 = 28. Answer 12 : 28."
+  },
+  {
+   "id": "e9",
+   "type": "num",
+   "topic": "equiv",
+   "lvl": 2,
+   "q": "Fill the blank: 4 : 9 = ___ : 36",
+   "a": [
+    "16"
+   ],
+   "tip": "9 × 4 = 36, so 4 × 4 = 16."
+  },
+  {
+   "id": "e7",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 3,
+   "q": "Arrange in ascending order (smallest first): 1:2, 3:5, 2:3",
+   "o": [
+    "1:2, 3:5, 2:3",
+    "2:3, 3:5, 1:2",
+    "3:5, 1:2, 2:3",
+    "1:2, 2:3, 3:5"
+   ],
+   "a": 0,
+   "tip": "Use denominator 30: 1/2 = 15/30, 3/5 = 18/30, 2/3 = 20/30."
+  },
+  {
+   "id": "e8",
+   "type": "mcq",
+   "topic": "equiv",
+   "lvl": 3,
+   "q": "Which ratio is greater: 5 : 6 or 7 : 9?",
+   "o": [
+    "5:6",
+    "7:9",
+    "They are equal"
+   ],
+   "a": 0,
+   "tip": "5/6 = 15/18 and 7/9 = 14/18. So 5 : 6 is greater."
+  },
+  {
+   "id": "d1",
+   "type": "num",
+   "topic": "share",
+   "lvl": 1,
+   "q": "Share 20 sweets between Ali and Bina in the ratio 3 : 2. How many sweets does Ali get?",
+   "a": [
+    "12"
+   ],
+   "tip": "Total parts = 3 + 2 = 5. One part = 20 ÷ 5 = 4. Ali = 3 × 4 = 12."
+  },
+  {
+   "id": "d2",
+   "type": "num",
+   "topic": "share",
+   "lvl": 1,
+   "pre": "₹",
+   "q": "Divide ₹40 in the ratio 1 : 3. What is the smaller share?",
+   "a": [
+    "10"
+   ],
+   "tip": "Total parts = 4. One part = ₹40 ÷ 4 = ₹10."
+  },
+  {
+   "id": "d3",
+   "type": "mcq",
+   "topic": "share",
+   "lvl": 1,
+   "q": "To share something in the ratio 2 : 3, how many parts do we split it into?",
+   "o": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "a": 2,
+   "tip": "Add the terms: 2 + 3 = 5 parts."
+  },
+  {
+   "id": "d4",
+   "type": "num",
+   "topic": "share",
+   "lvl": 2,
+   "pre": "₹",
+   "q": "Divide ₹600 between Riya and Sam in the ratio 5 : 7. How much does Sam get?",
+   "a": [
+    "350"
+   ],
+   "tip": "Total parts = 12. One part = ₹50. Sam = 7 × 50 = ₹350."
+  },
+  {
+   "id": "d5",
+   "type": "num",
+   "topic": "share",
+   "lvl": 2,
+   "q": "Boys and girls in a class are in the ratio 4 : 5. There are 36 students. How many girls?",
+   "a": [
+    "20"
+   ],
+   "tip": "Total parts = 9. One part = 36 ÷ 9 = 4. Girls = 5 × 4 = 20."
+  },
+  {
+   "id": "d6",
+   "type": "num",
+   "topic": "share",
+   "lvl": 2,
+   "q": "The ratio of boys to girls is 3 : 4. There are 18 boys. How many girls are there?",
+   "a": [
+    "24"
+   ],
+   "tip": "3 parts = 18, so 1 part = 6. Girls = 4 × 6 = 24."
+  },
+  {
+   "id": "d10",
+   "type": "num",
+   "topic": "share",
+   "lvl": 2,
+   "suf": "g",
+   "q": "A 2 kg cake is shared in the ratio 3 : 1. How many grams is the bigger share?",
+   "a": [
+    "1500"
+   ],
+   "tip": "2 kg = 2000 g. 4 parts, one part = 500 g. Bigger share = 3 × 500 = 1500 g."
+  },
+  {
+   "id": "d7",
+   "type": "num",
+   "topic": "share",
+   "lvl": 3,
+   "q": "Divide 90 in the ratio 2 : 3 : 4. What is the largest part?",
+   "a": [
+    "40"
+   ],
+   "tip": "Total parts = 9. One part = 10. Largest = 4 × 10 = 40."
+  },
+  {
+   "id": "d8",
+   "type": "num",
+   "topic": "share",
+   "lvl": 3,
+   "suf": "cm",
+   "q": "A ribbon 1.2 m long is cut in the ratio 1 : 2. How long is the shorter piece in cm?",
+   "a": [
+    "40"
+   ],
+   "tip": "1.2 m = 120 cm. 3 parts, one part = 40 cm."
+  },
+  {
+   "id": "d9",
+   "type": "num",
+   "topic": "share",
+   "lvl": 3,
+   "pre": "₹",
+   "q": "Asha's money and Bala's money are in the ratio 5 : 3. Asha has ₹60 more than Bala. How much does Asha have?",
+   "a": [
+    "150"
+   ],
+   "tip": "The difference is 5 − 3 = 2 parts = ₹60, so 1 part = ₹30. Asha = 5 × 30 = ₹150."
+  },
+  {
+   "id": "p1",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 1,
+   "q": "Are 2, 3, 4, 6 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 0,
+   "tip": "2 : 3 and 4 : 6 are equal (4 : 6 = 2 : 3), so yes."
+  },
+  {
+   "id": "p2",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 1,
+   "q": "Are 3, 5, 6, 8 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 1,
+   "tip": "3 × 8 = 24 but 5 × 6 = 30. Not equal, so no."
+  },
+  {
+   "id": "p3",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 1,
+   "q": "In 2 : 3 :: 4 : 6, which numbers are the extremes?",
+   "o": [
+    "2 and 6",
+    "3 and 4",
+    "2 and 3",
+    "4 and 6"
+   ],
+   "a": 0,
+   "tip": "Extremes are the outside terms (first and last). Means are the middle two."
+  },
+  {
+   "id": "p4",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 1,
+   "q": "In 2 : 3 :: 4 : 6, which numbers are the means?",
+   "o": [
+    "2 and 6",
+    "3 and 4",
+    "2 and 4",
+    "3 and 6"
+   ],
+   "a": 1,
+   "tip": "Means are the middle terms: 3 and 4."
+  },
+  {
+   "id": "p5",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 2,
+   "q": "a : b :: c : d is a proportion when…",
+   "o": [
+    "a × b = c × d",
+    "a × d = b × c",
+    "a + d = b + c",
+    "a × c = b × d"
+   ],
+   "a": 1,
+   "tip": "Product of extremes = product of means: a × d = b × c."
+  },
+  {
+   "id": "p6",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 2,
+   "q": "Are 15, 45, 40, 120 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 0,
+   "tip": "15 × 120 = 1800 and 45 × 40 = 1800. Equal, so yes."
+  },
+  {
+   "id": "p7",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 2,
+   "q": "Are 12, 18, 20, 32 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 1,
+   "tip": "12 × 32 = 384 but 18 × 20 = 360. Not equal."
+  },
+  {
+   "id": "p8",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 3,
+   "q": "Are 30 cm, 40 cm, ₹45, ₹60 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 0,
+   "tip": "30 : 40 = 3 : 4 and 45 : 60 = 3 : 4. Equal ratios, so yes."
+  },
+  {
+   "id": "p9",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 3,
+   "q": "Are 25 cm : 1 m and ₹40 : ₹160 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 0,
+   "tip": "25 cm : 100 cm = 1 : 4 and 40 : 160 = 1 : 4. Yes!"
+  },
+  {
+   "id": "p10",
+   "type": "mcq",
+   "topic": "prop",
+   "lvl": 3,
+   "q": "Are 200 mL : 2.5 L and ₹4 : ₹40 in proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 1,
+   "tip": "200 : 2500 = 2 : 25, but 4 : 40 = 1 : 10. Not equal."
+  },
+  {
+   "id": "m1",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 1,
+   "q": "3 : 4 :: 6 : ___",
+   "a": [
+    "8"
+   ],
+   "tip": "3 × 2 = 6, so 4 × 2 = 8."
+  },
+  {
+   "id": "m2",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 1,
+   "q": "5 : ___ :: 10 : 14",
+   "a": [
+    "7"
+   ],
+   "tip": "10 is 5 × 2, so the blank × 2 = 14. The blank is 7."
+  },
+  {
+   "id": "m9",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 1,
+   "q": "2 : 7 :: 10 : ___",
+   "a": [
+    "35"
+   ],
+   "tip": "2 × 5 = 10, so 7 × 5 = 35."
+  },
+  {
+   "id": "m3",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 2,
+   "q": "___ : 9 :: 8 : 24",
+   "a": [
+    "3"
+   ],
+   "tip": "8 : 24 = 1 : 3. So the blank : 9 = 1 : 3, blank = 3."
+  },
+  {
+   "id": "m4",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 2,
+   "q": "Find x:  4 : 6 :: x : 15",
+   "a": [
+    "10"
+   ],
+   "tip": "Means × means = extremes × extremes: 6 × x = 4 × 15 = 60, so x = 10."
+  },
+  {
+   "id": "m5",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 2,
+   "q": "Find the fourth proportional to 2, 5 and 8.",
+   "a": [
+    "20"
+   ],
+   "tip": "2 : 5 :: 8 : x → 2x = 40 → x = 20."
+  },
+  {
+   "id": "m6",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 3,
+   "q": "Find the fourth proportional to 3, 12 and 15.",
+   "a": [
+    "60"
+   ],
+   "tip": "3 : 12 :: 15 : x → 3x = 180 → x = 60."
+  },
+  {
+   "id": "m7",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 3,
+   "q": "Find x:  1.5 : x :: 3 : 8",
+   "a": [
+    "4"
+   ],
+   "tip": "x × 3 = 1.5 × 8 = 12, so x = 4."
+  },
+  {
+   "id": "m8",
+   "type": "num",
+   "topic": "missing",
+   "lvl": 3,
+   "q": "Find x:  x : 24 :: 7 : 12",
+   "a": [
+    "14"
+   ],
+   "tip": "12x = 24 × 7 = 168, so x = 14."
+  },
+  {
+   "id": "n1",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 1,
+   "pre": "₹",
+   "q": "5 pens cost ₹40. What is the cost of 1 pen?",
+   "a": [
+    "8"
+   ],
+   "tip": "Cost of 1 = ₹40 ÷ 5 = ₹8."
+  },
+  {
+   "id": "n2",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 1,
+   "pre": "₹",
+   "q": "1 kg of apples costs ₹120. What do 3 kg cost?",
+   "a": [
+    "360"
+   ],
+   "tip": "3 × ₹120 = ₹360."
+  },
+  {
+   "id": "n3",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 1,
+   "pre": "₹",
+   "q": "6 notebooks cost ₹90. What do 4 notebooks cost?",
+   "a": [
+    "60"
+   ],
+   "tip": "1 notebook = ₹90 ÷ 6 = ₹15. 4 notebooks = 4 × 15 = ₹60."
+  },
+  {
+   "id": "n11",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 1,
+   "pre": "₹",
+   "q": "A dozen eggs cost ₹72. What does 1 egg cost?",
+   "a": [
+    "6"
+   ],
+   "tip": "A dozen = 12. ₹72 ÷ 12 = ₹6."
+  },
+  {
+   "id": "n4",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 2,
+   "suf": "km",
+   "q": "A car goes 150 km on 10 litres of petrol. How far does it go on 4 litres?",
+   "a": [
+    "60"
+   ],
+   "tip": "1 litre → 15 km. 4 litres → 60 km."
+  },
+  {
+   "id": "n5",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 2,
+   "q": "12 bananas cost ₹48. How many bananas can you buy for ₹20?",
+   "a": [
+    "5"
+   ],
+   "tip": "1 banana = ₹4. ₹20 ÷ ₹4 = 5 bananas."
+  },
+  {
+   "id": "n6",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 2,
+   "q": "A machine makes 450 bottles in 3 hours. How many bottles in 5 hours?",
+   "a": [
+    "750"
+   ],
+   "tip": "1 hour → 150 bottles. 5 hours → 750 bottles."
+  },
+  {
+   "id": "n7",
+   "type": "mcq",
+   "topic": "unitary",
+   "lvl": 2,
+   "q": "8 workers build a wall in 6 days. Will 4 workers take more days or fewer days?",
+   "o": [
+    "More days",
+    "Fewer days",
+    "The same"
+   ],
+   "a": 0,
+   "tip": "Fewer workers need more time. This is inverse variation."
+  },
+  {
+   "id": "n8",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 3,
+   "suf": "days",
+   "q": "8 workers build a wall in 6 days. How many days will 12 workers take?",
+   "a": [
+    "4"
+   ],
+   "tip": "1 worker would take 8 × 6 = 48 days. 12 workers take 48 ÷ 12 = 4 days."
+  },
+  {
+   "id": "n9",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 3,
+   "pre": "₹",
+   "q": "15 kg of rice costs ₹675. What do 8 kg cost?",
+   "a": [
+    "360"
+   ],
+   "tip": "1 kg = ₹675 ÷ 15 = ₹45. 8 kg = 8 × 45 = ₹360."
+  },
+  {
+   "id": "n10",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 3,
+   "suf": "hours",
+   "q": "A train covers 210 km in 3 hours. At the same speed, how long will 350 km take?",
+   "a": [
+    "5"
+   ],
+   "tip": "Speed = 210 ÷ 3 = 70 km per hour. 350 ÷ 70 = 5 hours."
+  },
+  {
+   "id": "n12",
+   "type": "num",
+   "topic": "unitary",
+   "lvl": 3,
+   "suf": "days",
+   "q": "Food lasts 20 children for 6 days. How many days will it last 30 children?",
+   "a": [
+    "4"
+   ],
+   "tip": "Food for 1 child = 20 × 6 = 120 days. 120 ÷ 30 = 4 days."
+  },
+  {
+   "id": "c1",
+   "type": "mcq",
+   "topic": "cont",
+   "lvl": 2,
+   "q": "Three numbers a, b, c are in continued proportion if…",
+   "o": [
+    "a : b = b : c",
+    "a : b = c : b",
+    "a + b = c",
+    "a × b = c"
+   ],
+   "a": 0,
+   "tip": "In continued proportion the middle number is shared: a : b = b : c."
+  },
+  {
+   "id": "c2",
+   "type": "mcq",
+   "topic": "cont",
+   "lvl": 2,
+   "q": "Are 2, 4, 8 in continued proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 0,
+   "tip": "2 : 4 = 1 : 2 and 4 : 8 = 1 : 2. Yes!"
+  },
+  {
+   "id": "c3",
+   "type": "mcq",
+   "topic": "cont",
+   "lvl": 2,
+   "q": "Are 3, 6, 9 in continued proportion?",
+   "o": [
+    "Yes",
+    "No"
+   ],
+   "a": 1,
+   "tip": "3 : 6 = 1 : 2 but 6 : 9 = 2 : 3. Not equal."
+  },
+  {
+   "id": "c4",
+   "type": "num",
+   "topic": "cont",
+   "lvl": 3,
+   "q": "Find the mean proportional between 4 and 9.",
+   "a": [
+    "6"
+   ],
+   "tip": "Mean proportional x: x × x = 4 × 9 = 36, so x = 6."
+  },
+  {
+   "id": "c5",
+   "type": "num",
+   "topic": "cont",
+   "lvl": 3,
+   "q": "Find the third proportional to 3 and 6.",
+   "a": [
+    "12"
+   ],
+   "tip": "3 : 6 :: 6 : x → 3x = 36 → x = 12."
+  },
+  {
+   "id": "c6",
+   "type": "num",
+   "topic": "cont",
+   "lvl": 3,
+   "q": "Find the mean proportional between 2 and 18.",
+   "a": [
+    "6"
+   ],
+   "tip": "x × x = 2 × 18 = 36, so x = 6."
+  },
+  {
+   "id": "c7",
+   "type": "num",
+   "topic": "cont",
+   "lvl": 3,
+   "q": "Find the third proportional to 4 and 10.",
+   "a": [
+    "25"
+   ],
+   "tip": "4 : 10 :: 10 : x → 4x = 100 → x = 25."
+  },
+  {
+   "id": "c8",
+   "type": "num",
+   "topic": "cont",
+   "lvl": 3,
+   "q": "Find the mean proportional between 5 and 20.",
+   "a": [
+    "10"
+   ],
+   "tip": "x × x = 5 × 20 = 100, so x = 10."
+  }
+ ]
+}
