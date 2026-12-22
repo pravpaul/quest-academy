@@ -3,7 +3,7 @@
 Game-style English and Maths practice for Grade 6 ICSE, with logins for children and parents.
 
 - **Word Quest** (English): grammar, punctuation, sentence building, spelling.
-- **Ratio Rush** (Maths): timed ratio and proportion.
+- **Ratio Rush** (Maths): ratio and proportion. A clock measures each answer but never ends a question; a slow or stuck answer makes the next question easier.
 - Children log in with a username and password. Parents log in with email.
 - Parents see a weekly summary per subject, set a daily time limit and weekly target per subject, approve friends and switch leaderboards on or off.
 - Friend challenges (same 8 questions, best score wins) and weekly leaderboards for children who joined with the same invite code.

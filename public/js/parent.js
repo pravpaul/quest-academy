@@ -24,11 +24,11 @@
     return out;
   }
   function weekStats(d, ws) {
-    const r = { n: 0, ok: 0, days: 0, xp: 0, sec: 0, tn: 0, to: 0 };
+    const r = { n: 0, ok: 0, days: 0, xp: 0, sec: 0, tn: 0, sl: 0, sh: 0 };
     for (let i = 0; i < 7; i++) {
       const v = (d.days || {})[addDays(ws, i)]; if (!v) continue;
       r.n += v.n || 0; r.ok += v.ok || 0; r.xp += v.xp || 0; if (v.done) r.days++;
-      r.sec += v.sec || 0; r.tn += v.tn || 0; r.to += v.to || 0;
+      r.sec += v.sec || 0; r.tn += v.tn || 0; r.sl += v.sl || 0; r.sh += v.sh || 0;
     }
     return r;
   }
@@ -41,12 +41,13 @@
     const out = [`${kid.nickname} · ${c.title} weekly summary`, `Week ${wk} (${ws} to ${we})`,
       `Days practised: ${w.days}/7 · Questions: ${w.n} · Accuracy: ${pct(w.ok, w.n)}% · XP: ${w.xp}/${s.target}`,
       `Day streak: ${d.streak || 0} · Total XP: ${d.xp || 0} · Badges: ${(d.badges || []).length}`];
-    if (g === 'maths') out.push(`Average time per question: ${w.tn ? Math.round(w.sec / w.tn) : '–'} s · Ran out of time: ${w.to} · Lightning best: ${(d.stats || {}).blitzBest || 0}`);
+    if (g === 'maths') out.push(`Average time per question: ${w.tn ? Math.round(w.sec / w.tn) : '–'} s · Slow answers: ${w.sl} · Asked for the answer: ${w.sh} · Lightning best: ${(d.stats || {}).blitzBest || 0}`);
     out.push('Topics this week:', ...(lines.length ? lines : ['  (none yet)']), `Weakest overall: ${weak.join(', ') || 'not enough data yet'}`,
       `Still being reviewed (${rev.length}):`, ...(rev.length ? rev : ['  (none)']));
     return out.join('\n');
   }
 
+  const HOW = { first: 'Right first time', later: 'Right after another try', shown: 'Asked for the answer', wrong: 'Missed' };
   function summaryCard(g) {
     const c = C[g], d = D.P[g] || {}, s = D.S[g], kid = sel;
     const ws = monday(), w = weekStats(d, ws), all = topicStats(d);
@@ -56,19 +57,22 @@
       return `<div>${esc(c.topics[k])}</div><div class="bar"><i class="${p === null ? '' : p < 60 ? 'low' : p < 80 ? 'mid' : 'hi'}" style="width:${p || 0}%"></i></div><div>${p === null ? '–' : p + '%'} <span class="muted">(${a ? a[1] : 0})</span></div>`; }).join('');
     const rev = Object.entries(d.items || {}).filter(([, v]) => v.due).sort((a, b) => b[1].w - a[1].w).slice(0, 12);
     const hist = Object.keys(d.days || {}).sort().reverse().slice(0, 14);
+    const times = (d.times || []).slice(-15).reverse();
     return `<div class="card"><h2>${esc(c.title)} <span class="muted">${esc(QA.GAMES[g].subject)}</span></h2>
       ${!d.days ? '<p class="muted">Not played yet.</p>' : ''}
       <div class="stats"><div class="stat"><span>Days this week</span><b>${w.days}/7</b></div>
         <div class="stat"><span>Accuracy this week</span><b>${pct(w.ok, w.n)}%</b></div>
         <div class="stat"><span>Weekly XP</span><b>${w.xp}/${s.target}</b></div>
         <div class="stat"><span>Day streak</span><b>${d.streak || 0}</b></div>
-        ${g === 'maths' ? `<div class="stat"><span>Avg time / question</span><b>${w.tn ? Math.round(w.sec / w.tn) + ' s' : '–'}</b></div><div class="stat"><span>Ran out of time</span><b>${w.to}</b></div><div class="stat"><span>Lightning best</span><b>${(d.stats || {}).blitzBest || 0}</b></div>` : ''}
+        ${g === 'maths' ? `<div class="stat"><span>Avg time / question</span><b>${w.tn ? Math.round(w.sec / w.tn) + ' s' : '–'}</b></div><div class="stat"><span>Slow answers</span><b>${w.sl}</b></div><div class="stat"><span>Asked for the answer</span><b>${w.sh}</b></div><div class="stat"><span>Lightning best</span><b>${(d.stats || {}).blitzBest || 0}</b></div>` : ''}
       </div>
       <h3>Minutes played this week <span class="muted">limit ${s.dailyMinutes ? s.dailyMinutes + ' min/day' : 'none'}</span></h3>
       <div class="week">${mins.map((m, i) => `<div><span>${m}</span><i class="${s.dailyMinutes && m >= s.dailyMinutes ? 'over' : ''}" style="height:${Math.round(m / maxM * 70)}px"></i><span>${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][i]}</span></div>`).join('')}</div>
       <h3>Accuracy by topic <span class="muted">all time</span></h3><div class="tb">${rows}</div>
       <details><summary>Questions still being practised (${Object.values(d.items || {}).filter(v => v.due).length})</summary>
         ${rev.length ? `<table><tr><th>Question</th><th>Missed</th><th>Next</th></tr>${rev.map(([id, v]) => { const q = c.byId[id]; return q ? `<tr><td>${esc(LABEL[g](q))}</td><td>${v.w}</td><td>${esc(v.due)}</td></tr>` : ''; }).join('')}</table>` : '<p class="muted">Nothing in review.</p>'}</details>
+      ${g === 'maths' ? `<details><summary>How long the latest answers took</summary>
+        ${times.length ? `<table><tr><th>Question</th><th>Time</th><th>Result</th></tr>${times.map(x => { const q = c.byId[x.id]; return q ? `<tr><td>${esc(q.q)}</td><td>${Math.floor(x.s / 60)}:${String(x.s % 60).padStart(2, '0')}${x.sl ? ' (slow)' : ''}</td><td>${HOW[x.r] || ''}${x.e ? '. Next one made easier' : ''}</td></tr>` : ''; }).join('')}</table>` : '<p class="muted">No answers timed yet.</p>'}</details>` : ''}
       <details><summary>Last 14 days</summary>
         ${hist.length ? `<table><tr><th>Date</th><th>Questions</th><th>Correct</th><th>XP</th></tr>${hist.map(day => { const v = d.days[day]; return `<tr><td>${esc(day)}${v.done ? ' ✓' : ''}</td><td>${v.n || 0}</td><td>${v.ok || 0}</td><td>${v.xp || 0}</td></tr>`; }).join('')}</table>` : '<p class="muted">No practice yet.</p>'}</details>
       <button class="btn white small" data-copy="${g}">Copy weekly summary</button>
@@ -82,7 +86,7 @@
       <label>Weekly XP target (opens the treasure chest)<input name="target" type="number" inputmode="numeric" min="50" step="50" value="${s.target}"></label>
       <label>Questions in the daily quest${sel_('perDay', [6, 8, 10, 12, 15].map(v => [v, v]), s.perDay)}</label>
       <label>Difficulty${sel_('level', [['auto', 'Auto (rises each week)'], ['1', 'Level 1'], ['2', 'Level 2'], ['3', 'Level 3']], s.level)}</label>
-      ${g === 'maths' ? `<label>Timer per question${sel_('timer', [['auto', 'Auto (60/75/90 s by level)'], ['30', '30 s'], ['45', '45 s'], ['60', '60 s'], ['90', '90 s'], ['120', '2 minutes'], ['0', 'Off']], s.timer)}</label>` : ''}
+      ${g === 'maths' ? `<label>Speed bonus time (never cuts off a question)${sel_('timer', [['auto', 'Auto (60/75/90 s by level)'], ['30', '30 s'], ['45', '45 s'], ['60', '60 s'], ['90', '90 s'], ['120', '2 minutes'], ['0', 'Hide the clock']], s.timer)}</label>` : ''}
       <button class="btn blue small" type="submit">Save ${esc(C[g].title)} settings</button>
       <p class="muted">Changes apply the next time the game is opened.</p></form>`;
   }
