@@ -89,11 +89,12 @@ nav button.on{background:var(--chip);box-shadow:inset 0 0 0 3px var(--edge)}
 .timer>svg{width:40px;height:40px;flex:none}
 .timer .bar{flex:1;height:30px}
 .timer .bar i{background:linear-gradient(90deg,#22c55e,#4ade80);transition:width .25s linear}
-.timer.warn .bar i{background:linear-gradient(90deg,#ff5a5f,#ff8a8d)}
-.timer.warn>svg{animation:wob .35s ease-in-out infinite}
+.timer .bar{position:relative}
+.timer .bar span{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;font-weight:600;color:var(--ink)}
+.timer .bar i+span{color:#1d2440}
+.timer .bar i.gone+span{color:var(--ink)}
 .timer b{font-size:28px;min-width:2.6em;text-align:center;color:#fff;text-shadow:0 3px 0 var(--edge)}
 .boost{background:#4cc3ff;border:3px solid var(--edge);box-shadow:0 4px 0 var(--edge);font-size:17px;min-height:48px;padding:6px 12px;flex:none}
-.boost[disabled]{opacity:.4}
 .pic{display:flex;flex-direction:column;gap:6px;margin:0 0 14px;padding:10px 14px;background:var(--chip);border:3px dashed var(--line);border-radius:20px}
 .pic div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .pic svg{width:34px;height:34px}
@@ -106,7 +107,8 @@ nav button.on{background:var(--chip);box-shadow:inset 0 0 0 3px var(--edge)}
 .pad button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
 .pad .sym{background:#fff1b8;color:#3a2a00}.pad .del{background:#ffe1e3;color:#8a1c1f}
 .pad .zero{grid-column:span 2}
-.timeup{background:#fff1b8!important;color:#3a2a00!important}
+.fb.try{background:#fff1b8;color:#3a2a00}
+.reveal{display:block;margin:14px auto 0;background:none;border:3px solid var(--line);color:var(--ink);font-size:18px;min-height:48px;padding:6px 18px}
 /* collections */
 .tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{background:var(--chip);border:3px solid var(--edge);min-height:48px;font-size:17px}.tabs button.on{background:var(--coin);color:var(--edge)}
 .shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
@@ -228,7 +230,7 @@ const fresh = () => ({v:2,start:monday(today()),xp:0,coins:0,streak:0,lastDone:n
 function tidy(r){
   const f = fresh(), s = Object.assign(f, r);
   for (const k of ['settings','wear','eggs','stats']) s[k] = Object.assign(fresh()[k], r[k]||{});
-  s.pets = r.pets || {}; s.badges = r.badges || []; s.owned = r.owned || [];
+  s.pets = r.pets || {}; s.badges = r.badges || []; s.owned = r.owned || []; s.times = r.times || [];
   // Progress format version. When a new feature changes the shape of saved
   // progress, bump this and upgrade older data above. Never drop old fields.
   s.v = 2; return s;
@@ -405,7 +407,7 @@ function render(){
     <div class="side">
       <div class="card side">
         <h2 class="big">${done ? 'You did it today!' : fri ? 'Friday challenge!' : "Today's adventure"}</h2>
-        <p class="muted">${done ? `Come back tomorrow for the next platform. Want more XP? Try the lightning round: answer as many as you can in ${BLITZ} seconds!` : `${S.settings.perDay} questions · beat the clock on each one${fri ? ' · double coins!' : ''}`}</p>
+        <p class="muted">${done ? `Come back tomorrow for the next platform. Want more XP? Try the lightning round: answer as many as you can in ${BLITZ} seconds, and you always get to finish the last one!` : `${S.settings.perDay} questions · take all the time you need${fri ? ' · double coins!' : ''}`}</p>
         ${done ? `<button class="btn blue" id="bonus">Lightning round${S.stats.blitzBest ? ` · best ${S.stats.blitzBest}` : ''}</button>` : `<button class="play" id="start">${PLAYI}PLAY</button>`}
         ${done && S.lastSpin !== today() ? '<button class="btn pink" id="spinGo">Spin the prize wheel!</button>' : ''}
       </div>
@@ -459,7 +461,10 @@ async function finishChallenge(r){
 
 /* ---------- quest ---------- */
 const ansText = q => q.type === 'mcq' ? q.o[q.a] : (q.pre||'') + q.a[0] + (q.suf ? ' ' + q.suf : '');
-const tSecs = q => { const t = S.settings.timer; return t === 'auto' ? ({1:60,2:75,3:90})[q.lvl] || 60 : +t; };
+// Pace: the time in which an answer earns the speed bonus. Slower than this only
+// makes the next question easier; it never ends a question.
+const paceOf = q => { const t = S.settings.timer; return +t || ({1:60,2:75,3:90})[q.lvl] || 60; };
+const clockOn = () => String(S.settings.timer) !== '0';
 const dayRec = t => S.days[t] = S.days[t] || {xp:0,n:0,ok:0,t:{},done:false};
 function buildSet(n, blitz){
   const L = maxLvl(), acc = topicStats(), fri = isFriday() && !blitz;
@@ -482,37 +487,59 @@ const CLOCK = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="16" y="1" wi
 function startQuest(blitz, chalList){
   if (G && G.timer.isOver()) return render();
   const list = chalList || (blitz ? buildSet(999, true) : buildSet(S.settings.perDay, false));
-  Q = {list, n0: blitz ? Math.max(8, S.stats.blitzBest+1) : list.length, i:0, res:[], blitz, fri: isFriday() && !blitz, xp:0, coins:0, combo:0, right:0, total:0, retried:{}, firstWrong:0, boosts:2, speed:0, timeouts:0, tTotal:0, left:0, running:false, chal: !!chalList};
+  Q = {list, n0: blitz ? Math.max(8, S.stats.blitzBest+1) : list.length, i:0, res:[], blitz, fri: isFriday() && !blitz, xp:0, coins:0, combo:0, right:0, total:0, retried:{}, firstWrong:0, speed:0, pace:0, ran:0, running:false, chal: !!chalList};
   screen = 'quest';
   show(`<section class="quest"><div class="qtop"><button class="x" id="quit" aria-label="Leave">✕</button><div class="strip">${stripSvg()}</div><span class="pill">${COIN}<span id="qc">0</span></span></div>
-    <div class="timer" id="timer">${CLOCK}<div class="bar"><i id="tbar" style="width:100%"></i></div><b id="tsec"></b>${blitz ? '' : '<button class="boost" id="boost">+15 s</button>'}</div>
+    <div class="timer" id="timer">${CLOCK}<div class="bar"><i id="tbar" style="width:100%"></i><span id="tmsg"></span></div><b id="tsec"></b>${blitz ? '<button class="boost" id="endRound" hidden>Finish round</button>' : ''}</div>
     <div id="qa"></div></section>`);
   if (blitz) startClock(BLITZ);
   renderQ();
 }
 
-/* the clock: one per question, or one for the whole lightning round */
+/* The clock counts up on each question, to see how long she takes. In a lightning
+   round one clock covers the whole round. Neither ever cuts off a question. */
 let tick = null;
-const clockLeft = () => !Q ? 0 : Q.running ? Math.max(0, Q.base - (Date.now() - Q.t0)) : Q.left;
-function startClock(sec){ pauseClock(); Q.tTotal = sec; Q.left = sec*1000; Q.beep = null; resumeClock(); }
-function resumeClock(){ if (!Q || !Q.tTotal || Q.running) return; Q.running = true; Q.t0 = Date.now(); Q.base = Q.left; tick = setInterval(clockStep, 200); clockStep(); }
-function pauseClock(){ if (tick) clearInterval(tick); tick = null; if (Q && Q.running) { Q.left = clockLeft(); Q.running = false; } }
+const clockMs = () => !Q ? 0 : Q.ran + (Q.running ? Date.now() - Q.t0 : 0);
+function startClock(sec){ pauseClock(); Q.pace = sec; Q.ran = 0; Q.beep = null; resumeClock(); }
+function resumeClock(){ if (!Q || !Q.pace || Q.running || Q.over) return; Q.running = true; Q.t0 = Date.now(); tick = setInterval(clockStep, 200); clockStep(); }
+function pauseClock(){ if (tick) clearInterval(tick); tick = null; if (Q && Q.running) { Q.ran = clockMs(); Q.running = false; } }
+const mmss = sec => Math.floor(sec/60) + ':' + String(sec%60).padStart(2,'0');
 function clockStep(){
   if (!Q) return pauseClock();
-  const ms = clockLeft(), sec = Math.ceil(ms/1000);
-  const bar = document.getElementById('tbar'), t = document.getElementById('tsec'), box = document.getElementById('timer');
-  if (bar) bar.style.width = Math.min(100, ms/(Q.tTotal*10)) + '%';
-  if (t) t.textContent = sec + 's';
-  if (box) box.classList.toggle('warn', sec <= 10);
+  const ms = clockMs(), left = Math.max(0, Q.pace*1000 - ms), sec = Math.ceil(left/1000);
+  const bar = document.getElementById('tbar'), t = document.getElementById('tsec'), msg = document.getElementById('tmsg');
+  if (bar) { bar.style.width = left/(Q.pace*10) + '%'; bar.classList.toggle('gone', left < Q.pace*500); }
+  if (t) t.textContent = Q.blitz ? sec + 's' : mmss(Math.floor(ms/1000));
+  if (msg) msg.textContent = Q.blitz ? (left ? '' : 'Finish this last one!') : left ? 'Speed bonus' : 'No rush, take your time!';
+  if (!Q.blitz) return;
   if (sec <= 5 && sec > 0 && Q.beep !== sec) { Q.beep = sec; sfx.tick(); }
-  if (ms <= 0) { pauseClock(); if (Q.blitz) endBlitz(); else timeUp(); }
+  if (!left) { pauseClock(); Q.over = true; const b = document.getElementById('endRound'); if (b) b.hidden = false; }
 }
-function drawBoost(){ const b = document.getElementById('boost'); if (b) { b.textContent = `+15 s (${Q.boosts})`; b.disabled = !Q.boosts || !Q.tTotal; } }
-function boost(){
-  if (!Q || Q.blitz || Q.boosts <= 0 || !Q.running || Q.locked) return;
-  Q.boosts--; Q.base += 15000; Q.tTotal += 15; sfx.coin(); drawBoost(); clockStep(); toast('+15 seconds!', CLOCK);
+
+/* After a slow or stuck answer, make the next question easier. Uses an easier one
+   already in the quest if there is one, or swaps one in, so the quest stays the same length. */
+function easeNext(q){
+  const next = Q.i + 1, end = Q.list.findIndex(x => x._retry), stop = end < 0 ? Q.list.length : end;
+  if (next >= stop) return false;
+  const acc = topicStats(), t = today();
+  const hard = x => { const a = acc[x.topic]; return x.lvl*3 + (x.type === 'num' ? 1 : 0) + (a && a[1] >= 3 ? 1 - a[0]/a[1] : .3)*2; };
+  const easier = x => !S.items[x.id]?.due && (q.lvl > 1 ? x.lvl < q.lvl : hard(x) < hard(q));
+  const best = list => list.map(x => [(q.lvl - x.lvl)*10 + hard(x) + Math.random()*.8, x]).sort((a,b) => a[0]-b[0])[0]?.[1];
+  const ahead = Q.list.slice(next, stop);
+  let pickd = best(ahead.filter(easier));
+  if (pickd) Q.list.splice(Q.list.indexOf(pickd), 1);
+  else {
+    const ids = new Set(Q.list.map(x => x.id));
+    pickd = best(BANK.filter(x => !ids.has(x.id) && S.items[x.id]?.last !== t && easier(x)));
+    if (!pickd) return false;
+    // Drop the last question that is not a due repeat; a dropped repeat stays due.
+    let out = stop - 1;
+    for (let i = stop - 1; i >= next; i--) if (!S.items[Q.list[i].id]?.due) { out = i; break; }
+    Q.list.splice(out, 1);
+  }
+  Q.list.splice(next, 0, Object.assign({}, pickd, {_ease:true}));
+  return true;
 }
-function timeUp(){ if (!Q || Q.locked) return; Q.timeouts++; answer(false, ansText(Q.list[Q.i]), null, true); }
 
 function platX(i){ return 40 + i * (620 / Math.max(1, Q.n0)); }
 function stripSvg(){
@@ -540,16 +567,15 @@ function qBody(q){
 }
 function renderQ(){
   const q = Q.list[Q.i], it = S.items[q.id];
-  const tag = Q.blitz ? 'Lightning round! ' : q._retry ? 'Fix-it round! ' : it && it.due ? 'Comeback question! ' : '';
+  const tag = Q.blitz ? 'Lightning round! ' : q._retry ? 'Fix-it round! ' : q._ease ? 'You can do this one! ' : it && it.due ? 'Comeback question! ' : '';
   const help = q.type === 'num' && q.a[0].includes(':') ? 'Type the ratio like 3:4 using the : key!' : HELP[q.type];
   document.getElementById('qa').innerHTML = `<div class="helper">${BUDDY}<div class="bubble"><span>${esc(tag + help)}</span><button class="ear" id="say">${SPEAKER}Read to me</button></div></div>
-    <div class="card">${qBody(q)}<div id="fb"></div></div>`;
-  Q.locked = false; Q.typed = '';
+    <div class="card">${qBody(q)}<div id="fb"></div>${Q.blitz ? '' : '<button class="reveal" id="reveal">Show me the answer</button>'}</div>`;
+  Q.locked = false; Q.typed = ''; Q.misses = 0; Q.armed = false;
   moveHopper();
   if (!Q.blitz) {
-    const sec = tSecs(q), box = document.getElementById('timer');
-    if (sec) { box.style.display = ''; startClock(sec); } else { pauseClock(); Q.tTotal = 0; box.style.display = 'none'; }
-    drawBoost();
+    document.getElementById('timer').style.display = clockOn() ? '' : 'none';
+    startClock(paceOf(q));
   }
 }
 function keyIn(k){
@@ -564,7 +590,7 @@ function keyIn(k){
     if (k === '.' && t.split(':').pop().includes('.')) return;
     t += k;
   }
-  Q.typed = t; document.getElementById('ans').textContent = t; sfx.tick();
+  Q.typed = t; const an = document.getElementById('ans'); an.textContent = t; an.classList.remove('wrong'); sfx.tick();
 }
 const nums = v => v.split(':').map(Number);
 function same(v, a){
@@ -575,13 +601,13 @@ function checkNum(q){
   const v = Q.typed || '';
   if (!v) return toast('Tap your answer on the number pad!');
   if (v.endsWith(':') || v.endsWith('.')) return toast('Finish your answer first!');
-  if (q.a.some(a => same(v, a))) return answer(true, ansText(q));
+  if (q.a.some(a => same(v, a))) return answer(true);
   const want = q.a[0];
   if (want.includes(':') && v.includes(':')) {
     const [a,b] = nums(v), [c,d] = nums(want);
     if (b && d && Math.abs(a/b - c/d) < 1e-9) { sfx.tick(); return toast(a > c ? 'Nearly! Now simplify it more.' : 'That ratio is equal, but read the question again!', BUDDY); }
   }
-  answer(false, ansText(q));
+  answer(false);
 }
 function record(q, ok){
   const t = today(), d = dayRec(t);
@@ -592,7 +618,7 @@ function record(q, ok){
   if (ok) { it.r++; if (it.due) { it.b++; it.due = it.b >= 3 ? null : addDays(t, [1,2,4][it.b]); } }
   else { it.w++; it.b = 0; it.due = addDays(t, 1); }
   it.last = t;
-  if (G) G.log('answer', {item: q.id, ok, topic: q.topic, lvl: q.lvl});
+  if (G) G.log('answer', {item: q.id, ok, topic: q.topic, lvl: q.lvl, sec: Q.blitz ? undefined : Math.round(clockMs()/1000)});
   return wasReview;
 }
 function award(xp, coins){
@@ -600,38 +626,47 @@ function award(xp, coins){
   d.xp += xp; S.xp += xp; S.coins += coins;
   if (Q) { Q.xp += xp; Q.coins += coins; const qc = document.getElementById('qc'); if (qc) qc.textContent = Q.coins; }
 }
-function lockOpts(q, chosenEl, ok){
+function lockOpts(q, chosenEl, ok, reveal){
   if (chosenEl) chosenEl.classList.add(ok ? 'right' : 'wrong');
-  document.querySelectorAll('.opt').forEach(b => { if (+b.dataset.i === q.a) b.classList.add('right'); b.disabled = true; });
+  document.querySelectorAll('.opt').forEach(b => { if (reveal && +b.dataset.i === q.a) b.classList.add('right'); b.disabled = true; });
   document.querySelectorAll('.pad button').forEach(b => b.disabled = true);
-  const an = document.getElementById('ans'); if (an) an.classList.add(ok ? 'right' : 'wrong');
-  const ck = document.getElementById('check'); if (ck) ck.remove();
-  const bo = document.getElementById('boost'); if (bo) bo.disabled = true;
+  const an = document.getElementById('ans'); if (an && Q.typed) an.classList.add(ok ? 'right' : 'wrong');
+  document.getElementById('check')?.remove(); document.getElementById('reveal')?.remove();
 }
-function answer(ok, right, chosenEl, timedOut){
-  if (Q.locked) return; Q.locked = true;
+const answerHtml = q => `<p>The answer is: <strong>${esc(ansText(q))}</strong></p>${q.tip ? `<p>${esc(q.tip)}</p>` : ''}`;
+function showAnswer(btn){
   const q = Q.list[Q.i];
-  const used = Q.tTotal && !Q.blitz ? (Q.tTotal*1000 - clockLeft())/1000 : null;
-  if (!Q.blitz) pauseClock();
-  ok ? sfx.good() : sfx.bad();
+  if (Q.locked) { btn.outerHTML = answerHtml(q); return; }
+  if (!Q.misses && !Q.armed) { Q.armed = true; btn.textContent = 'Sure? Tap again to see it'; return; }
+  answer(false, null, true);
+}
+/* The answer is shown only when she asks (shown = true). A wrong try keeps the question open. */
+function answer(ok, chosenEl, shown){
+  if (Q.locked) return;
+  const q = Q.list[Q.i];
   if (Q.blitz) {
+    Q.locked = true;
+    ok ? sfx.good() : sfx.bad();
     record(q, ok); Q.total++;
     if (ok) { Q.right++; if (q.type === 'num') S.stats.numOk++; const pl = document.getElementById('pl'+(Q.right-1)); if (pl) pl.setAttribute('fill', '#22c55e'); award(5, 2); confetti(12); }
-    moveHopper(); save(); checkLevel(); lockOpts(q, chosenEl, ok);
-    document.getElementById('fb').innerHTML = ok ? `<div class="fb good"><b>${pick(PRAISE)} +5 XP</b></div>` : `<div class="fb bad"><b>Answer: ${esc(right)}</b></div>`;
-    setTimeout(() => { if (!Q || !Q.blitz) return; Q.i++; if (Q.i >= Q.list.length) Q.list = Q.list.concat(shuffle(Q.list.slice(0))); renderQ(); }, ok ? 700 : 1700);
+    moveHopper(); save(); checkLevel(); lockOpts(q, chosenEl, ok, false);
+    document.getElementById('fb').innerHTML = ok ? `<div class="fb good"><b>${pick(PRAISE)} +5 XP</b></div>` : `<div class="fb try"><b>Not quite! You'll meet this one again.</b></div>`;
+    const round = Q;
+    setTimeout(() => { if (Q !== round) return; if (Q.over) return endBlitz(); Q.i++; if (Q.i >= Q.list.length) Q.list = Q.list.concat(shuffle(Q.list.slice(0))); renderQ(); }, ok ? 700 : 1300);
     return;
   }
+  ok ? sfx.good() : sfx.bad();
+  const secs = clockMs()/1000, firstTry = !Q.misses, done = ok || shown || Q.chal;
   let gain = '';
-  if (!q._retry) {
-    if (used !== null) { const d = dayRec(today()); d.sec = (d.sec||0) + used; d.tn = (d.tn||0) + 1; if (timedOut) d.to = (d.to||0) + 1; }
+  if (!ok) Q.misses++;
+  if (firstTry && !q._retry) {
     const review = record(q, ok);
-    const pl = document.getElementById('pl'+Q.total); if (pl) pl.setAttribute('fill', ok ? '#22c55e' : timedOut ? '#ffd23f' : '#ff5a5f');
+    const pl = document.getElementById('pl'+Q.total); if (pl) pl.setAttribute('fill', ok ? '#22c55e' : '#ffd23f');
     Q.total++; Q.res[Q.i] = ok;
     if (ok) {
       Q.right++; Q.combo++; S.stats.bestCombo = Math.max(S.stats.bestCombo, Q.combo);
       if (q.type === 'num') S.stats.numOk++;
-      const fast = used !== null && used <= Q.tTotal/2;
+      const fast = clockOn() && secs <= Q.pace;
       if (fast) { Q.speed++; S.stats.speed++; }
       const xp = 10 + (review ? 5 : 0) + (Q.combo >= 3 ? 5 : 0);
       const coins = (5 + (fast ? 3 : 0)) * (Q.fri ? 2 : 1);
@@ -643,18 +678,39 @@ function answer(ok, right, chosenEl, timedOut){
       if (!Q.retried[q.id] && !Q.chal) { Q.retried[q.id] = 1; Q.list.push(Object.assign({}, q, {_retry:true})); }
     }
     moveHopper();
-  } else {
-    Q.res[Q.i] = ok;
-    if (ok) { S.stats.fixed++; award(2, 0); gain = '<p class="plus">+2 XP for fixing it!</p>'; confetti(16); }
+  } else if (ok) {
+    if (q._retry) { Q.res[Q.i] = true; S.stats.fixed++; }
+    award(2, 0); gain = `<p class="plus">+2 XP for ${q._retry ? 'fixing it' : 'not giving up'}!</p>`; confetti(16);
   }
-  save(); checkLevel(); lockOpts(q, chosenEl, ok);
+  const fb = document.getElementById('fb');
+  if (!done) {
+    save(); checkLevel();
+    if (chosenEl) { chosenEl.classList.add('wrong'); chosenEl.disabled = true; }
+    const tried = Q.typed; Q.typed = '';
+    const an = document.getElementById('ans'); if (an) an.textContent = '';
+    fb.innerHTML = `<div class="fb try"><b>Not quite${tried ? `, it isn't ${esc(tried)}` : ''}. Have another go!</b></div>`;
+    return;
+  }
+  Q.locked = true; pauseClock();
+  if (!q._retry) noteTime(q, secs, shown ? 'shown' : ok ? (firstTry ? 'first' : 'later') : 'wrong');
+  save(); checkLevel(); lockOpts(q, chosenEl, ok, shown);
   const last = Q.i >= Q.list.length-1;
-  document.getElementById('fb').innerHTML = `<div class="fb ${ok?'good':timedOut?'bad timeup':'bad'}"><b>${ok ? pick(PRAISE) : timedOut ? "Time's up!" : 'Oops! Not quite'}</b>
-    ${!ok ? `<p>The answer is: <strong>${esc(right)}</strong></p>` : ''}
-    ${q.tip ? `<p>${esc(q.tip)}</p>` : ''}
-    ${!ok && !q._retry ? '<p>No worries, you get another go at the end!</p>' : ''}
+  fb.innerHTML = `<div class="fb ${ok ? 'good' : 'try'}"><b>${ok ? (firstTry ? pick(PRAISE) : 'You worked it out!') : shown ? "Let's see how it works" : 'Not quite!'}</b>
+    ${shown ? answerHtml(q) : ok ? (q.tip ? `<p>${esc(q.tip)}</p>` : '') : '<button class="reveal" id="reveal">Show me the answer</button>'}
+    ${shown && !q._retry && !Q.chal ? '<p>You get another go at the end!</p>' : ''}
     ${gain}<button class="btn" id="next">${last ? 'Finish!' : 'Next ➜'}</button></div>`;
   const nx = document.getElementById('next'); nx.focus({preventScroll:true}); nx.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+/* Keep how long each answer took, and ease the next question if this one was slow or stuck. */
+function noteTime(q, secs, how){
+  const d = dayRec(today()), sec = Math.min(600, Math.round(secs)); // a forgotten iPad should not skew the average
+  const slow = secs > Q.pace;
+  d.sec = (d.sec||0) + sec; d.tn = (d.tn||0) + 1;
+  if (slow) d.sl = (d.sl||0) + 1;
+  if (how === 'shown') d.sh = (d.sh||0) + 1;
+  const eased = (slow || how === 'shown' || Q.misses >= 2) && !Q.chal && easeNext(q);
+  S.times.push({d: today(), id: q.id, s: sec, r: how, sl: slow ? 1 : 0, e: eased ? 1 : 0});
+  S.times = S.times.slice(-120);
 }
 function finish(){
   if (Q.chal) { const r = Q; save(); Q = null; screen = 'end'; return finishChallenge(r); }
@@ -693,7 +749,7 @@ function endBlitz(){
   if (best) S.stats.blitzBest = r.right;
   save(); sfx.win(); confetti(best ? 90 : 40);
   show(hud() + `<section class="grid2"><div class="card map">${scene(S.wear, S.pet)}</div><div class="card side">
-    <h2 class="big">${best ? 'New best score!' : "Time's up!"}</h2>
+    <h2 class="big">${best ? 'New best score!' : 'Round over!'}</h2>
     <div class="stats"><div class="stat"><span>Right</span><b>${r.right}/${r.total}</b></div>
     <div class="stat"><span>Best ever</span><b>${S.stats.blitzBest}</b></div>
     <div class="stat"><span>XP</span><b>+${r.xp}</b></div><div class="stat"><span>Coins</span><b>+${r.coins}</b></div></div>
@@ -849,9 +905,10 @@ document.addEventListener('click', e => {
   if (id === 'quit') { pauseClock(); save(); Q = null; return go('home'); }
   if (id === 'next') { Q.i++; return Q.i >= Q.list.length ? finish() : renderQ(); }
   if (id === 'say') return readQ(q);
-  if (id === 'boost') return boost();
+  if (id === 'reveal') return showAnswer(b);
+  if (id === 'endRound') { if (Q.blitz && Q.over && !Q.locked) endBlitz(); return; }
   if (Q.locked) return;
-  if (b.classList.contains('opt')) return answer(+b.dataset.i === q.a, q.o[q.a], b);
+  if (b.classList.contains('opt')) return answer(+b.dataset.i === q.a, b);
   if (b.dataset.k) return keyIn(b.dataset.k);
   if (id === 'check' && q.type === 'num') return checkNum(q);
 });
