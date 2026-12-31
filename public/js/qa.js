@@ -14,7 +14,7 @@
   const SHARED_KEYS = ['owned', 'wear', 'pets', 'pet', 'eggs'];
   const GAMES = {
     english: { title: 'Word Quest', subject: 'English', path: '/games/word-quest/' },
-    maths: { title: 'Ratio Rush', subject: 'Maths', path: '/games/ratio-rush/' }
+    maths: { title: 'Maths Quest', subject: 'Maths', path: '/games/ratio-rush/' }
   };
   const DEFAULT_SETTINGS = {
     english: { dailyMinutes: 15, target: 400, perDay: 10, level: 'auto' },
@@ -214,12 +214,15 @@
   }
   async function tryOr(p, fallback) { try { return await p; } catch (e) { return fallback; } }
 
-  async function startGame(game) {
+  // Going back to a page the browser kept in memory would show, and then save, old progress.
+  addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
+
+  async function startGame(game, opts = {}) {
     const m = await me();
     if (!m || m.profile.role !== 'child') return goLogin();
     const uid = m.user.id, ck = k => `qa:${uid}:cache:${k}`;
     const [content, setRow, progRow, sharedRow, timeRow] = await Promise.all([
-      fetchJSON('/content/' + game + '.json'),
+      fetchJSON('/content/' + (opts.content || game) + '.json'),
       tryOr(must(sb.from('child_settings').select('settings').eq('child_id', uid).eq('game', game).maybeSingle()), undefined),
       tryOr(must(sb.from('progress').select('data').eq('child_id', uid).eq('game', game).maybeSingle()), undefined),
       tryOr(must(sb.from('progress').select('data').eq('child_id', uid).eq('game', 'shared').maybeSingle()), undefined),
@@ -292,6 +295,24 @@
     };
   }
 
+  /* ---------- friend challenges ---------- */
+  // The one-step questions from the new sets, in the shape the challenge screen plays.
+  // Their ids get a "v2-" in front, because a few match ids in the first set.
+  function challengeItems(game, c) {
+    const out = [];
+    for (const q of c.items) {
+      if (q.retired || q.steps || q.type === 'rewrite') continue;
+      const n = Object.assign({}, q, { id: 'v2-' + q.id });
+      if (q.pic) { if (!q.pic.balls) continue; n.pic = q.pic.balls; }
+      if (q.type === 'num' || q.type === 'ratio') { n.type = 'num'; n.a = [Array.isArray(q.a) ? q.a.join(':') : String(q.a)]; }
+      if (q.type === 'mcq') { const turn = [...q.id].reduce((a, x) => a + x.charCodeAt(0), 0) % q.o.length; n.o = q.o.map((_, i) => q.o[(i + turn) % q.o.length]); n.a = n.o.indexOf(q.o[q.a]); }
+      out.push(n);
+    }
+    return out;
+  }
+  // Questions a child has met in practice, whichever game it is.
+  const seenIn = d => { const l = (d && d.lab) || {}; return new Set([...(l.seen || []), ...Object.keys(l.seen2 || {})]); };
+
   /* ---------- for the home and parent pages ---------- */
   const api = {
     friends: () => must(sb.rpc('friend_list')),
@@ -325,6 +346,6 @@
     sb, configured, GAMES, SHARED_KEYS, DEFAULT_SETTINGS,
     today, monday, addDays, esc, ls, sleep, friendly, fetchJSON,
     childEmail, validUsername, session, me, signInChild, signInParent, signUpParent, resetParentPassword, signOut, createChild,
-    startGame
+    startGame, challengeItems, seenIn
   }, api);
 })();

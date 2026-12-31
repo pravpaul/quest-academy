@@ -11,10 +11,6 @@
   let ME = null, kids = [], sel = null, tab = 'summary', C = {}, D = null, adding = false, recovering = false;
 
   /* ---------- weekly summary maths (mirrors the games' own parent view) ---------- */
-  const LABEL = {
-    english: q => q.type === 'spell' ? `Spelling: ${q.w}` : q.type === 'spot' ? q.fix : q.type === 'jumble' ? q.w.join(' ') : q.q.replace('___', '[' + q.o[q.a] + ']'),
-    maths: q => `${q.q} → ${q.type === 'mcq' ? q.o[q.a] : (q.pre || '') + q.a[0] + (q.suf ? ' ' + q.suf : '')}`
-  };
   function topicStats(d, from) {
     const out = {};
     for (const [day, v] of Object.entries(d.days || {})) {
@@ -37,42 +33,52 @@
     const wk = d.start ? Math.floor(diff(d.start, today()) / 7) + 1 : 1;
     const lines = Object.entries(st).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).map(([k, [o, n]]) => `  ${c.topics[k] || k}: ${pct(o, n)}% (${o}/${n})`);
     const weak = Object.entries(all).filter(([, v]) => v[1] >= 3).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).slice(0, 3).map(([k]) => c.topics[k] || k);
-    const rev = Object.entries(d.items || {}).filter(([, v]) => v.due).map(([id]) => c.byId[id]).filter(Boolean).map(q => '  ' + LABEL[g](q));
     const out = [`${kid.nickname} · ${c.title} weekly summary`, `Week ${wk} (${ws} to ${we})`,
       `Days practised: ${w.days}/7 · Questions: ${w.n} · Accuracy: ${pct(w.ok, w.n)}% · XP: ${w.xp}/${s.target}`,
       `Day streak: ${d.streak || 0} · Total XP: ${d.xp || 0} · Badges: ${(d.badges || []).length}`];
-    if (g === 'maths') out.push(`Average time per question: ${w.tn ? Math.round(w.sec / w.tn) : '–'} s · Slow answers: ${w.sl} · Asked for the answer: ${w.sh} · Lightning best: ${(d.stats || {}).blitzBest || 0}`);
-    out.push('Topics this week:', ...(lines.length ? lines : ['  (none yet)']), `Weakest overall: ${weak.join(', ') || 'not enough data yet'}`,
-      `Still being reviewed (${rev.length}):`, ...(rev.length ? rev : ['  (none)']));
+    out.push(`Average time per question: ${w.tn ? Math.round(w.sec / w.tn) + ' s' : '–'} · Asked for the answer: ${w.sh}`,
+      'Topics this week:', ...(lines.length ? lines : ['  (none yet)']), `Weakest overall: ${weak.join(', ') || 'not enough data yet'}`, 'Rounds this week:');
+    const rounds = roundsOf(d).filter(r => String(r.at) >= ws);
+    out.push(...(rounds.length ? rounds.map(r => `  ${when(r)} · ${roundTitle(r)}: ${r.head || ''}${r.detail ? '\n     ' + r.detail : ''}`) : ['  (none yet)']));
     return out.join('\n');
   }
 
-  const HOW = { first: 'Right first time', later: 'Right after another try', shown: 'Asked for the answer', wrong: 'Missed' };
+  /* ---------- notes on each round, saved by the practice pages (js/play.js) ---------- */
+  const LEVELS = { 1: 'Easy', 2: 'Medium', 3: 'Hard' };
+  const roundsOf = d => ((d.lab || {}).rounds || []);
+  const when = r => new Date(r.at).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const roundTitle = r => `${r.kind && r.title && r.kind !== 'quest' ? r.kind + ', ' : ''}${r.title || r.kind || 'Round'} (${LEVELS[r.level] || ''})`;
+  function roundHtml(r) {
+    return `<li><span class="grow"><b>${esc(roundTitle(r))}</b> <span class="muted">${esc(when(r))}</span><br>${esc(r.head || '')}${r.detail ? `<br><span class="muted">${esc(r.detail)}</span>` : ''}
+      ${(r.chats || []).length ? `<details><summary>What was said with Bob</summary>${r.chats.map(c => `<p class="muted"><b>${esc(c.q)}</b></p>${c.talk.map(t => `<p><b>${esc(sel.nickname)}:</b> ${esc(t.q)}<br><b>Bob:</b> ${esc(t.a)}</p>`).join('')}`).join('')}</details>` : ''}</span></li>`;
+  }
+  function leftHtml(g, d) { // how many questions this child has not met yet
+    const seen = QA.seenIn(d), n = l => C[g].fresh.filter(q => q.lvl === l && !seen.has(q.id)).length;
+    return `<p class="muted">New ${g === 'maths' ? 'ratio ' : ''}questions left: Easy ${n(1)}, Medium ${n(2)}, Hard ${n(3)}. No question is ever given twice. When a level runs out, the nearest one fills in.${g === 'maths' ? ' Division questions are made fresh each time.' : ''}</p>`;
+  }
+
   function summaryCard(g) {
     const c = C[g], d = D.P[g] || {}, s = D.S[g], kid = sel;
     const ws = monday(), w = weekStats(d, ws), all = topicStats(d);
     const mins = Array.from({ length: 7 }, (_, i) => Math.round(((D.T[g] || {})[addDays(ws, i)] || 0) / 60));
     const maxM = Math.max(s.dailyMinutes || 15, ...mins, 1);
-    const rows = Object.keys(c.topics).map(k => { const a = all[k], p = a ? pct(a[0], a[1]) : null;
+    const rows = Object.keys(c.topics).filter(k => c.now[k] || all[k]).map(k => { const a = all[k], p = a ? pct(a[0], a[1]) : null;
       return `<div>${esc(c.topics[k])}</div><div class="bar"><i class="${p === null ? '' : p < 60 ? 'low' : p < 80 ? 'mid' : 'hi'}" style="width:${p || 0}%"></i></div><div>${p === null ? '–' : p + '%'} <span class="muted">(${a ? a[1] : 0})</span></div>`; }).join('');
-    const rev = Object.entries(d.items || {}).filter(([, v]) => v.due).sort((a, b) => b[1].w - a[1].w).slice(0, 12);
     const hist = Object.keys(d.days || {}).sort().reverse().slice(0, 14);
-    const times = (d.times || []).slice(-15).reverse();
     return `<div class="card"><h2>${esc(c.title)} <span class="muted">${esc(QA.GAMES[g].subject)}</span></h2>
       ${!d.days ? '<p class="muted">Not played yet.</p>' : ''}
       <div class="stats"><div class="stat"><span>Days this week</span><b>${w.days}/7</b></div>
         <div class="stat"><span>Accuracy this week</span><b>${pct(w.ok, w.n)}%</b></div>
         <div class="stat"><span>Weekly XP</span><b>${w.xp}/${s.target}</b></div>
         <div class="stat"><span>Day streak</span><b>${d.streak || 0}</b></div>
-        ${g === 'maths' ? `<div class="stat"><span>Avg time / question</span><b>${w.tn ? Math.round(w.sec / w.tn) + ' s' : '–'}</b></div><div class="stat"><span>Slow answers</span><b>${w.sl}</b></div><div class="stat"><span>Asked for the answer</span><b>${w.sh}</b></div><div class="stat"><span>Lightning best</span><b>${(d.stats || {}).blitzBest || 0}</b></div>` : ''}
+        <div class="stat"><span>Avg time / question</span><b>${w.tn ? Math.round(w.sec / w.tn) + ' s' : '–'}</b></div><div class="stat"><span>Asked for the answer</span><b>${w.sh}</b></div>
       </div>
       <h3>Minutes played this week <span class="muted">limit ${s.dailyMinutes ? s.dailyMinutes + ' min/day' : 'none'}</span></h3>
       <div class="week">${mins.map((m, i) => `<div><span>${m}</span><i class="${s.dailyMinutes && m >= s.dailyMinutes ? 'over' : ''}" style="height:${Math.round(m / maxM * 70)}px"></i><span>${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][i]}</span></div>`).join('')}</div>
       <h3>Accuracy by topic <span class="muted">all time</span></h3><div class="tb">${rows}</div>
-      <details><summary>Questions still being practised (${Object.values(d.items || {}).filter(v => v.due).length})</summary>
-        ${rev.length ? `<table><tr><th>Question</th><th>Missed</th><th>Next</th></tr>${rev.map(([id, v]) => { const q = c.byId[id]; return q ? `<tr><td>${esc(LABEL[g](q))}</td><td>${v.w}</td><td>${esc(v.due)}</td></tr>` : ''; }).join('')}</table>` : '<p class="muted">Nothing in review.</p>'}</details>
-      ${g === 'maths' ? `<details><summary>How long the latest answers took</summary>
-        ${times.length ? `<table><tr><th>Question</th><th>Time</th><th>Result</th></tr>${times.map(x => { const q = c.byId[x.id]; return q ? `<tr><td>${esc(q.q)}</td><td>${Math.floor(x.s / 60)}:${String(x.s % 60).padStart(2, '0')}${x.sl ? ' (slow)' : ''}</td><td>${HOW[x.r] || ''}${x.e ? '. Next one made easier' : ''}</td></tr>` : ''; }).join('')}</table>` : '<p class="muted">No answers timed yet.</p>'}</details>` : ''}
+      ${leftHtml(g, d)}
+      <h3>Latest rounds</h3>
+      ${roundsOf(d).length ? `<ul class="list">${roundsOf(d).slice(0, 3).map(roundHtml).join('')}</ul>${roundsOf(d).length > 3 ? `<details><summary>Earlier rounds (${roundsOf(d).length - 3})</summary><ul class="list">${roundsOf(d).slice(3).map(roundHtml).join('')}</ul></details>` : ''}` : '<p class="muted">No rounds yet.</p>'}
       <details><summary>Last 14 days</summary>
         ${hist.length ? `<table><tr><th>Date</th><th>Questions</th><th>Correct</th><th>XP</th></tr>${hist.map(day => { const v = d.days[day]; return `<tr><td>${esc(day)}${v.done ? ' ✓' : ''}</td><td>${v.n || 0}</td><td>${v.ok || 0}</td><td>${v.xp || 0}</td></tr>`; }).join('')}</table>` : '<p class="muted">No practice yet.</p>'}</details>
       <button class="btn white small" data-copy="${g}">Copy weekly summary</button>
@@ -85,8 +91,9 @@
       <label>Daily time limit${sel_('dailyMinutes', [[0, 'No limit'], [5, '5 minutes'], [10, '10 minutes'], [15, '15 minutes'], [20, '20 minutes'], [25, '25 minutes'], [30, '30 minutes'], [40, '40 minutes'], [45, '45 minutes'], [60, '1 hour']], s.dailyMinutes)}</label>
       <label>Weekly XP target (opens the treasure chest)<input name="target" type="number" inputmode="numeric" min="50" step="50" value="${s.target}"></label>
       <label>Questions in the daily quest${sel_('perDay', [6, 8, 10, 12, 15].map(v => [v, v]), s.perDay)}</label>
-      <label>Difficulty${sel_('level', [['auto', 'Auto (rises each week)'], ['1', 'Level 1'], ['2', 'Level 2'], ['3', 'Level 3']], s.level)}</label>
-      ${g === 'maths' ? `<label>Speed bonus time (never cuts off a question)${sel_('timer', [['auto', 'Auto (60/75/90 s by level)'], ['30', '30 s'], ['45', '45 s'], ['60', '60 s'], ['90', '90 s'], ['120', '2 minutes'], ['0', 'Hide the clock']], s.timer)}</label>` : ''}
+      <label>Difficulty${sel_('level', [['1', 'Easy'], ['2', 'Medium'], ['3', 'Hard'], ['auto', 'Auto (Easy for 2 weeks, then Medium, Hard from week 8)']], s.level)}</label>
+      ${g === 'maths' ? `<label class="switch"><input type="checkbox" name="bobAI" ${s.bobAI === true ? 'checked' : ''}> Let Bob the helper talk using AI</label>
+      <p class="muted">Off: Bob gives written hints. On: your child can speak or type to Bob, and their words and the question on screen are sent to an AI (Claude, by Anthropic) for a reply. No name or login is sent. You can read the chats on the Weekly summary page. AI can make mistakes. Up to 40 replies a day.</p>` : ''}
       <button class="btn blue small" type="submit">Save ${esc(C[g].title)} settings</button>
       <p class="muted">Changes apply the next time the game is opened.</p></form>`;
   }
@@ -165,8 +172,8 @@
   async function loadContent() {
     for (const g of Object.keys(QA.GAMES)) {
       if (C[g]) continue;
-      const c = await QA.fetchJSON(`/content/${g}.json`);
-      c.byId = {}; c.items.forEach(q => { c.byId[q.id] = q; });
+      const [c, v2] = await Promise.all([QA.fetchJSON(`/content/${g}.json`), QA.fetchJSON(`/content/${g}-v2.json`)]);
+      c.title = QA.GAMES[g].title; c.now = v2.topics; c.topics = Object.assign({}, c.topics, v2.topics); c.fresh = v2.items.filter(q => !q.retired);
       C[g] = c;
     }
   }
@@ -235,7 +242,7 @@
       if (f.dataset.settings) {
         const g = f.dataset.settings, s = Object.assign({}, D.S[g]);
         s.dailyMinutes = +v('dailyMinutes'); s.target = Math.max(50, Math.round(+v('target') || 400)); s.perDay = +v('perDay'); s.level = v('level');
-        if (g === 'maths') s.timer = v('timer');
+        if (g === 'maths') s.bobAI = f.elements.bobAI.checked;
         await QA.saveSettings(sel.id, g, s); D.S[g] = s; toast('Settings saved');
       }
       if (f.id === 'nickForm') { await QA.setNickname(sel.id, v('n').trim()); sel.nickname = v('n').trim(); toast('Nickname saved'); render(); return; }

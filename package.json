@@ -1,0 +1,9 @@
+{
+  "name": "quest-academy",
+  "private": true,
+  "type": "commonjs",
+  "description": "Only for netlify/functions. The website itself has no build step.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0"
+  }
+}

@@ -1,0 +1,10228 @@
+{
+"levels": {
+"1": "Easy",
+"2": "Medium",
+"3": "Hard"
+},
+"levelInfo": {
+"1": "small numbers and lots of pictures. Every story sum is broken into steps.",
+"2": "Grade 6 classwork. Story sums are still in steps, and a few stories have a number she doesn’t need.",
+"3": "exam-style stories with bigger divisions. She has to spot what is missing or not needed."
+},
+"topics": {
+"div": "Division",
+"write": "Order in a ratio",
+"whole": "Part of all",
+"equiv": "Same ratios",
+"simplest": "Simplest form",
+"share": "Sharing",
+"units": "Same units",
+"unitary": "Find one first",
+"prop": "Proportion"
+},
+"old": {
+"w1": "Writing ratios",
+"w2": "Writing ratios",
+"w3": "Same ratios",
+"w4": "Same ratios",
+"w5": "Simplest form",
+"w6": "Simplest form",
+"w7": "Sharing",
+"w8": "Sharing",
+"w9": "Same units",
+"w10": "Find one first",
+"w11": "Proportion",
+"w12": "Find one first",
+"e1": "Writing ratios",
+"e2": "Writing ratios",
+"e3": "Writing ratios",
+"e4": "Writing ratios",
+"e5": "Same ratios",
+"e6": "Same ratios",
+"e7": "Same ratios",
+"e8": "Same ratios",
+"e9": "Simplest form",
+"e10": "Simplest form",
+"e11": "Simplest form",
+"e12": "Simplest form",
+"e13": "Sharing",
+"e14": "Sharing",
+"e15": "Sharing",
+"e16": "Sharing",
+"e17": "Same units",
+"e18": "Same units",
+"e19": "Same units",
+"e20": "Find one first",
+"e21": "Find one first",
+"e22": "Find one first",
+"e23": "Find one first",
+"e24": "Proportion",
+"e25": "Proportion",
+"e26": "Proportion",
+"e27": "Proportion",
+"m1": "Writing ratios",
+"m2": "Writing ratios",
+"m3": "Writing ratios",
+"m4": "Writing ratios",
+"m5": "Same ratios",
+"m6": "Same ratios",
+"m7": "Same ratios",
+"m8": "Same ratios",
+"m9": "Simplest form",
+"m10": "Simplest form",
+"m11": "Simplest form",
+"m12": "Simplest form",
+"m13": "Sharing",
+"m14": "Sharing",
+"m15": "Sharing",
+"m16": "Sharing",
+"m17": "Same units",
+"m18": "Same units",
+"m19": "Same units",
+"m20": "Same units",
+"m21": "Same units",
+"m22": "Find one first",
+"m23": "Find one first",
+"m24": "Find one first",
+"m25": "Find one first",
+"m26": "Proportion",
+"m27": "Proportion",
+"m28": "Proportion",
+"m29": "Proportion",
+"m30": "Proportion",
+"h1": "Writing ratios",
+"h2": "Writing ratios",
+"h3": "Writing ratios",
+"h4": "Same ratios",
+"h5": "Same ratios",
+"h6": "Same ratios",
+"h7": "Simplest form",
+"h8": "Simplest form",
+"h9": "Simplest form",
+"h10": "Simplest form",
+"h11": "Sharing",
+"h12": "Sharing",
+"h13": "Sharing",
+"h14": "Sharing",
+"h15": "Same units",
+"h16": "Same units",
+"h17": "Same units",
+"h18": "Same units",
+"h19": "Find one first",
+"h20": "Find one first",
+"h21": "Find one first",
+"h22": "Find one first",
+"h23": "Find one first",
+"h24": "Find one first",
+"h25": "Proportion",
+"h26": "Proportion",
+"h27": "Proportion",
+"h28": "Proportion",
+"h29": "Proportion",
+"h30": "Proportion"
+},
+"words": {
+"ratio": "A way to compare two amounts. 2 : 3 means 2 of one thing for every 3 of another.",
+"simplest form": "The smallest whole numbers you can use. 12 : 15 in simplest form is 4 : 5.",
+"parts": "Equal-sized shares. Every part has the same amount in it.",
+"equally": "Everyone gets the same number.",
+"fraction": "A number like 3/5, with one number on top of another."
+},
+"items": [
+{
+"id": "a1",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A box has 3 red blocks and 4 blue blocks. Write the ratio of blue to red.",
+"tip": "Blue is said first, so 4 goes first.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Blue",
+"Red"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+4,
+3
+],
+"h": [
+"Blue goes in the first box. How many blue blocks are there?"
+],
+"lab": [
+"blue",
+"red"
+],
+"pic": {
+"balls": [
+[
+3,
+"#ef4444",
+"red"
+],
+[
+4,
+"#3b82f6",
+"blue"
+]
+]
+}
+},
+{
+"id": "a2",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "Zara has 3 cats and 1 dog. Write the ratio of dogs to cats.",
+"tip": "Dogs are said first: 1 dog, then 3 cats.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Dogs",
+"Cats"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+1,
+3
+],
+"h": [
+"Dogs go in the first box. How many dogs does Zara have?"
+],
+"lab": [
+"dogs",
+"cats"
+],
+"soft": 1
+},
+{
+"id": "a3",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A cricket team has 5 bats and 4 balls. Write the ratio of balls to bats.",
+"tip": "Balls are said first: 4 balls, then 5 bats.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Balls",
+"Bats"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+4,
+5
+],
+"h": [
+"Balls go in the first box. How many balls are there?"
+],
+"lab": [
+"balls",
+"bats"
+]
+},
+{
+"id": "a4",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A garden has 7 roses and 2 lilies. Write the ratio of roses to lilies.",
+"tip": "Roses are said first: 7 roses, then 2 lilies.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Roses",
+"Lilies"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+7,
+2
+],
+"h": [
+"Roses go in the first box. How many roses are there?"
+],
+"lab": [
+"roses",
+"lilies"
+],
+"soft": 1
+},
+{
+"id": "a5",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A bag has 2 green beads and 3 yellow beads. Write the ratio of green beads to all the beads.",
+"tip": "“All” means every bead. So green counts in “all” too.",
+"read": {
+"q": "We compare green beads with what?",
+"o": [
+"All the beads",
+"Only the yellow beads"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many beads are there in all?",
+"a": 5,
+"h": "Count every bead, green and yellow."
+},
+{
+"q": "Write green : all.",
+"a": [
+2,
+5
+],
+"h": "Green goes first. Then the number for all the beads.",
+"lab": [
+"green",
+"all"
+]
+}
+],
+"pic": {
+"balls": [
+[
+2,
+"#22c55e",
+"green"
+],
+[
+3,
+"#facc15",
+"yellow"
+]
+]
+}
+},
+{
+"id": "a6",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A bowl has 4 mangoes and 3 apples. Write the ratio of apples to all the fruit.",
+"tip": "All the fruit is 4 + 3 = 7. So the ratio is 3 : 7.",
+"read": {
+"q": "We compare apples with what?",
+"o": [
+"All the fruit",
+"Only the mangoes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many fruits are there in all?",
+"a": 7,
+"h": "Add the mangoes and the apples."
+},
+{
+"q": "Write apples : all.",
+"a": [
+3,
+7
+],
+"h": "Apples go first. Then the number for all the fruit.",
+"lab": [
+"apples",
+"all"
+]
+}
+]
+},
+{
+"id": "a7",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One robot needs 3 batteries. How many batteries do 5 robots need?",
+"tip": "5 robots need 5 × 3 = 15 batteries.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"batteries for 5 robots",
+"batteries for 1 robot",
+"robots there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 15,
+"h": [
+"Count in threes, once for each robot."
+],
+"suf": "batteries",
+"soft": 1,
+"pic": {
+"table": [
+[
+"Robots",
+1,
+5
+],
+[
+"Batteries",
+3,
+"?"
+]
+]
+}
+},
+{
+"id": "a8",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Pink paint needs 1 tin of red for every 2 tins of white. Leo uses 6 tins of red. How many tins of white does he need?",
+"tip": "What you do to one side, you do to the other side.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"tins of white",
+"tins of red",
+"tins of pink"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "Red went from 1 tin to 6 tins. How many times bigger is that?",
+"a": 6,
+"h": "1 times what makes 6?"
+},
+{
+"q": "So how many tins of white?",
+"a": 12,
+"h": "Make the white 6 times bigger too. 2 × 6.",
+"suf": "tins"
+}
+],
+"pic": {
+"table": [
+[
+"Red",
+1,
+6
+],
+[
+"White",
+2,
+"?"
+]
+]
+}
+},
+{
+"id": "a9",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "Find the missing number.  1 : 3 = 2 : ___",
+"tip": "Both sides double. 3 × 2 = 6.",
+"a": 6,
+"h": [
+"1 became 2, so it doubled. Double the 3 too."
+],
+"soft": 1
+},
+{
+"id": "a10",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 6 : 8 as small as you can.",
+"tip": "Divide both sides by the same number.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 6 ÷ 2?",
+"a": 3,
+"h": "Share 6 into 2 equal groups.",
+"div": [
+6,
+2
+]
+},
+{
+"q": "What is 8 ÷ 2?",
+"a": 4,
+"h": "Share 8 into 2 equal groups.",
+"div": [
+8,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+3,
+4
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a11",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 10 : 15 as small as you can.",
+"tip": "Divide both sides by the same number.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 10 ÷ 5?",
+"a": 2,
+"h": "Count in fives up to 10.",
+"div": [
+10,
+5
+]
+},
+{
+"q": "What is 15 ÷ 5?",
+"a": 3,
+"h": "Count in fives up to 15.",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+2,
+3
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a13",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Raj and Sia share 8 kites. Raj gets 1 part and Sia gets 3 parts. How many kites does Sia get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"kites for Sia",
+"kites for Raj",
+"kites in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add Raj’s part and Sia’s parts."
+},
+{
+"q": "Share 8 kites into 4 parts. How many in one part?",
+"a": 2,
+"h": "Count in fours up to 8.",
+"div": [
+8,
+4
+]
+},
+{
+"q": "Sia gets 3 parts. How many kites is that?",
+"a": 6,
+"h": "Each part is 2 kites."
+}
+],
+"pic": {
+"bars": [
+[
+"Raj",
+1
+],
+[
+"Sia",
+3
+]
+],
+"total": "8 kites"
+}
+},
+{
+"id": "a14",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Eva and Tom share 25 shells. Eva gets 2 parts and Tom gets 3 parts. How many shells does Eva get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"shells for Eva",
+"shells for Tom",
+"shells in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add Eva’s parts and Tom’s parts."
+},
+{
+"q": "Share 25 shells into 5 parts. How many in one part?",
+"a": 5,
+"h": "Count in fives up to 25.",
+"div": [
+25,
+5
+]
+},
+{
+"q": "Eva gets 2 parts. How many shells is that?",
+"a": 10,
+"h": "Each part is 5 shells."
+}
+],
+"pic": {
+"bars": [
+[
+"Eva",
+2
+],
+[
+"Tom",
+3
+]
+],
+"total": "25 shells"
+}
+},
+{
+"id": "a15",
+"topic": "units",
+"lvl": 1,
+"type": "steps",
+"q": "A pencil is 10 cm long. A stick is 1 metre long. Write the ratio of the pencil to the stick.",
+"tip": "Change to the same unit first. Then make it small.",
+"read": {
+"q": "Are both lengths in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "First use the same unit. 1 metre is how many cm?",
+"a": 100,
+"h": "A long ruler of 1 metre goes up to this number.",
+"suf": "cm"
+},
+{
+"q": "Now make 10 : 100 as small as you can.",
+"a": [
+1,
+10
+],
+"h": "Divide both sides by 10.",
+"lab": [
+"pencil",
+"stick"
+]
+}
+]
+},
+{
+"id": "a16",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "3 samosas cost ₹18. How much do 4 samosas cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find…",
+"o": [
+"the cost of 4 samosas",
+"the cost of 3 samosas",
+"how many samosas there are"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 samosa cost? Which sum tells us?",
+"o": [
+"18 ÷ 3",
+"18 × 3",
+"3 ÷ 18"
+],
+"a": "18 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 18. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 samosa cost?",
+"a": 6,
+"h": "Share ₹18 between 3 samosas.",
+"pre": "₹",
+"div": [
+18,
+3
+]
+},
+{
+"q": "How much do 4 samosas cost? Which sum tells us?",
+"o": [
+"6 × 4",
+"6 ÷ 4",
+"6 + 4"
+],
+"a": "6 × 4",
+"why": [
+"",
+"We divided to find one. Now we want 4 of them. Will that be more or less than one?",
+"We need 6 again and again, 4 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 4 lots of 6.",
+"say": "Now we know 1 is 6. We need 4 of them. Will that be more than 6, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 4 samosas cost?",
+"a": 24,
+"h": "Each samosa is ₹6. Work out 4 × 6.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a17",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "5 bus tickets cost ₹50. How much do 3 bus tickets cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find…",
+"o": [
+"the cost of 3 tickets",
+"the cost of 5 tickets",
+"how many buses there are"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 ticket cost? Which sum tells us?",
+"o": [
+"50 ÷ 5",
+"50 × 5",
+"5 ÷ 50"
+],
+"a": "50 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 50. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 ticket cost?",
+"a": 10,
+"h": "Share ₹50 between 5 tickets.",
+"pre": "₹",
+"div": [
+50,
+5
+]
+},
+{
+"q": "How much do 3 tickets cost? Which sum tells us?",
+"o": [
+"10 × 3",
+"10 ÷ 3",
+"10 + 3"
+],
+"a": "10 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 10 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 10.",
+"say": "Now we know 1 is 10. We need 3 of them. Will that be more than 10, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 tickets cost?",
+"a": 30,
+"h": "Each ticket is ₹10. Work out 3 × 10.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a18",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "2 caps cost ₹16. How much do 5 caps cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"5 caps",
+"2 caps",
+"7 caps"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 cap cost? Which sum tells us?",
+"o": [
+"16 ÷ 2",
+"16 × 2",
+"2 ÷ 16"
+],
+"a": "16 ÷ 2",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 2 together: that is 16. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 cap cost?",
+"a": 8,
+"h": "Share ₹16 between 2 caps.",
+"pre": "₹",
+"div": [
+16,
+2
+]
+},
+{
+"q": "How much do 5 caps cost? Which sum tells us?",
+"o": [
+"8 × 5",
+"8 ÷ 5",
+"8 + 5"
+],
+"a": "8 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 8 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 8.",
+"say": "Now we know 1 is 8. We need 5 of them. Will that be more than 8, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 5 caps cost?",
+"a": 40,
+"h": "Each cap is ₹8. Work out 5 × 8.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b1",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A tree has 12 parrots and 8 crows. Write the ratio of crows to parrots in simplest form.",
+"tip": "Start with 8 : 12. Then divide both sides by 4.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Crows",
+"Parrots"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Crows are first. What is 8 ÷ 4?",
+"a": 2,
+"h": "Count in fours up to 8.",
+"div": [
+8,
+4
+]
+},
+{
+"q": "Now parrots. What is 12 ÷ 4?",
+"a": 3,
+"h": "Count in fours up to 12.",
+"div": [
+12,
+4
+]
+},
+{
+"q": "Write crows : parrots.",
+"a": [
+2,
+3
+],
+"h": "Put crows in the first box.",
+"lab": [
+"crows",
+"parrots"
+]
+}
+]
+},
+{
+"id": "b2",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "Tara is 11 years old. She has 6 storybooks and 10 comics. Write the ratio of storybooks to comics in simplest form.",
+"tip": "Her age doesn’t matter here. Use 6 : 10 and divide both sides by 2.",
+"read": {
+"q": "Which number do we not need?",
+"o": [
+"11",
+"6",
+"10"
+],
+"a": 0,
+"s": 0
+},
+"steps": [
+{
+"q": "What is 6 ÷ 2?",
+"a": 3,
+"h": "Half of 6.",
+"div": [
+6,
+2
+]
+},
+{
+"q": "What is 10 ÷ 2?",
+"a": 5,
+"h": "Half of 10.",
+"div": [
+10,
+2
+]
+},
+{
+"q": "Write storybooks : comics.",
+"a": [
+3,
+5
+],
+"h": "Put storybooks in the first box.",
+"lab": [
+"storybooks",
+"comics"
+]
+}
+]
+},
+{
+"id": "b3",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A dance class has 9 girls and 6 boys. Write the ratio of girls to all the children, in simplest form.",
+"tip": "“All the children” means girls and boys together.",
+"read": {
+"q": "We compare girls with what?",
+"o": [
+"All the children",
+"Only the boys"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many children are there in all?",
+"a": 15,
+"h": "Add the girls and the boys."
+},
+{
+"q": "Now make girls : all, which is 9 : 15, as small as you can.",
+"a": [
+3,
+5
+],
+"h": "Divide both sides by 3.",
+"lab": [
+"girls",
+"all"
+]
+}
+]
+},
+{
+"id": "b5",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  3 : 5 = 12 : ___",
+"tip": "Both sides are multiplied by 4.",
+"steps": [
+{
+"q": "3 became 12. How many times bigger is that?",
+"a": 4,
+"h": "3 times what makes 12?",
+"div": [
+12,
+3
+]
+},
+{
+"q": "Make the 5 bigger in the same way. What is the missing number?",
+"a": 20,
+"h": "Work out 5 × 4."
+}
+]
+},
+{
+"id": "b6",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  ___ : 4 = 15 : 20",
+"tip": "Both sides are divided by 5.",
+"steps": [
+{
+"q": "Going from 20 to 4 is dividing. Divide by what?",
+"a": 5,
+"h": "How many fours make 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Divide 15 by 5 too. What is the missing number?",
+"a": 3,
+"h": "Count in fives up to 15.",
+"div": [
+15,
+5
+]
+}
+]
+},
+{
+"id": "b7",
+"topic": "equiv",
+"lvl": 2,
+"type": "mcq",
+"q": "Which ratio is the same as 2 : 5?",
+"tip": "2 × 3 = 6 and 5 × 3 = 15. So 6 : 15 is the same.",
+"o": [
+"6 : 15",
+"5 : 2",
+"4 : 7",
+"6 : 10"
+],
+"a": 0,
+"h": [
+"Multiply both 2 and 5 by the same number.",
+"Try multiplying both by 3."
+]
+},
+{
+"id": "b8",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 16 : 20 in simplest form.",
+"tip": "Divide both sides by the same number.",
+"steps": [
+{
+"q": "Both numbers divide by 4. What is 16 ÷ 4?",
+"a": 4,
+"h": "Count in fours up to 16.",
+"div": [
+16,
+4
+]
+},
+{
+"q": "What is 20 ÷ 4?",
+"a": 5,
+"h": "Count in fours up to 20.",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+4,
+5
+],
+"h": "Put your answers in the same order."
+}
+]
+},
+{
+"id": "b9",
+"topic": "simplest",
+"lvl": 2,
+"type": "ratio",
+"q": "Write 30 : 40 in simplest form.",
+"tip": "30 ÷ 10 = 3 and 40 ÷ 10 = 4.",
+"a": [
+3,
+4
+],
+"h": [
+"Both numbers end in 0. Divide both by 10."
+]
+},
+{
+"id": "b10",
+"topic": "simplest",
+"lvl": 2,
+"type": "ratio",
+"q": "Write 15 : 25 in simplest form.",
+"tip": "15 ÷ 5 = 3 and 25 ÷ 5 = 5.",
+"a": [
+3,
+5
+],
+"h": [
+"Both numbers are in the 5 times table."
+]
+},
+{
+"id": "b11",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Ira and Jay share 30 beads in the ratio 2 : 3. How many beads does Ira get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"beads for Ira",
+"beads for Jay",
+"beads in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add the two numbers in the ratio."
+},
+{
+"q": "How many beads are in one part?",
+"a": 6,
+"h": "Share 30 beads into 5 parts.",
+"div": [
+30,
+5
+]
+},
+{
+"q": "How many beads does Ira get?",
+"a": 12,
+"h": "Ira’s name is first, so Ira gets 2 parts."
+}
+],
+"pic": {
+"bars": [
+[
+"Ira",
+2
+],
+[
+"Jay",
+3
+]
+],
+"total": "30 beads"
+}
+},
+{
+"id": "b12",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Meg is 12 and Ana is 10. They share ₹50 in the ratio 1 : 4. How much money does Ana get?",
+"tip": "Their ages don’t matter. Count the parts, find one part, then multiply.",
+"read": {
+"q": "Which numbers do we not need?",
+"o": [
+"12 and 10",
+"1 and 4",
+"Only 50"
+],
+"a": 0,
+"s": 0
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add the two numbers in the ratio."
+},
+{
+"q": "How much money is one part?",
+"a": 10,
+"h": "Share ₹50 into 5 parts.",
+"pre": "₹",
+"div": [
+50,
+5
+]
+},
+{
+"q": "How much does Ana get?",
+"a": 40,
+"h": "Ana is second, so she gets 4 parts.",
+"pre": "₹"
+}
+],
+"pic": {
+"bars": [
+[
+"Meg",
+1
+],
+[
+"Ana",
+4
+]
+],
+"total": "₹50"
+}
+},
+{
+"id": "b13",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "A camp has 28 people. The ratio of children to grown-ups is 3 : 1. How many children are there?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"children",
+"grown-ups",
+"people at the camp in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add the two numbers in the ratio."
+},
+{
+"q": "How many people are in one part?",
+"a": 7,
+"h": "Share 28 people into 4 parts.",
+"div": [
+28,
+4
+]
+},
+{
+"q": "How many children are there?",
+"a": 21,
+"h": "Children are first, so they are 3 parts."
+}
+],
+"pic": {
+"bars": [
+[
+"Children",
+3
+],
+[
+"Grown-ups",
+1
+]
+],
+"total": "28 people"
+}
+},
+{
+"id": "b14",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A toy car is 25 cm long. A toy train is 1 metre long. Write the ratio of the car to the train in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both lengths in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 metre is how many cm?",
+"a": 100,
+"h": "It is ten tens.",
+"suf": "cm"
+},
+{
+"q": "Now write 25 : 100 in simplest form.",
+"a": [
+1,
+4
+],
+"h": "How many 25s make 100?",
+"lab": [
+"car",
+"train"
+]
+}
+]
+},
+{
+"id": "b15",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A song lasts 5 minutes. A film lasts 1 hour. Write the ratio of the song to the film in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both times in the same unit?",
+"o": [
+"No, one is in minutes and one is in hours",
+"Yes, both are in minutes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 hour is how many minutes?",
+"a": 60,
+"h": "The minute hand goes once round the clock.",
+"suf": "minutes"
+},
+{
+"q": "What is 60 ÷ 5?",
+"a": 12,
+"h": "Count in fives up to 60.",
+"div": [
+60,
+5
+]
+},
+{
+"q": "Now write 5 : 60 in simplest form.",
+"a": [
+1,
+12
+],
+"h": "Divide both sides by 5.",
+"lab": [
+"song",
+"film"
+]
+}
+]
+},
+{
+"id": "b16",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "4 plates of idli cost ₹80. How much do 3 plates cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 plates",
+"4 plates",
+"1 idli"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 plate cost? Which sum tells us?",
+"o": [
+"80 ÷ 4",
+"80 × 4",
+"4 ÷ 80"
+],
+"a": "80 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 80. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 plate cost?",
+"a": 20,
+"h": "Share ₹80 between 4 plates. 8 ÷ 4 = 2, so 80 ÷ 4 is …",
+"pre": "₹",
+"div": [
+80,
+4
+]
+},
+{
+"q": "How much do 3 plates cost? Which sum tells us?",
+"o": [
+"20 × 3",
+"20 ÷ 3",
+"20 + 3"
+],
+"a": "20 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 20 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 20.",
+"say": "Now we know 1 is 20. We need 3 of them. Will that be more than 20, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 plates cost?",
+"a": 60,
+"h": "Each plate is ₹20. Work out 3 × 20.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b17",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "5 boxes hold 45 crayons. Every box holds the same number. How many crayons are in 2 boxes?",
+"tip": "Find one box first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"crayons in 2 boxes",
+"crayons in 5 boxes",
+"boxes there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many crayons are in 1 box? Which sum tells us?",
+"o": [
+"45 ÷ 5",
+"45 × 5",
+"5 ÷ 45"
+],
+"a": "45 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 45. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many crayons are in 1 box?",
+"a": 9,
+"h": "Share 45 crayons into 5 boxes.",
+"div": [
+45,
+5
+]
+},
+{
+"q": "How many crayons are in 2 boxes? Which sum tells us?",
+"o": [
+"9 × 2",
+"9 ÷ 2",
+"9 + 2"
+],
+"a": "9 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 9 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 9.",
+"say": "Now we know 1 is 9. We need 2 of them. Will that be more than 9, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many crayons are in 2 boxes?",
+"a": 18,
+"h": "Each box has 9. Work out 2 × 9."
+}
+]
+},
+{
+"id": "b18",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "A tap fills 3 buckets in 18 minutes. How long does it take to fill 5 buckets?",
+"tip": "Find one bucket first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"minutes for 5 buckets",
+"minutes for 3 buckets",
+"buckets it fills"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How long does 1 bucket take? Which sum tells us?",
+"o": [
+"18 ÷ 3",
+"18 × 3",
+"3 ÷ 18"
+],
+"a": "18 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 18. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How long does 1 bucket take?",
+"a": 6,
+"h": "Share 18 minutes between 3 buckets.",
+"suf": "minutes",
+"div": [
+18,
+3
+]
+},
+{
+"q": "How long do 5 buckets take? Which sum tells us?",
+"o": [
+"6 × 5",
+"6 ÷ 5",
+"6 + 5"
+],
+"a": "6 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 6 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 6.",
+"say": "Now we know 1 is 6. We need 5 of them. Will that be more than 6, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How long do 5 buckets take?",
+"a": 30,
+"h": "Each bucket takes 6 minutes. Work out 5 × 6.",
+"suf": "minutes"
+}
+]
+},
+{
+"id": "b19",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 4 : 5 equal to 8 : 10?",
+"tip": "4 × 2 = 8 and 5 × 2 = 10. They are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"Double both numbers in 4 : 5. What do you get?"
+]
+},
+{
+"id": "b20",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 2 : 5 equal to 6 : 10?",
+"tip": "2 × 3 = 6, but 5 × 3 = 15. So they are not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"2 × 3 = 6. Does 5 × 3 make 10?"
+]
+},
+{
+"id": "c1",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A shop has 40 balloons. 15 of them are red and the rest are green. Write the ratio of red to green in simplest form.",
+"tip": "Find the green ones first: 40 − 15 = 25.",
+"read": {
+"q": "What does the story not tell us straight away?",
+"o": [
+"How many are green",
+"How many are red",
+"How many there are in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many balloons are green?",
+"a": 25,
+"h": "Take the red ones away from 40."
+},
+{
+"q": "Now write 15 : 25 in simplest form.",
+"a": [
+3,
+5
+],
+"h": "Both numbers are in the 5 times table.",
+"lab": [
+"red",
+"green"
+]
+}
+]
+},
+{
+"id": "c2",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A bus has 24 seats. 16 children and 4 teachers get on. Write the ratio of teachers to children in simplest form.",
+"tip": "The seats don’t matter. Use 4 : 16 and divide both sides by 4.",
+"read": {
+"q": "Which number do we not need?",
+"o": [
+"24",
+"16",
+"4"
+],
+"a": 0,
+"s": 0
+},
+"steps": [
+{
+"q": "Teachers are first. What is 4 ÷ 4?",
+"a": 1,
+"h": "One group of four makes 4.",
+"div": [
+4,
+4
+]
+},
+{
+"q": "Now children. What is 16 ÷ 4?",
+"a": 4,
+"h": "Count in fours up to 16.",
+"div": [
+16,
+4
+]
+},
+{
+"q": "Write teachers : children.",
+"a": [
+1,
+4
+],
+"h": "Put teachers in the first box.",
+"lab": [
+"teachers",
+"children"
+]
+}
+]
+},
+{
+"id": "c3",
+"topic": "whole",
+"lvl": 3,
+"type": "steps",
+"q": "A team played 20 matches and won 12 of them. It lost all the others. Write the ratio of matches won to matches lost in simplest form.",
+"tip": "Find the losses first: 20 − 12 = 8. Then 12 : 8 = 3 : 2.",
+"read": {
+"q": "We compare matches won with what?",
+"o": [
+"Matches lost",
+"All the matches"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many matches did it lose?",
+"a": 8,
+"h": "Take the wins away from 20."
+},
+{
+"q": "Now write 12 : 8 in simplest form.",
+"a": [
+3,
+2
+],
+"h": "Divide both sides by 4.",
+"lab": [
+"won",
+"lost"
+]
+}
+]
+},
+{
+"id": "c4",
+"topic": "whole",
+"lvl": 3,
+"type": "mcq",
+"q": "A wall has red tiles and blue tiles in the ratio 1 : 3. What fraction of all the tiles are red?",
+"tip": "1 + 3 = 4 parts in all. Red is 1 of the 4 parts.",
+"read": {
+"q": "We want red tiles out of what?",
+"o": [
+"All the tiles",
+"Only the blue tiles"
+],
+"a": 0,
+"s": 1
+},
+"o": [
+"1/4",
+"1/3",
+"3/4",
+"3/1"
+],
+"a": 0,
+"h": [
+"How many parts are there in all? 1 + 3.",
+"Red is 1 part out of all the parts."
+]
+},
+{
+"id": "c5",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  ___ : 10 = 21 : 30",
+"tip": "Both sides are divided by 3.",
+"steps": [
+{
+"q": "Going from 30 to 10 is dividing. Divide by what?",
+"a": 3,
+"h": "How many tens make 30?",
+"div": [
+30,
+10
+]
+},
+{
+"q": "Divide 21 by 3 too. What is the missing number?",
+"a": 7,
+"h": "Count in threes up to 21.",
+"div": [
+21,
+3
+]
+}
+]
+},
+{
+"id": "c6",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  5 : 8 = 35 : ___",
+"tip": "Both sides are multiplied by 7.",
+"steps": [
+{
+"q": "5 became 35. How many times bigger is that?",
+"a": 7,
+"h": "Count in fives up to 35.",
+"div": [
+35,
+5
+]
+},
+{
+"q": "Make the 8 bigger in the same way. What is the missing number?",
+"a": 56,
+"h": "Work out 8 × 7."
+}
+]
+},
+{
+"id": "c7",
+"topic": "equiv",
+"lvl": 3,
+"type": "mcq",
+"q": "Which ratio is bigger?",
+"tip": "1/2 = 5/10 and 2/5 = 4/10. So 1 : 2 is bigger.",
+"o": [
+"1 : 2",
+"2 : 5",
+"They are equal"
+],
+"a": 0,
+"h": [
+"Write them as fractions: 1/2 and 2/5.",
+"Use 10 as the bottom number for both."
+]
+},
+{
+"id": "c8",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 45 : 60 in simplest form.",
+"tip": "Keep dividing until nothing else divides both numbers.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 45 ÷ 5?",
+"a": 9,
+"h": "Count in fives up to 45.",
+"div": [
+45,
+5
+]
+},
+{
+"q": "What is 60 ÷ 5?",
+"a": 12,
+"h": "50 ÷ 5 is 10. Then 10 ÷ 5 is 2 more.",
+"div": [
+60,
+5
+]
+},
+{
+"q": "9 : 12 can still get smaller. Write it in simplest form.",
+"a": [
+3,
+4
+],
+"h": "Both 9 and 12 are in the 3 times table."
+}
+]
+},
+{
+"id": "c9",
+"topic": "simplest",
+"lvl": 3,
+"type": "ratio",
+"q": "Write 32 : 40 in simplest form.",
+"tip": "Divide by 4 to get 8 : 10. Then divide by 2 to get 4 : 5.",
+"a": [
+4,
+5
+],
+"h": [
+"Both numbers divide by 4. You get 8 : 10.",
+"8 : 10 can still get smaller."
+]
+},
+{
+"id": "c10",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Ria, Tom and Uma share 45 marbles in the ratio 1 : 2 : 2. How many marbles does Uma get?",
+"tip": "It works the same way with three people.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"marbles for Uma",
+"marbles for Ria",
+"marbles in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add all three numbers."
+},
+{
+"q": "How many marbles are in one part?",
+"a": 9,
+"h": "Share 45 marbles into 5 parts.",
+"div": [
+45,
+5
+]
+},
+{
+"q": "How many marbles does Uma get?",
+"a": 18,
+"h": "Uma’s name is third, so look at the third number."
+}
+]
+},
+{
+"id": "c11",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Mia and Jon share ₹84 in the ratio 3 : 1. How much money does Mia get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find…",
+"o": [
+"Mia’s money",
+"Jon’s money",
+"all the money"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add the two numbers in the ratio."
+},
+{
+"q": "How much money is one part?",
+"a": 21,
+"h": "80 ÷ 4 is 20. Then 4 ÷ 4 is 1 more.",
+"pre": "₹",
+"div": [
+84,
+4
+]
+},
+{
+"q": "How much does Mia get?",
+"a": 63,
+"h": "Mia is first, so she gets 3 parts.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c12",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A farm has hens and ducks in the ratio 5 : 2. There are 30 hens. How many ducks are there?",
+"tip": "30 is only the hens, so divide by 5 and not by 7.",
+"read": {
+"q": "What does the number 30 tell us?",
+"o": [
+"How many hens",
+"How many ducks",
+"How many birds in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "The 30 hens are 5 parts. How many birds are in one part?",
+"a": 6,
+"h": "Share 30 into 5 parts.",
+"div": [
+30,
+5
+]
+},
+{
+"q": "Ducks are 2 parts. How many ducks are there?",
+"a": 12,
+"h": "Each part is 6 birds."
+}
+],
+"pic": {
+"bars": [
+[
+"Hens",
+5
+],
+[
+"Ducks",
+2
+]
+],
+"total": null
+}
+},
+{
+"id": "c13",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A tank has red fish and blue fish in the ratio 4 : 1. There are 27 more red fish than blue fish. How many red fish are there?",
+"tip": "The extra fish are the extra parts. Use them to find one part.",
+"read": {
+"q": "What does the number 27 tell us?",
+"o": [
+"How many more red than blue",
+"How many red",
+"How many fish in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many more parts are red than blue?",
+"a": 3,
+"h": "Red has 4 parts and blue has 1 part."
+},
+{
+"q": "Those 3 parts are 27 fish. How many fish are in one part?",
+"a": 9,
+"h": "Share 27 into 3 parts.",
+"div": [
+27,
+3
+]
+},
+{
+"q": "Red is 4 parts. How many red fish are there?",
+"a": 36,
+"h": "Each part is 9 fish."
+}
+],
+"pic": {
+"bars": [
+[
+"Red",
+4
+],
+[
+"Blue",
+1
+]
+],
+"total": null
+}
+},
+{
+"id": "c14",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "A cat eats 800 g of food in a week. A dog eats 2 kg. Write the ratio of the cat’s food to the dog’s food in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both weights in the same unit?",
+"o": [
+"No, one is in g and one is in kg",
+"Yes, both are in g"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "2 kg is how many grams?",
+"a": 2000,
+"h": "1 kg is 1000 g.",
+"suf": "g"
+},
+{
+"q": "Now write 800 : 2000 in simplest form.",
+"a": [
+2,
+5
+],
+"h": "Divide both sides by 100 first. Then you have 8 : 20.",
+"lab": [
+"cat",
+"dog"
+]
+}
+]
+},
+{
+"id": "c15",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "Kiran practises for 90 minutes. Lena practises for 2 hours. Write the ratio of Kiran’s time to Lena’s time in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both times in the same unit?",
+"o": [
+"No, one is in minutes and one is in hours",
+"Yes, both are in minutes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "2 hours is how many minutes?",
+"a": 120,
+"h": "1 hour is 60 minutes.",
+"suf": "minutes"
+},
+{
+"q": "Now write 90 : 120 in simplest form.",
+"a": [
+3,
+4
+],
+"h": "Divide both sides by 10 first. Then you have 9 : 12.",
+"lab": [
+"Kiran",
+"Lena"
+]
+}
+]
+},
+{
+"id": "c16",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "Aman buys 3 pens for ₹39 and a book for ₹20. How much do 5 of these pens cost?",
+"tip": "The book doesn’t matter. Find one pen first.",
+"read": {
+"q": "Which number do we not need?",
+"o": [
+"20",
+"39",
+"3"
+],
+"a": 0,
+"s": 0
+},
+"steps": [
+{
+"q": "How much does 1 pen cost? Which sum tells us?",
+"o": [
+"39 ÷ 3",
+"39 × 3",
+"3 ÷ 39"
+],
+"a": "39 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 39. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 pen cost?",
+"a": 13,
+"h": "30 ÷ 3 is 10. Then 9 ÷ 3 is 3 more.",
+"pre": "₹",
+"div": [
+39,
+3
+]
+},
+{
+"q": "How much do 5 pens cost? Which sum tells us?",
+"o": [
+"13 × 5",
+"13 ÷ 5",
+"13 + 5"
+],
+"a": "13 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 13 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 13.",
+"say": "Now we know 1 is 13. We need 5 of them. Will that be more than 13, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 5 pens cost?",
+"a": 65,
+"h": "Each pen is ₹13. Work out 5 × 13.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c17",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "A printer prints 60 pages in 4 minutes. How many pages does it print in 7 minutes?",
+"tip": "Find one minute first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"pages in 7 minutes",
+"pages in 4 minutes",
+"minutes for 60 pages"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many pages does it print in 1 minute? Which sum tells us?",
+"o": [
+"60 ÷ 4",
+"60 × 4",
+"4 ÷ 60"
+],
+"a": "60 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 60. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many pages does it print in 1 minute?",
+"a": 15,
+"h": "40 ÷ 4 is 10. Then 20 ÷ 4 is 5 more.",
+"suf": "pages",
+"div": [
+60,
+4
+]
+},
+{
+"q": "How many pages does it print in 7 minutes? Which sum tells us?",
+"o": [
+"15 × 7",
+"15 ÷ 7",
+"15 + 7"
+],
+"a": "15 × 7",
+"why": [
+"",
+"We divided to find one. Now we want 7 of them. Will that be more or less than one?",
+"We need 15 again and again, 7 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 7 lots of 15.",
+"say": "Now we know 1 is 15. We need 7 of them. Will that be more than 15, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many pages does it print in 7 minutes?",
+"a": 105,
+"h": "10 × 7 is 70, and 5 × 7 is 35. Add them.",
+"suf": "pages"
+}
+]
+},
+{
+"id": "c18",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "4 balls cost ₹60. Neel has ₹45. How many balls can he buy?",
+"tip": "Find one ball first. Then see how many fit into ₹45.",
+"read": {
+"q": "I need to find…",
+"o": [
+"how many balls he can buy",
+"the cost of 4 balls",
+"the money he has left"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How much does 1 ball cost? Which sum tells us?",
+"o": [
+"60 ÷ 4",
+"60 × 4",
+"4 ÷ 60"
+],
+"a": "60 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 60. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 ball cost?",
+"a": 15,
+"h": "Share ₹60 between 4 balls.",
+"pre": "₹",
+"div": [
+60,
+4
+]
+},
+{
+"q": "How many balls can he buy with ₹45?",
+"a": 3,
+"h": "Count up in fifteens until you reach 45.",
+"suf": "balls"
+}
+]
+},
+{
+"id": "c19",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "3 painters paint a hall in 10 days. How many days will 5 painters take?",
+"tip": "More painters means fewer days.",
+"read": {
+"q": "With more painters, will it take more days or fewer days?",
+"o": [
+"Fewer days",
+"More days"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many days would 1 painter take alone?",
+"a": 30,
+"h": "One painter must do the work of all 3. Work out 3 × 10.",
+"suf": "days"
+},
+{
+"q": "5 painters share that work. How many days?",
+"a": 6,
+"h": "Share 30 days of work between 5 painters.",
+"suf": "days",
+"div": [
+30,
+5
+]
+}
+]
+},
+{
+"id": "c20",
+"topic": "prop",
+"lvl": 3,
+"type": "steps",
+"q": "On a map, 2 cm stands for 5 km. Two towns are 8 cm apart on the map. How far apart are they really?",
+"tip": "Both sides are multiplied by 4. 2 : 5 = 8 : 20.",
+"read": {
+"q": "I need to find…",
+"o": [
+"the real distance in km",
+"the distance on the map",
+"how many towns there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many times bigger is 8 cm than 2 cm?",
+"a": 4,
+"h": "How many twos make 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "So how many km is it?",
+"a": 20,
+"h": "Make the 5 km bigger in the same way.",
+"suf": "km"
+}
+]
+},
+{
+"id": "c21",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 6 : 9 equal to 14 : 21?",
+"tip": "Both make 2 : 3, so they are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"Make both ratios as small as you can."
+]
+},
+{
+"id": "c22",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 10 : 25 equal to 12 : 28?",
+"tip": "10 : 25 = 2 : 5, but 12 : 28 = 3 : 7.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"Make both ratios as small as you can."
+]
+},
+{
+"id": "a101",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A pond has 5 ducks and 3 frogs. Write the ratio of ducks to frogs.",
+"tip": "Ducks are said first: 5 ducks, then 3 frogs.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Ducks",
+"Frogs"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+5,
+3
+],
+"h": [
+"Ducks go in the first box. How many ducks are there?"
+],
+"lab": [
+"ducks",
+"frogs"
+]
+},
+{
+"id": "a102",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A shelf has 2 cups and 9 plates. Write the ratio of cups to plates.",
+"tip": "Cups are said first: 2 cups, then 9 plates.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Cups",
+"Plates"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+2,
+9
+],
+"h": [
+"Cups go in the first box. How many cups are there?"
+],
+"lab": [
+"cups",
+"plates"
+]
+},
+{
+"id": "a103",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A park has 7 swings and 4 slides. Write the ratio of slides to swings.",
+"tip": "Slides are said first: 4 slides, then 7 swings.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Slides",
+"Swings"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+4,
+7
+],
+"h": [
+"Slides go in the first box. How many slides are there?"
+],
+"lab": [
+"slides",
+"swings"
+]
+},
+{
+"id": "a104",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A zoo has 8 lions and 3 tigers. Write the ratio of tigers to lions.",
+"tip": "Tigers are said first: 3 tigers, then 8 lions.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Tigers",
+"Lions"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+3,
+8
+],
+"h": [
+"Tigers go in the first box. How many tigers are there?"
+],
+"lab": [
+"tigers",
+"lions"
+]
+},
+{
+"id": "a105",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A tray has 6 buns and 7 cakes. Write the ratio of cakes to buns.",
+"tip": "Cakes are said first: 7 cakes, then 6 buns.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Cakes",
+"Buns"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+7,
+6
+],
+"h": [
+"Cakes go in the first box. How many cakes are there?"
+],
+"lab": [
+"cakes",
+"buns"
+]
+},
+{
+"id": "a106",
+"topic": "write",
+"lvl": 1,
+"type": "ratio",
+"q": "A street has 9 cars and 5 bikes. Write the ratio of bikes to cars.",
+"tip": "Bikes are said first: 5 bikes, then 9 cars.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Bikes",
+"Cars"
+],
+"a": 0,
+"s": 1
+},
+"a": [
+5,
+9
+],
+"h": [
+"Bikes go in the first box. How many bikes are there?"
+],
+"lab": [
+"bikes",
+"cars"
+]
+},
+{
+"id": "b107",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A farm has 15 goats and 10 cows. Write the ratio of cows to goats in simplest form.",
+"tip": "Start with 10 : 15. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Cows",
+"Goats"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Cows are first. What is 10 ÷ 5?",
+"a": 2,
+"h": "5 times what makes 10?",
+"div": [
+10,
+5
+]
+},
+{
+"q": "Now goats. What is 15 ÷ 5?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Write cows : goats.",
+"a": [
+2,
+3
+],
+"h": "Put cows in the first box.",
+"lab": [
+"cows",
+"goats"
+]
+}
+]
+},
+{
+"id": "b108",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A desk has 12 erasers and 9 rulers. Write the ratio of rulers to erasers in simplest form.",
+"tip": "Start with 9 : 12. Then divide both sides by 3.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Rulers",
+"Erasers"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Rulers are first. What is 9 ÷ 3?",
+"a": 3,
+"h": "3 times what makes 9?",
+"div": [
+9,
+3
+]
+},
+{
+"q": "Now erasers. What is 12 ÷ 3?",
+"a": 4,
+"h": "3 times what makes 12?",
+"div": [
+12,
+3
+]
+},
+{
+"q": "Write rulers : erasers.",
+"a": [
+3,
+4
+],
+"h": "Put rulers in the first box.",
+"lab": [
+"rulers",
+"erasers"
+]
+}
+]
+},
+{
+"id": "b109",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A beach has 8 crabs and 20 turtles. Write the ratio of turtles to crabs in simplest form.",
+"tip": "Start with 20 : 8. Then divide both sides by 4.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Turtles",
+"Crabs"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Turtles are first. What is 20 ÷ 4?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Now crabs. What is 8 ÷ 4?",
+"a": 2,
+"h": "4 times what makes 8?",
+"div": [
+8,
+4
+]
+},
+{
+"q": "Write turtles : crabs.",
+"a": [
+5,
+2
+],
+"h": "Put turtles in the first box.",
+"lab": [
+"turtles",
+"crabs"
+]
+}
+]
+},
+{
+"id": "b111",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A hill has 25 pine trees and 15 palm trees. Write the ratio of palm trees to pine trees in simplest form.",
+"tip": "Start with 15 : 25. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Palm trees",
+"Pine trees"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Palm trees are first. What is 15 ÷ 5?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Now pine trees. What is 25 ÷ 5?",
+"a": 5,
+"h": "5 times what makes 25?",
+"div": [
+25,
+5
+]
+},
+{
+"q": "Write palm trees : pine trees.",
+"a": [
+3,
+5
+],
+"h": "Put palm trees in the first box.",
+"lab": [
+"palm trees",
+"pine trees"
+]
+}
+]
+},
+{
+"id": "b112",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A basket has 50 oranges and 20 bananas. Write the ratio of bananas to oranges in simplest form.",
+"tip": "Start with 20 : 50. Then divide both sides by 10.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Bananas",
+"Oranges"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Bananas are first. What is 20 ÷ 10?",
+"a": 2,
+"h": "10 times what makes 20?",
+"div": [
+20,
+10
+]
+},
+{
+"q": "Now oranges. What is 50 ÷ 10?",
+"a": 5,
+"h": "10 times what makes 50?",
+"div": [
+50,
+10
+]
+},
+{
+"q": "Write bananas : oranges.",
+"a": [
+2,
+5
+],
+"h": "Put bananas in the first box.",
+"lab": [
+"bananas",
+"oranges"
+]
+}
+]
+},
+{
+"id": "c113",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A port has 35 ships and 20 boats. Write the ratio of boats to ships in simplest form.",
+"tip": "Start with 20 : 35. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Boats",
+"Ships"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Boats are first. What is 20 ÷ 5?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Now ships. What is 35 ÷ 5?",
+"a": 7,
+"h": "5 times what makes 35?",
+"div": [
+35,
+5
+]
+},
+{
+"q": "Write boats : ships.",
+"a": [
+4,
+7
+],
+"h": "Put boats in the first box.",
+"lab": [
+"boats",
+"ships"
+]
+}
+]
+},
+{
+"id": "c114",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A game has 32 knights and 20 dragons. Write the ratio of dragons to knights in simplest form.",
+"tip": "Start with 20 : 32. Then divide both sides by 4.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Dragons",
+"Knights"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Dragons are first. What is 20 ÷ 4?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Now knights. What is 32 ÷ 4?",
+"a": 8,
+"h": "4 times what makes 32?",
+"div": [
+32,
+4
+]
+},
+{
+"q": "Write dragons : knights.",
+"a": [
+5,
+8
+],
+"h": "Put dragons in the first box.",
+"lab": [
+"dragons",
+"knights"
+]
+}
+]
+},
+{
+"id": "c115",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A cupboard has 40 hats and 15 scarves. Write the ratio of scarves to hats in simplest form.",
+"tip": "Start with 15 : 40. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Scarves",
+"Hats"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Scarves are first. What is 15 ÷ 5?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Now hats. What is 40 ÷ 5?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "Write scarves : hats.",
+"a": [
+3,
+8
+],
+"h": "Put scarves in the first box.",
+"lab": [
+"scarves",
+"hats"
+]
+}
+]
+},
+{
+"id": "c116",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A night sky photo has 36 stars and 28 planets. Write the ratio of planets to stars in simplest form.",
+"tip": "Start with 28 : 36. Then divide both sides by 4.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Planets",
+"Stars"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Planets are first. What is 28 ÷ 4?",
+"a": 7,
+"h": "4 times what makes 28?",
+"div": [
+28,
+4
+]
+},
+{
+"q": "Now stars. What is 36 ÷ 4?",
+"a": 9,
+"h": "4 times what makes 36?",
+"div": [
+36,
+4
+]
+},
+{
+"q": "Write planets : stars.",
+"a": [
+7,
+9
+],
+"h": "Put planets in the first box.",
+"lab": [
+"planets",
+"stars"
+]
+}
+]
+},
+{
+"id": "c117",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A school has 45 footballs and 20 basketballs. Write the ratio of basketballs to footballs in simplest form.",
+"tip": "Start with 20 : 45. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Basketballs",
+"Footballs"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Basketballs are first. What is 20 ÷ 5?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Now footballs. What is 45 ÷ 5?",
+"a": 9,
+"h": "5 times what makes 45?",
+"div": [
+45,
+5
+]
+},
+{
+"q": "Write basketballs : footballs.",
+"a": [
+4,
+9
+],
+"h": "Put basketballs in the first box.",
+"lab": [
+"basketballs",
+"footballs"
+]
+}
+]
+},
+{
+"id": "c118",
+"topic": "write",
+"lvl": 3,
+"type": "steps",
+"q": "A museum has 70 masks and 60 statues. Write the ratio of statues to masks in simplest form.",
+"tip": "Start with 60 : 70. Then divide both sides by 10.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Statues",
+"Masks"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Statues are first. What is 60 ÷ 10?",
+"a": 6,
+"h": "10 times what makes 60?",
+"div": [
+60,
+10
+]
+},
+{
+"q": "Now masks. What is 70 ÷ 10?",
+"a": 7,
+"h": "10 times what makes 70?",
+"div": [
+70,
+10
+]
+},
+{
+"q": "Write statues : masks.",
+"a": [
+6,
+7
+],
+"h": "Put statues in the first box.",
+"lab": [
+"statues",
+"masks"
+]
+}
+]
+},
+{
+"id": "a119",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A drawer has 3 black socks and 4 white socks. Write the ratio of black socks to all the socks.",
+"tip": "“All the socks” means black socks and white socks together: 3 + 4 = 7.",
+"read": {
+"q": "We compare black socks with what?",
+"o": [
+"All the socks",
+"Only the white socks"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many socks are there in all?",
+"a": 7,
+"h": "Add the black socks and the white socks."
+},
+{
+"q": "Write black socks : all.",
+"a": [
+3,
+7
+],
+"h": "Black socks go first. Then the number for all the socks.",
+"lab": [
+"black socks",
+"all"
+]
+}
+]
+},
+{
+"id": "a120",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A pack has 1 mint sweets and 5 lemon sweets. Write the ratio of mint sweets to all the sweets.",
+"tip": "“All the sweets” means mint sweets and lemon sweets together: 1 + 5 = 6.",
+"read": {
+"q": "We compare mint sweets with what?",
+"o": [
+"All the sweets",
+"Only the lemon sweets"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many sweets are there in all?",
+"a": 6,
+"h": "Add the mint sweets and the lemon sweets."
+},
+{
+"q": "Write mint sweets : all.",
+"a": [
+1,
+6
+],
+"h": "Mint sweets go first. Then the number for all the sweets.",
+"lab": [
+"mint sweets",
+"all"
+]
+}
+]
+},
+{
+"id": "a121",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A field has 4 brown horses and 5 white horses. Write the ratio of brown horses to all the horses.",
+"tip": "“All the horses” means brown horses and white horses together: 4 + 5 = 9.",
+"read": {
+"q": "We compare brown horses with what?",
+"o": [
+"All the horses",
+"Only the white horses"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many horses are there in all?",
+"a": 9,
+"h": "Add the brown horses and the white horses."
+},
+{
+"q": "Write brown horses : all.",
+"a": [
+4,
+9
+],
+"h": "Brown horses go first. Then the number for all the horses.",
+"lab": [
+"brown horses",
+"all"
+]
+}
+]
+},
+{
+"id": "a122",
+"topic": "whole",
+"lvl": 1,
+"type": "steps",
+"q": "A box has 2 long nails and 7 short nails. Write the ratio of long nails to all the nails.",
+"tip": "“All the nails” means long nails and short nails together: 2 + 7 = 9.",
+"read": {
+"q": "We compare long nails with what?",
+"o": [
+"All the nails",
+"Only the short nails"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many nails are there in all?",
+"a": 9,
+"h": "Add the long nails and the short nails."
+},
+{
+"q": "Write long nails : all.",
+"a": [
+2,
+9
+],
+"h": "Long nails go first. Then the number for all the nails.",
+"lab": [
+"long nails",
+"all"
+]
+}
+]
+},
+{
+"id": "b123",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A pet shop has 4 gold fish and 8 silver fish. Write the ratio of gold fish to all the fish in simplest form.",
+"tip": "“All the fish” means gold fish and silver fish together: 4 + 8 = 12.",
+"read": {
+"q": "We compare gold fish with what?",
+"o": [
+"All the fish",
+"Only the silver fish"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many fish are there in all?",
+"a": 12,
+"h": "Add the gold fish and the silver fish."
+},
+{
+"q": "Now write 4 : 12 in simplest form.",
+"a": [
+1,
+3
+],
+"h": "Divide both sides by 4.",
+"lab": [
+"gold fish",
+"all"
+]
+}
+]
+},
+{
+"id": "b124",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A vase has 6 pink flowers and 9 white flowers. Write the ratio of pink flowers to all the flowers in simplest form.",
+"tip": "“All the flowers” means pink flowers and white flowers together: 6 + 9 = 15.",
+"read": {
+"q": "We compare pink flowers with what?",
+"o": [
+"All the flowers",
+"Only the white flowers"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many flowers are there in all?",
+"a": 15,
+"h": "Add the pink flowers and the white flowers."
+},
+{
+"q": "Now write 6 : 15 in simplest form.",
+"a": [
+2,
+5
+],
+"h": "Divide both sides by 3.",
+"lab": [
+"pink flowers",
+"all"
+]
+}
+]
+},
+{
+"id": "b125",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A garage has 10 old buses and 15 new buses. Write the ratio of old buses to all the buses in simplest form.",
+"tip": "“All the buses” means old buses and new buses together: 10 + 15 = 25.",
+"read": {
+"q": "We compare old buses with what?",
+"o": [
+"All the buses",
+"Only the new buses"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many buses are there in all?",
+"a": 25,
+"h": "Add the old buses and the new buses."
+},
+{
+"q": "Now write 10 : 25 in simplest form.",
+"a": [
+2,
+5
+],
+"h": "Divide both sides by 5.",
+"lab": [
+"old buses",
+"all"
+]
+}
+]
+},
+{
+"id": "b126",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A kit has 8 thin brushes and 12 thick brushes. Write the ratio of thin brushes to all the brushes in simplest form.",
+"tip": "“All the brushes” means thin brushes and thick brushes together: 8 + 12 = 20.",
+"read": {
+"q": "We compare thin brushes with what?",
+"o": [
+"All the brushes",
+"Only the thick brushes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many brushes are there in all?",
+"a": 20,
+"h": "Add the thin brushes and the thick brushes."
+},
+{
+"q": "Now write 8 : 20 in simplest form.",
+"a": [
+2,
+5
+],
+"h": "Divide both sides by 4.",
+"lab": [
+"thin brushes",
+"all"
+]
+}
+]
+},
+{
+"id": "c127",
+"topic": "whole",
+"lvl": 3,
+"type": "steps",
+"q": "A hall has 12 wooden chairs and 20 plastic chairs. Write the ratio of wooden chairs to all the chairs in simplest form.",
+"tip": "“All the chairs” means wooden chairs and plastic chairs together: 12 + 20 = 32.",
+"read": {
+"q": "We compare wooden chairs with what?",
+"o": [
+"All the chairs",
+"Only the plastic chairs"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many chairs are there in all?",
+"a": 32,
+"h": "Add the wooden chairs and the plastic chairs."
+},
+{
+"q": "Now write 12 : 32 in simplest form.",
+"a": [
+3,
+8
+],
+"h": "Divide both sides by 4.",
+"lab": [
+"wooden chairs",
+"all"
+]
+}
+]
+},
+{
+"id": "c128",
+"topic": "whole",
+"lvl": 3,
+"type": "steps",
+"q": "A library has 15 comic books and 30 science books. Write the ratio of comic books to all the books in simplest form.",
+"tip": "“All the books” means comic books and science books together: 15 + 30 = 45.",
+"read": {
+"q": "We compare comic books with what?",
+"o": [
+"All the books",
+"Only the science books"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many books are there in all?",
+"a": 45,
+"h": "Add the comic books and the science books."
+},
+{
+"q": "Now write 15 : 45 in simplest form.",
+"a": [
+1,
+3
+],
+"h": "Divide both sides by 15.",
+"lab": [
+"comic books",
+"all"
+]
+}
+]
+},
+{
+"id": "c129",
+"topic": "whole",
+"lvl": 3,
+"type": "steps",
+"q": "A forest has 9 grey owls and 21 snowy owls. Write the ratio of grey owls to all the owls in simplest form.",
+"tip": "“All the owls” means grey owls and snowy owls together: 9 + 21 = 30.",
+"read": {
+"q": "We compare grey owls with what?",
+"o": [
+"All the owls",
+"Only the snowy owls"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many owls are there in all?",
+"a": 30,
+"h": "Add the grey owls and the snowy owls."
+},
+{
+"q": "Now write 9 : 30 in simplest form.",
+"a": [
+3,
+10
+],
+"h": "Divide both sides by 3.",
+"lab": [
+"grey owls",
+"all"
+]
+}
+]
+},
+{
+"id": "c130",
+"topic": "whole",
+"lvl": 3,
+"type": "steps",
+"q": "A box has 14 round tiles and 16 square tiles. Write the ratio of round tiles to all the tiles in simplest form.",
+"tip": "“All the tiles” means round tiles and square tiles together: 14 + 16 = 30.",
+"read": {
+"q": "We compare round tiles with what?",
+"o": [
+"All the tiles",
+"Only the square tiles"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many tiles are there in all?",
+"a": 30,
+"h": "Add the round tiles and the square tiles."
+},
+{
+"q": "Now write 14 : 30 in simplest form.",
+"a": [
+7,
+15
+],
+"h": "Divide both sides by 2.",
+"lab": [
+"round tiles",
+"all"
+]
+}
+]
+},
+{
+"id": "a131",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One spider has 8 legs. How many legs do 4 spiders have in all?",
+"tip": "4 × 8 = 32.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"legs for 4 spiders",
+"legs for one",
+"spiders there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 32,
+"h": [
+"Count up in 8s, once for each of the 4 spiders."
+],
+"soft": 1
+},
+{
+"id": "a132",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One car needs 4 wheels. How many wheels do 6 cars need in all?",
+"tip": "6 × 4 = 24.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"wheels for 6 cars",
+"wheels for one",
+"cars there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 24,
+"h": [
+"Count up in 4s, once for each of the 6 cars."
+],
+"soft": 1
+},
+{
+"id": "a133",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One tricycle has 3 wheels. How many wheels do 7 tricycles have in all?",
+"tip": "7 × 3 = 21.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"wheels for 7 tricycles",
+"wheels for one",
+"tricycles there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 21,
+"h": [
+"Count up in 3s, once for each of the 7 tricycles."
+],
+"soft": 1
+},
+{
+"id": "a134",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One hand has 5 fingers. How many fingers do 6 hands have in all?",
+"tip": "6 × 5 = 30.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"fingers for 6 hands",
+"fingers for one",
+"hands there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 30,
+"h": [
+"Count up in 5s, once for each of the 6 hands."
+],
+"soft": 1
+},
+{
+"id": "a135",
+"topic": "equiv",
+"lvl": 1,
+"type": "num",
+"q": "One beetle has 6 legs. How many legs do 3 beetles have in all?",
+"tip": "3 × 6 = 18.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"legs for 3 beetles",
+"legs for one",
+"beetles there are"
+],
+"a": 0,
+"s": 1
+},
+"a": 18,
+"h": [
+"Count up in 6s, once for each of the 3 beetles."
+],
+"soft": 1
+},
+{
+"id": "b136",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Soup needs 2 onions for every 3 carrots. Ben uses 10 onions. How many carrots does he need?",
+"tip": "Both sides are multiplied by 5.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"carrots",
+"onions",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "2 became 10. How many times bigger is that?",
+"a": 5,
+"h": "2 times what makes 10?",
+"div": [
+10,
+2
+]
+},
+{
+"q": "So how many carrots?",
+"a": 15,
+"h": "Make the 3 bigger in the same way. Work out 5 × 3."
+}
+],
+"pic": {
+"table": [
+[
+"Onions",
+2,
+10
+],
+[
+"Carrots",
+3,
+"?"
+]
+]
+}
+},
+{
+"id": "b137",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "A drink needs 3 lemons for every 4 cups of water. Ela uses 9 lemons. How many cups of water does she need?",
+"tip": "Both sides are multiplied by 3.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"cups of water",
+"lemons",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "3 became 9. How many times bigger is that?",
+"a": 3,
+"h": "3 times what makes 9?",
+"div": [
+9,
+3
+]
+},
+{
+"q": "So how many cups of water?",
+"a": 12,
+"h": "Make the 4 bigger in the same way. Work out 3 × 4."
+}
+],
+"pic": {
+"table": [
+[
+"Lemons",
+3,
+9
+],
+[
+"Cups of water",
+4,
+"?"
+]
+]
+}
+},
+{
+"id": "b138",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "A bracelet needs 5 red beads for every 2 gold beads. Tia uses 20 red beads. How many gold beads does she need?",
+"tip": "Both sides are multiplied by 4.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"gold beads",
+"red beads",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "5 became 20. How many times bigger is that?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "So how many gold beads?",
+"a": 8,
+"h": "Make the 2 bigger in the same way. Work out 4 × 2."
+}
+],
+"pic": {
+"table": [
+[
+"Red beads",
+5,
+20
+],
+[
+"Gold beads",
+2,
+"?"
+]
+]
+}
+},
+{
+"id": "b139",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "A kite needs 2 sticks for every 5 metres of string. Jo uses 8 sticks. How many metres of string does Jo need?",
+"tip": "Both sides are multiplied by 4.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"metres of string",
+"sticks",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "2 became 8. How many times bigger is that?",
+"a": 4,
+"h": "2 times what makes 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "So how many metres of string?",
+"a": 20,
+"h": "Make the 5 bigger in the same way. Work out 4 × 5."
+}
+],
+"pic": {
+"table": [
+[
+"Sticks",
+2,
+8
+],
+[
+"Metres of string",
+5,
+"?"
+]
+]
+}
+},
+{
+"id": "c140",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "A dough needs 4 cups of flour for every 3 spoons of sugar. Mum uses 24 cups of flour. How many spoons of sugar does she need?",
+"tip": "Both sides are multiplied by 6.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"spoons of sugar",
+"cups of flour",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "4 became 24. How many times bigger is that?",
+"a": 6,
+"h": "4 times what makes 24?",
+"div": [
+24,
+4
+]
+},
+{
+"q": "So how many spoons of sugar?",
+"a": 18,
+"h": "Make the 3 bigger in the same way. Work out 6 × 3."
+}
+],
+"pic": {
+"table": [
+[
+"Cups of flour",
+4,
+24
+],
+[
+"Spoons of sugar",
+3,
+"?"
+]
+]
+}
+},
+{
+"id": "c141",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Green paint needs 3 tins of blue for every 5 tins of yellow. Max uses 21 tins of blue. How many tins of yellow does he need?",
+"tip": "Both sides are multiplied by 7.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"tins of yellow",
+"tins of blue",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "3 became 21. How many times bigger is that?",
+"a": 7,
+"h": "3 times what makes 21?",
+"div": [
+21,
+3
+]
+},
+{
+"q": "So how many tins of yellow?",
+"a": 35,
+"h": "Make the 5 bigger in the same way. Work out 7 × 5."
+}
+],
+"pic": {
+"table": [
+[
+"Tins of blue",
+3,
+21
+],
+[
+"Tins of yellow",
+5,
+"?"
+]
+]
+}
+},
+{
+"id": "c142",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "A cake needs 5 eggs for every 7 spoons of cocoa. A baker uses 40 eggs. How many spoons of cocoa does the baker need?",
+"tip": "Both sides are multiplied by 8.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"spoons of cocoa",
+"eggs",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "5 became 40. How many times bigger is that?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "So how many spoons of cocoa?",
+"a": 56,
+"h": "Make the 7 bigger in the same way. Work out 8 × 7."
+}
+],
+"pic": {
+"table": [
+[
+"Eggs",
+5,
+40
+],
+[
+"Spoons of cocoa",
+7,
+"?"
+]
+]
+}
+},
+{
+"id": "c143",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "A wall pattern has 4 grey bricks for every 9 red bricks. A builder uses 24 grey bricks. How many red bricks does the builder need?",
+"tip": "Both sides are multiplied by 6.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"red bricks",
+"grey bricks",
+"of both together"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "4 became 24. How many times bigger is that?",
+"a": 6,
+"h": "4 times what makes 24?",
+"div": [
+24,
+4
+]
+},
+{
+"q": "So how many red bricks?",
+"a": 54,
+"h": "Make the 9 bigger in the same way. Work out 6 × 9."
+}
+],
+"pic": {
+"table": [
+[
+"Grey bricks",
+4,
+24
+],
+[
+"Red bricks",
+9,
+"?"
+]
+]
+}
+},
+{
+"id": "a144",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  1 : 4 = 2 : ___",
+"tip": "Both sides are multiplied by 2.",
+"steps": [
+{
+"q": "1 became 2. How many times bigger is that?",
+"a": 2,
+"h": "1 times what makes 2?",
+"div": [
+2,
+1
+]
+},
+{
+"q": "Make the 4 bigger in the same way. What is the missing number?",
+"a": 8,
+"h": "Work out 4 × 2."
+}
+]
+},
+{
+"id": "a145",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  2 : 3 = 6 : ___",
+"tip": "Both sides are multiplied by 3.",
+"steps": [
+{
+"q": "2 became 6. How many times bigger is that?",
+"a": 3,
+"h": "2 times what makes 6?",
+"div": [
+6,
+2
+]
+},
+{
+"q": "Make the 3 bigger in the same way. What is the missing number?",
+"a": 9,
+"h": "Work out 3 × 3."
+}
+]
+},
+{
+"id": "a146",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  1 : 2 = 5 : ___",
+"tip": "Both sides are multiplied by 5.",
+"steps": [
+{
+"q": "1 became 5. How many times bigger is that?",
+"a": 5,
+"h": "1 times what makes 5?",
+"div": [
+5,
+1
+]
+},
+{
+"q": "Make the 2 bigger in the same way. What is the missing number?",
+"a": 10,
+"h": "Work out 2 × 5."
+}
+]
+},
+{
+"id": "a147",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  3 : 2 = 6 : ___",
+"tip": "Both sides are multiplied by 2.",
+"steps": [
+{
+"q": "3 became 6. How many times bigger is that?",
+"a": 2,
+"h": "3 times what makes 6?",
+"div": [
+6,
+3
+]
+},
+{
+"q": "Make the 2 bigger in the same way. What is the missing number?",
+"a": 4,
+"h": "Work out 2 × 2."
+}
+]
+},
+{
+"id": "a148",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  1 : 6 = 3 : ___",
+"tip": "Both sides are multiplied by 3.",
+"steps": [
+{
+"q": "1 became 3. How many times bigger is that?",
+"a": 3,
+"h": "1 times what makes 3?",
+"div": [
+3,
+1
+]
+},
+{
+"q": "Make the 6 bigger in the same way. What is the missing number?",
+"a": 18,
+"h": "Work out 6 × 3."
+}
+]
+},
+{
+"id": "a149",
+"topic": "equiv",
+"lvl": 1,
+"type": "steps",
+"q": "Find the missing number.  2 : 5 = 4 : ___",
+"tip": "Both sides are multiplied by 2.",
+"steps": [
+{
+"q": "2 became 4. How many times bigger is that?",
+"a": 2,
+"h": "2 times what makes 4?",
+"div": [
+4,
+2
+]
+},
+{
+"q": "Make the 5 bigger in the same way. What is the missing number?",
+"a": 10,
+"h": "Work out 5 × 2."
+}
+]
+},
+{
+"id": "b150",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  2 : 7 = 6 : ___",
+"tip": "Both sides are multiplied by 3.",
+"steps": [
+{
+"q": "2 became 6. How many times bigger is that?",
+"a": 3,
+"h": "2 times what makes 6?",
+"div": [
+6,
+2
+]
+},
+{
+"q": "Make the 7 bigger in the same way. What is the missing number?",
+"a": 21,
+"h": "Work out 7 × 3."
+}
+]
+},
+{
+"id": "b151",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  3 : 8 = 6 : ___",
+"tip": "Both sides are multiplied by 2.",
+"steps": [
+{
+"q": "3 became 6. How many times bigger is that?",
+"a": 2,
+"h": "3 times what makes 6?",
+"div": [
+6,
+3
+]
+},
+{
+"q": "Make the 8 bigger in the same way. What is the missing number?",
+"a": 16,
+"h": "Work out 8 × 2."
+}
+]
+},
+{
+"id": "b152",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  4 : 3 = 20 : ___",
+"tip": "Both sides are multiplied by 5.",
+"steps": [
+{
+"q": "4 became 20. How many times bigger is that?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Make the 3 bigger in the same way. What is the missing number?",
+"a": 15,
+"h": "Work out 3 × 5."
+}
+]
+},
+{
+"id": "b153",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  5 : 6 = 15 : ___",
+"tip": "Both sides are multiplied by 3.",
+"steps": [
+{
+"q": "5 became 15. How many times bigger is that?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Make the 6 bigger in the same way. What is the missing number?",
+"a": 18,
+"h": "Work out 6 × 3."
+}
+]
+},
+{
+"id": "b154",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  2 : 9 = 8 : ___",
+"tip": "Both sides are multiplied by 4.",
+"steps": [
+{
+"q": "2 became 8. How many times bigger is that?",
+"a": 4,
+"h": "2 times what makes 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "Make the 9 bigger in the same way. What is the missing number?",
+"a": 36,
+"h": "Work out 9 × 4."
+}
+]
+},
+{
+"id": "b155",
+"topic": "equiv",
+"lvl": 2,
+"type": "steps",
+"q": "Find the missing number.  10 : 3 = 40 : ___",
+"tip": "Both sides are multiplied by 4.",
+"steps": [
+{
+"q": "10 became 40. How many times bigger is that?",
+"a": 4,
+"h": "10 times what makes 40?",
+"div": [
+40,
+10
+]
+},
+{
+"q": "Make the 3 bigger in the same way. What is the missing number?",
+"a": 12,
+"h": "Work out 3 × 4."
+}
+]
+},
+{
+"id": "c156",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  3 : 7 = 18 : ___",
+"tip": "Both sides are multiplied by 6.",
+"steps": [
+{
+"q": "3 became 18. How many times bigger is that?",
+"a": 6,
+"h": "3 times what makes 18?",
+"div": [
+18,
+3
+]
+},
+{
+"q": "Make the 7 bigger in the same way. What is the missing number?",
+"a": 42,
+"h": "Work out 7 × 6."
+}
+]
+},
+{
+"id": "c157",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  5 : 9 = 20 : ___",
+"tip": "Both sides are multiplied by 4.",
+"steps": [
+{
+"q": "5 became 20. How many times bigger is that?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Make the 9 bigger in the same way. What is the missing number?",
+"a": 36,
+"h": "Work out 9 × 4."
+}
+]
+},
+{
+"id": "c158",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  8 : 3 = 40 : ___",
+"tip": "Both sides are multiplied by 5.",
+"steps": [
+{
+"q": "8 became 40. How many times bigger is that?",
+"a": 5,
+"h": "8 times what makes 40?",
+"div": [
+40,
+8
+]
+},
+{
+"q": "Make the 3 bigger in the same way. What is the missing number?",
+"a": 15,
+"h": "Work out 3 × 5."
+}
+]
+},
+{
+"id": "c159",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  4 : 7 = 32 : ___",
+"tip": "Both sides are multiplied by 8.",
+"steps": [
+{
+"q": "4 became 32. How many times bigger is that?",
+"a": 8,
+"h": "4 times what makes 32?",
+"div": [
+32,
+4
+]
+},
+{
+"q": "Make the 7 bigger in the same way. What is the missing number?",
+"a": 56,
+"h": "Work out 7 × 8."
+}
+]
+},
+{
+"id": "c160",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  6 : 5 = 54 : ___",
+"tip": "Both sides are multiplied by 9.",
+"steps": [
+{
+"q": "6 became 54. How many times bigger is that?",
+"a": 9,
+"h": "6 times what makes 54?",
+"div": [
+54,
+6
+]
+},
+{
+"q": "Make the 5 bigger in the same way. What is the missing number?",
+"a": 45,
+"h": "Work out 5 × 9."
+}
+]
+},
+{
+"id": "c161",
+"topic": "equiv",
+"lvl": 3,
+"type": "steps",
+"q": "Find the missing number.  7 : 10 = 28 : ___",
+"tip": "Both sides are multiplied by 4.",
+"steps": [
+{
+"q": "7 became 28. How many times bigger is that?",
+"a": 4,
+"h": "7 times what makes 28?",
+"div": [
+28,
+7
+]
+},
+{
+"q": "Make the 10 bigger in the same way. What is the missing number?",
+"a": 40,
+"h": "Work out 10 × 4."
+}
+]
+},
+{
+"id": "a162",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 6 : 10 as small as you can.",
+"tip": "Divide both sides by 2.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 6 ÷ 2?",
+"a": 3,
+"h": "2 times what makes 6?",
+"div": [
+6,
+2
+]
+},
+{
+"q": "What is 10 ÷ 2?",
+"a": 5,
+"h": "2 times what makes 10?",
+"div": [
+10,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+3,
+5
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a163",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 5 : 15 as small as you can.",
+"tip": "Divide both sides by 5.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 5 ÷ 5?",
+"a": 1,
+"h": "5 times what makes 5?",
+"div": [
+5,
+5
+]
+},
+{
+"q": "What is 15 ÷ 5?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+1,
+3
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a164",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 6 : 15 as small as you can.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 6 ÷ 3?",
+"a": 2,
+"h": "3 times what makes 6?",
+"div": [
+6,
+3
+]
+},
+{
+"q": "What is 15 ÷ 3?",
+"a": 5,
+"h": "3 times what makes 15?",
+"div": [
+15,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+2,
+5
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a165",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 2 : 8 as small as you can.",
+"tip": "Divide both sides by 2.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 2 ÷ 2?",
+"a": 1,
+"h": "2 times what makes 2?",
+"div": [
+2,
+2
+]
+},
+{
+"q": "What is 8 ÷ 2?",
+"a": 4,
+"h": "2 times what makes 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+1,
+4
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a166",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 8 : 10 as small as you can.",
+"tip": "Divide both sides by 2.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 8 ÷ 2?",
+"a": 4,
+"h": "2 times what makes 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "What is 10 ÷ 2?",
+"a": 5,
+"h": "2 times what makes 10?",
+"div": [
+10,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+4,
+5
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a167",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 3 : 6 as small as you can.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 3 ÷ 3?",
+"a": 1,
+"h": "3 times what makes 3?",
+"div": [
+3,
+3
+]
+},
+{
+"q": "What is 6 ÷ 3?",
+"a": 2,
+"h": "3 times what makes 6?",
+"div": [
+6,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+1,
+2
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a168",
+"topic": "simplest",
+"lvl": 1,
+"type": "steps",
+"q": "Make the ratio 20 : 30 as small as you can.",
+"tip": "Divide both sides by 10.",
+"steps": [
+{
+"q": "Both numbers divide by 10. What is 20 ÷ 10?",
+"a": 2,
+"h": "10 times what makes 20?",
+"div": [
+20,
+10
+]
+},
+{
+"q": "What is 30 ÷ 10?",
+"a": 3,
+"h": "10 times what makes 30?",
+"div": [
+30,
+10
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+2,
+3
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b169",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 9 : 21 in simplest form.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 9 ÷ 3?",
+"a": 3,
+"h": "3 times what makes 9?",
+"div": [
+9,
+3
+]
+},
+{
+"q": "What is 21 ÷ 3?",
+"a": 7,
+"h": "3 times what makes 21?",
+"div": [
+21,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+3,
+7
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b170",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 20 : 24 in simplest form.",
+"tip": "Divide both sides by 4.",
+"steps": [
+{
+"q": "Both numbers divide by 4. What is 20 ÷ 4?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "What is 24 ÷ 4?",
+"a": 6,
+"h": "4 times what makes 24?",
+"div": [
+24,
+4
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+5,
+6
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b171",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 8 : 18 in simplest form.",
+"tip": "Divide both sides by 2.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 8 ÷ 2?",
+"a": 4,
+"h": "2 times what makes 8?",
+"div": [
+8,
+2
+]
+},
+{
+"q": "What is 18 ÷ 2?",
+"a": 9,
+"h": "2 times what makes 18?",
+"div": [
+18,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+4,
+9
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b172",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 21 : 24 in simplest form.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 21 ÷ 3?",
+"a": 7,
+"h": "3 times what makes 21?",
+"div": [
+21,
+3
+]
+},
+{
+"q": "What is 24 ÷ 3?",
+"a": 8,
+"h": "3 times what makes 24?",
+"div": [
+24,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+7,
+8
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b173",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 10 : 45 in simplest form.",
+"tip": "Divide both sides by 5.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 10 ÷ 5?",
+"a": 2,
+"h": "5 times what makes 10?",
+"div": [
+10,
+5
+]
+},
+{
+"q": "What is 45 ÷ 5?",
+"a": 9,
+"h": "5 times what makes 45?",
+"div": [
+45,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+2,
+9
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b174",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 35 : 50 in simplest form.",
+"tip": "Divide both sides by 5.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 35 ÷ 5?",
+"a": 7,
+"h": "5 times what makes 35?",
+"div": [
+35,
+5
+]
+},
+{
+"q": "What is 50 ÷ 5?",
+"a": 10,
+"h": "5 times what makes 50?",
+"div": [
+50,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+7,
+10
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "b175",
+"topic": "simplest",
+"lvl": 2,
+"type": "steps",
+"q": "Write 10 : 18 in simplest form.",
+"tip": "Divide both sides by 2.",
+"steps": [
+{
+"q": "Both numbers divide by 2. What is 10 ÷ 2?",
+"a": 5,
+"h": "2 times what makes 10?",
+"div": [
+10,
+2
+]
+},
+{
+"q": "What is 18 ÷ 2?",
+"a": 9,
+"h": "2 times what makes 18?",
+"div": [
+18,
+2
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+5,
+9
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c176",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 35 : 40 in simplest form.",
+"tip": "Divide both sides by 5.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 35 ÷ 5?",
+"a": 7,
+"h": "5 times what makes 35?",
+"div": [
+35,
+5
+]
+},
+{
+"q": "What is 40 ÷ 5?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+7,
+8
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c177",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 20 : 48 in simplest form.",
+"tip": "Divide both sides by 4.",
+"steps": [
+{
+"q": "Both numbers divide by 4. What is 20 ÷ 4?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "What is 48 ÷ 4?",
+"a": 12,
+"h": "4 times what makes 48?",
+"div": [
+48,
+4
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+5,
+12
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c178",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 33 : 39 in simplest form.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 33 ÷ 3?",
+"a": 11,
+"h": "3 times what makes 33?",
+"div": [
+33,
+3
+]
+},
+{
+"q": "What is 39 ÷ 3?",
+"a": 13,
+"h": "3 times what makes 39?",
+"div": [
+39,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+11,
+13
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c179",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 40 : 45 in simplest form.",
+"tip": "Divide both sides by 5.",
+"steps": [
+{
+"q": "Both numbers divide by 5. What is 40 ÷ 5?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "What is 45 ÷ 5?",
+"a": 9,
+"h": "5 times what makes 45?",
+"div": [
+45,
+5
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+8,
+9
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c180",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 28 : 44 in simplest form.",
+"tip": "Divide both sides by 4.",
+"steps": [
+{
+"q": "Both numbers divide by 4. What is 28 ÷ 4?",
+"a": 7,
+"h": "4 times what makes 28?",
+"div": [
+28,
+4
+]
+},
+{
+"q": "What is 44 ÷ 4?",
+"a": 11,
+"h": "4 times what makes 44?",
+"div": [
+44,
+4
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+7,
+11
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "c181",
+"topic": "simplest",
+"lvl": 3,
+"type": "steps",
+"q": "Write 18 : 39 in simplest form.",
+"tip": "Divide both sides by 3.",
+"steps": [
+{
+"q": "Both numbers divide by 3. What is 18 ÷ 3?",
+"a": 6,
+"h": "3 times what makes 18?",
+"div": [
+18,
+3
+]
+},
+{
+"q": "What is 39 ÷ 3?",
+"a": 13,
+"h": "3 times what makes 39?",
+"div": [
+39,
+3
+]
+},
+{
+"q": "Now write the small ratio.",
+"a": [
+6,
+13
+],
+"h": "Put your two answers in the same order."
+}
+]
+},
+{
+"id": "a182",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Kavi and Leo share 14 grapes. Kavi gets 1 part and Leo gets 1 part. How many grapes does Leo get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"grapes for Leo",
+"grapes for Kavi",
+"grapes in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 2,
+"h": "Add 1 and 1."
+},
+{
+"q": "Share 14 grapes into 2 parts. How many in one part?",
+"a": 7,
+"h": "2 times what makes 14?",
+"div": [
+14,
+2
+]
+},
+{
+"q": "Leo gets 1 part. How many grapes is that?",
+"a": 7,
+"h": "Leo has 1 part. Each part is 7 grapes."
+}
+],
+"pic": {
+"bars": [
+[
+"Kavi",
+1
+],
+[
+"Leo",
+1
+]
+],
+"total": "14 grapes"
+}
+},
+{
+"id": "a183",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Maya and Finn share 15 stamps. Maya gets 1 part and Finn gets 4 parts. How many stamps does Maya get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"stamps for Maya",
+"stamps for Finn",
+"stamps in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4."
+},
+{
+"q": "Share 15 stamps into 5 parts. How many in one part?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Maya gets 1 part. How many stamps is that?",
+"a": 3,
+"h": "Maya has 1 part. Each part is 3 stamps."
+}
+],
+"pic": {
+"bars": [
+[
+"Maya",
+1
+],
+[
+"Finn",
+4
+]
+],
+"total": "15 stamps"
+}
+},
+{
+"id": "a184",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Isha and Omar share 24 badges. Isha gets 1 part and Omar gets 2 parts. How many badges does Omar get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"badges for Omar",
+"badges for Isha",
+"badges in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 1 and 2."
+},
+{
+"q": "Share 24 badges into 3 parts. How many in one part?",
+"a": 8,
+"h": "3 times what makes 24?",
+"div": [
+24,
+3
+]
+},
+{
+"q": "Omar gets 2 parts. How many badges is that?",
+"a": 16,
+"h": "Omar has 2 parts. Each part is 8 badges."
+}
+],
+"pic": {
+"bars": [
+[
+"Isha",
+1
+],
+[
+"Omar",
+2
+]
+],
+"total": "24 badges"
+}
+},
+{
+"id": "a185",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Noor and Vik share 16 cherries. Noor gets 3 parts and Vik gets 1 part. How many cherries does Noor get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"cherries for Noor",
+"cherries for Vik",
+"cherries in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 3 and 1."
+},
+{
+"q": "Share 16 cherries into 4 parts. How many in one part?",
+"a": 4,
+"h": "4 times what makes 16?",
+"div": [
+16,
+4
+]
+},
+{
+"q": "Noor gets 3 parts. How many cherries is that?",
+"a": 12,
+"h": "Noor has 3 parts. Each part is 4 cherries."
+}
+],
+"pic": {
+"bars": [
+[
+"Noor",
+3
+],
+[
+"Vik",
+1
+]
+],
+"total": "16 cherries"
+}
+},
+{
+"id": "a186",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Tina and Yash share 20 shells. Tina gets 2 parts and Yash gets 3 parts. How many shells does Yash get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"shells for Yash",
+"shells for Tina",
+"shells in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 2 and 3."
+},
+{
+"q": "Share 20 shells into 5 parts. How many in one part?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Yash gets 3 parts. How many shells is that?",
+"a": 12,
+"h": "Yash has 3 parts. Each part is 4 shells."
+}
+],
+"pic": {
+"bars": [
+[
+"Tina",
+2
+],
+[
+"Yash",
+3
+]
+],
+"total": "20 shells"
+}
+},
+{
+"id": "a187",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Gita and Hari share 25 buttons. Gita gets 1 part and Hari gets 4 parts. How many buttons does Gita get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"buttons for Gita",
+"buttons for Hari",
+"buttons in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4."
+},
+{
+"q": "Share 25 buttons into 5 parts. How many in one part?",
+"a": 5,
+"h": "5 times what makes 25?",
+"div": [
+25,
+5
+]
+},
+{
+"q": "Gita gets 1 part. How many buttons is that?",
+"a": 5,
+"h": "Gita has 1 part. Each part is 5 buttons."
+}
+],
+"pic": {
+"bars": [
+[
+"Gita",
+1
+],
+[
+"Hari",
+4
+]
+],
+"total": "25 buttons"
+}
+},
+{
+"id": "b189",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Chris and Diya share 36 pebbles in the ratio 1 : 3. How many pebbles does Chris get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"pebbles for Chris",
+"pebbles for Diya",
+"pebbles in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 1 and 3."
+},
+{
+"q": "How many pebbles are in one part?",
+"a": 9,
+"h": "4 times what makes 36?",
+"div": [
+36,
+4
+]
+},
+{
+"q": "How many pebbles does Chris get?",
+"a": 9,
+"h": "Chris has 1 part. Each part is 9 pebbles."
+}
+],
+"pic": {
+"bars": [
+[
+"Chris",
+1
+],
+[
+"Diya",
+3
+]
+],
+"total": "36 pebbles"
+}
+},
+{
+"id": "b190",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Esha and Faiz share 40 nuts in the ratio 4 : 1. How many nuts does Faiz get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"nuts for Faiz",
+"nuts for Esha",
+"nuts in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 4 and 1."
+},
+{
+"q": "How many nuts are in one part?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "How many nuts does Faiz get?",
+"a": 8,
+"h": "Faiz has 1 part. Each part is 8 nuts."
+}
+],
+"pic": {
+"bars": [
+[
+"Esha",
+4
+],
+[
+"Faiz",
+1
+]
+],
+"total": "40 nuts"
+}
+},
+{
+"id": "b191",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Gopi and Hana share 33 feathers in the ratio 1 : 2. How many feathers does Gopi get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"feathers for Gopi",
+"feathers for Hana",
+"feathers in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 1 and 2."
+},
+{
+"q": "How many feathers are in one part?",
+"a": 11,
+"h": "3 times what makes 33?",
+"div": [
+33,
+3
+]
+},
+{
+"q": "How many feathers does Gopi get?",
+"a": 11,
+"h": "Gopi has 1 part. Each part is 11 feathers."
+}
+],
+"pic": {
+"bars": [
+[
+"Gopi",
+1
+],
+[
+"Hana",
+2
+]
+],
+"total": "33 feathers"
+}
+},
+{
+"id": "b192",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Ivan and Jaya share 27 dates in the ratio 2 : 1. How many dates does Jaya get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"dates for Jaya",
+"dates for Ivan",
+"dates in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 2 and 1."
+},
+{
+"q": "How many dates are in one part?",
+"a": 9,
+"h": "3 times what makes 27?",
+"div": [
+27,
+3
+]
+},
+{
+"q": "How many dates does Jaya get?",
+"a": 9,
+"h": "Jaya has 1 part. Each part is 9 dates."
+}
+],
+"pic": {
+"bars": [
+[
+"Ivan",
+2
+],
+[
+"Jaya",
+1
+]
+],
+"total": "27 dates"
+}
+},
+{
+"id": "b193",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Kim and Lata share 45 balloons in the ratio 2 : 3. How many balloons does Kim get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"balloons for Kim",
+"balloons for Lata",
+"balloons in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 2 and 3."
+},
+{
+"q": "How many balloons are in one part?",
+"a": 9,
+"h": "5 times what makes 45?",
+"div": [
+45,
+5
+]
+},
+{
+"q": "How many balloons does Kim get?",
+"a": 18,
+"h": "Kim has 2 parts. Each part is 9 balloons."
+}
+],
+"pic": {
+"bars": [
+[
+"Kim",
+2
+],
+[
+"Lata",
+3
+]
+],
+"total": "45 balloons"
+}
+},
+{
+"id": "c194",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Mohan and Nita share 52 tokens in the ratio 3 : 1. How many tokens does Nita get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"tokens for Nita",
+"tokens for Mohan",
+"tokens in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 3 and 1."
+},
+{
+"q": "How many tokens are in one part?",
+"a": 13,
+"h": "4 times what makes 52?",
+"div": [
+52,
+4
+]
+},
+{
+"q": "How many tokens does Nita get?",
+"a": 13,
+"h": "Nita has 1 part. Each part is 13 tokens."
+}
+]
+},
+{
+"id": "c195",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Priya and Ravi share 60 photos in the ratio 2 : 3. How many photos does Priya get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"photos for Priya",
+"photos for Ravi",
+"photos in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 2 and 3."
+},
+{
+"q": "How many photos are in one part?",
+"a": 12,
+"h": "5 times what makes 60?",
+"div": [
+60,
+5
+]
+},
+{
+"q": "How many photos does Priya get?",
+"a": 24,
+"h": "Priya has 2 parts. Each part is 12 photos."
+}
+]
+},
+{
+"id": "c196",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Sara and Uday share 75 ribbons in the ratio 1 : 4. How many ribbons does Uday get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"ribbons for Uday",
+"ribbons for Sara",
+"ribbons in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4."
+},
+{
+"q": "How many ribbons are in one part?",
+"a": 15,
+"h": "5 times what makes 75?",
+"div": [
+75,
+5
+]
+},
+{
+"q": "How many ribbons does Uday get?",
+"a": 60,
+"h": "Uday has 4 parts. Each part is 15 ribbons."
+}
+]
+},
+{
+"id": "c197",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Veer and Wen share 70 crackers in the ratio 4 : 1. How many crackers does Veer get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"crackers for Veer",
+"crackers for Wen",
+"crackers in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 4 and 1."
+},
+{
+"q": "How many crackers are in one part?",
+"a": 14,
+"h": "5 times what makes 70?",
+"div": [
+70,
+5
+]
+},
+{
+"q": "How many crackers does Veer get?",
+"a": 56,
+"h": "Veer has 4 parts. Each part is 14 crackers."
+}
+]
+},
+{
+"id": "c198",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Zain and Asha share 48 medals in the ratio 1 : 2. How many medals does Asha get?",
+"tip": "Count the parts, find one part, then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"medals for Asha",
+"medals for Zain",
+"medals in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 1 and 2."
+},
+{
+"q": "How many medals are in one part?",
+"a": 16,
+"h": "3 times what makes 48?",
+"div": [
+48,
+3
+]
+},
+{
+"q": "How many medals does Asha get?",
+"a": 32,
+"h": "Asha has 2 parts. Each part is 16 medals."
+}
+]
+},
+{
+"id": "c199",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A cinema has children and grown-ups in the ratio 5 : 2. There are 40 children. How many grown-ups are there?",
+"tip": "40 is only the children, so divide by 5 and not by 7.",
+"read": {
+"q": "What does the number 40 tell us?",
+"o": [
+"How many children",
+"How many grown-ups",
+"How many children and grown-ups together"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "The 40 children are 5 parts. How many are in one part?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "Grown-ups are 2 parts. How many grown-ups are there?",
+"a": 16,
+"h": "Each part is 8. Work out 2 × 8."
+}
+],
+"pic": {
+"bars": [
+[
+"Children",
+5
+],
+[
+"Grown-ups",
+2
+]
+],
+"total": null
+}
+},
+{
+"id": "c200",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A garden has roses and tulips in the ratio 3 : 4. There are 21 roses. How many tulips are there?",
+"tip": "21 is only the roses, so divide by 3 and not by 7.",
+"read": {
+"q": "What does the number 21 tell us?",
+"o": [
+"How many roses",
+"How many tulips",
+"How many roses and tulips together"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "The 21 roses are 3 parts. How many are in one part?",
+"a": 7,
+"h": "3 times what makes 21?",
+"div": [
+21,
+3
+]
+},
+{
+"q": "Tulips are 4 parts. How many tulips are there?",
+"a": 28,
+"h": "Each part is 7. Work out 4 × 7."
+}
+],
+"pic": {
+"bars": [
+[
+"Roses",
+3
+],
+[
+"Tulips",
+4
+]
+],
+"total": null
+}
+},
+{
+"id": "c201",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A shop sells pens and pencils in the ratio 4 : 3. There are 36 pens. How many pencils are there?",
+"tip": "36 is only the pens, so divide by 4 and not by 7.",
+"read": {
+"q": "What does the number 36 tell us?",
+"o": [
+"How many pens",
+"How many pencils",
+"How many pens and pencils together"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "The 36 pens are 4 parts. How many are in one part?",
+"a": 9,
+"h": "4 times what makes 36?",
+"div": [
+36,
+4
+]
+},
+{
+"q": "Pencils are 3 parts. How many pencils are there?",
+"a": 27,
+"h": "Each part is 9. Work out 3 × 9."
+}
+],
+"pic": {
+"bars": [
+[
+"Pens",
+4
+],
+[
+"Pencils",
+3
+]
+],
+"total": null
+}
+},
+{
+"id": "c202",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "A lake has swans and geese in the ratio 2 : 5. There are 24 swans. How many geese are there?",
+"tip": "24 is only the swans, so divide by 2 and not by 7.",
+"read": {
+"q": "What does the number 24 tell us?",
+"o": [
+"How many swans",
+"How many geese",
+"How many swans and geese together"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "The 24 swans are 2 parts. How many are in one part?",
+"a": 12,
+"h": "2 times what makes 24?",
+"div": [
+24,
+2
+]
+},
+{
+"q": "Geese are 5 parts. How many geese are there?",
+"a": 60,
+"h": "Each part is 12. Work out 5 × 12."
+}
+],
+"pic": {
+"bars": [
+[
+"Swans",
+2
+],
+[
+"Geese",
+5
+]
+],
+"total": null
+}
+},
+{
+"id": "a203",
+"topic": "units",
+"lvl": 1,
+"type": "steps",
+"q": "A leaf is 20 cm long. A branch is 1 metre long. Write the ratio of the leaf to the branch.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 metre is how many cm?",
+"a": 100,
+"h": "Ten tens make this number.",
+"suf": "cm"
+},
+{
+"q": "Now make 20 : 100 as small as you can.",
+"a": [
+1,
+5
+],
+"h": "Divide both sides by 20.",
+"lab": [
+"leaf",
+"branch"
+]
+}
+]
+},
+{
+"id": "a204",
+"topic": "units",
+"lvl": 1,
+"type": "steps",
+"q": "A spoon is 25 cm long. A broom is 1 metre long. Write the ratio of the spoon to the broom.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 metre is how many cm?",
+"a": 100,
+"h": "Ten tens make this number.",
+"suf": "cm"
+},
+{
+"q": "Now make 25 : 100 as small as you can.",
+"a": [
+1,
+4
+],
+"h": "Divide both sides by 25.",
+"lab": [
+"spoon",
+"broom"
+]
+}
+]
+},
+{
+"id": "a205",
+"topic": "units",
+"lvl": 1,
+"type": "steps",
+"q": "A sweet costs 50 paise. A biscuit costs ₹1. Write the ratio of the sweet to the biscuit.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in paise and one is in rupees",
+"Yes, both are in paise"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "₹1 is how many paise?",
+"a": 100,
+"h": "It is the same as the number of cm in a metre.",
+"suf": "paise"
+},
+{
+"q": "Now make 50 : 100 as small as you can.",
+"a": [
+1,
+2
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"sweet",
+"biscuit"
+]
+}
+]
+},
+{
+"id": "a206",
+"topic": "units",
+"lvl": 1,
+"type": "steps",
+"q": "A cartoon lasts 10 minutes. A match lasts 1 hour. Write the ratio of the cartoon to the match.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in minutes and one is in hours",
+"Yes, both are in minutes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 hour is how many minutes?",
+"a": 60,
+"h": "The minute hand goes once round the clock.",
+"suf": "minutes"
+},
+{
+"q": "Now make 10 : 60 as small as you can.",
+"a": [
+1,
+6
+],
+"h": "Divide both sides by 10.",
+"lab": [
+"cartoon",
+"match"
+]
+}
+]
+},
+{
+"id": "b207",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A snake is 60 cm long. A pipe is 1 metre long. Write the ratio of the snake to the pipe in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 metre is how many cm?",
+"a": 100,
+"h": "Ten tens make this number.",
+"suf": "cm"
+},
+{
+"q": "Now make 60 : 100 as small as you can.",
+"a": [
+3,
+5
+],
+"h": "Divide both sides by 20.",
+"lab": [
+"snake",
+"pipe"
+]
+}
+]
+},
+{
+"id": "b208",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A nap lasts 15 minutes. A walk lasts 1 hour. Write the ratio of the nap to the walk in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in minutes and one is in hours",
+"Yes, both are in minutes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 hour is how many minutes?",
+"a": 60,
+"h": "The minute hand goes once round the clock.",
+"suf": "minutes"
+},
+{
+"q": "Now make 15 : 60 as small as you can.",
+"a": [
+1,
+4
+],
+"h": "Divide both sides by 15.",
+"lab": [
+"nap",
+"walk"
+]
+}
+]
+},
+{
+"id": "b209",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A mango weighs 200 g. A melon weighs 1 kg. Write the ratio of the mango to the melon in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in g and one is in kg",
+"Yes, both are in g"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "1 kg is how many g?",
+"a": 1000,
+"h": "It is ten hundreds.",
+"suf": "g"
+},
+{
+"q": "Now make 200 : 1000 as small as you can.",
+"a": [
+1,
+5
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"mango",
+"melon"
+]
+}
+]
+},
+{
+"id": "b210",
+"topic": "units",
+"lvl": 2,
+"type": "steps",
+"q": "A sticker costs 40 paise. A badge costs ₹2. Write the ratio of the sticker to the badge in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in paise and one is in rupees",
+"Yes, both are in paise"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "₹2 is how many paise?",
+"a": 200,
+"h": "1 rupee is 100 paise.",
+"suf": "paise"
+},
+{
+"q": "Now make 40 : 200 as small as you can.",
+"a": [
+1,
+5
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"sticker",
+"badge"
+]
+}
+]
+},
+{
+"id": "c211",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "A bag of nuts weighs 600 g. A bag of rice weighs 3 kg. Write the ratio of the nuts to the rice in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in g and one is in kg",
+"Yes, both are in g"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "3 kg is how many g?",
+"a": 3000,
+"h": "1 kg is 1000 g.",
+"suf": "g"
+},
+{
+"q": "Now make 600 : 3000 as small as you can.",
+"a": [
+1,
+5
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"nuts",
+"rice"
+]
+}
+]
+},
+{
+"id": "c212",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "A drive takes 45 minutes. A train ride takes 3 hours. Write the ratio of the drive to the train ride in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in minutes and one is in hours",
+"Yes, both are in minutes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "3 hours is how many minutes?",
+"a": 180,
+"h": "1 hour is 60 minutes.",
+"suf": "minutes"
+},
+{
+"q": "Now make 45 : 180 as small as you can.",
+"a": [
+1,
+4
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"drive",
+"train ride"
+]
+}
+]
+},
+{
+"id": "c213",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "A path is 400 m long. A road is 3 km long. Write the ratio of the path to the road in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in m and one is in km",
+"Yes, both are in m"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "3 km is how many m?",
+"a": 3000,
+"h": "1 km is 1000 m.",
+"suf": "m"
+},
+{
+"q": "Now make 400 : 3000 as small as you can.",
+"a": [
+2,
+15
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"path",
+"road"
+]
+}
+]
+},
+{
+"id": "c214",
+"topic": "units",
+"lvl": 3,
+"type": "steps",
+"q": "A scarf is 80 cm long. A curtain is 2 metres long. Write the ratio of the scarf to the curtain in simplest form.",
+"tip": "Same unit first. Then make it small.",
+"read": {
+"q": "Are both amounts in the same unit?",
+"o": [
+"No, one is in cm and one is in metres",
+"Yes, both are in cm"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "2 metres is how many cm?",
+"a": 200,
+"h": "1 metre is 100 cm.",
+"suf": "cm"
+},
+{
+"q": "Now make 80 : 200 as small as you can.",
+"a": [
+2,
+5
+],
+"h": "Divide both sides by 10 first. Then keep going.",
+"lab": [
+"scarf",
+"curtain"
+]
+}
+]
+},
+{
+"id": "a215",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "3 balls cost ₹27. How much do 2 balls cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"2 balls",
+"3 balls",
+"1 ball"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 ball cost? Which sum tells us?",
+"o": [
+"27 ÷ 3",
+"27 × 3",
+"3 ÷ 27"
+],
+"a": "27 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 27. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 ball cost?",
+"a": 9,
+"h": "Share ₹27 between 3. 3 times what makes 27?",
+"pre": "₹",
+"div": [
+27,
+3
+]
+},
+{
+"q": "How much do 2 balls cost? Which sum tells us?",
+"o": [
+"9 × 2",
+"9 ÷ 2",
+"9 + 2"
+],
+"a": "9 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 9 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 9.",
+"say": "Now we know 1 is 9. We need 2 of them. Will that be more than 9, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 2 balls cost?",
+"a": 18,
+"h": "Each one is ₹9. Work out 2 × 9.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a216",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "2 ribbons cost ₹14. How much do 5 ribbons cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"5 ribbons",
+"2 ribbons",
+"1 ribbon"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 ribbon cost? Which sum tells us?",
+"o": [
+"14 ÷ 2",
+"14 × 2",
+"2 ÷ 14"
+],
+"a": "14 ÷ 2",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 2 together: that is 14. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 ribbon cost?",
+"a": 7,
+"h": "Share ₹14 between 2. 2 times what makes 14?",
+"pre": "₹",
+"div": [
+14,
+2
+]
+},
+{
+"q": "How much do 5 ribbons cost? Which sum tells us?",
+"o": [
+"7 × 5",
+"7 ÷ 5",
+"7 + 5"
+],
+"a": "7 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 7 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 7.",
+"say": "Now we know 1 is 7. We need 5 of them. Will that be more than 7, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 5 ribbons cost?",
+"a": 35,
+"h": "Each one is ₹7. Work out 5 × 7.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a217",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "5 sandwiches cost ₹30. How much do 2 sandwiches cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"2 sandwiches",
+"5 sandwiches",
+"1 sandwich"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 sandwich cost? Which sum tells us?",
+"o": [
+"30 ÷ 5",
+"30 × 5",
+"5 ÷ 30"
+],
+"a": "30 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 30. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 sandwich cost?",
+"a": 6,
+"h": "Share ₹30 between 5. 5 times what makes 30?",
+"pre": "₹",
+"div": [
+30,
+5
+]
+},
+{
+"q": "How much do 2 sandwiches cost? Which sum tells us?",
+"o": [
+"6 × 2",
+"6 ÷ 2",
+"6 + 2"
+],
+"a": "6 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 6 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 6.",
+"say": "Now we know 1 is 6. We need 2 of them. Will that be more than 6, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 2 sandwiches cost?",
+"a": 12,
+"h": "Each one is ₹6. Work out 2 × 6.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a218",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "4 markers cost ₹12. How much do 5 markers cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"5 markers",
+"4 markers",
+"1 marker"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 marker cost? Which sum tells us?",
+"o": [
+"12 ÷ 4",
+"12 × 4",
+"4 ÷ 12"
+],
+"a": "12 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 12. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 marker cost?",
+"a": 3,
+"h": "Share ₹12 between 4. 4 times what makes 12?",
+"pre": "₹",
+"div": [
+12,
+4
+]
+},
+{
+"q": "How much do 5 markers cost? Which sum tells us?",
+"o": [
+"3 × 5",
+"3 ÷ 5",
+"3 + 5"
+],
+"a": "3 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 3 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 3.",
+"say": "Now we know 1 is 3. We need 5 of them. Will that be more than 3, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 5 markers cost?",
+"a": 15,
+"h": "Each one is ₹3. Work out 5 × 3.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a219",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "10 cinema tickets cost ₹50. How much do 3 cinema tickets cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 cinema tickets",
+"10 cinema tickets",
+"1 ticket"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 ticket cost? Which sum tells us?",
+"o": [
+"50 ÷ 10",
+"50 × 10",
+"10 ÷ 50"
+],
+"a": "50 ÷ 10",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 10 together: that is 50. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 ticket cost?",
+"a": 5,
+"h": "Share ₹50 between 10. 10 times what makes 50?",
+"pre": "₹",
+"div": [
+50,
+10
+]
+},
+{
+"q": "How much do 3 cinema tickets cost? Which sum tells us?",
+"o": [
+"5 × 3",
+"5 ÷ 3",
+"5 + 3"
+],
+"a": "5 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 5 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 5.",
+"say": "Now we know 1 is 5. We need 3 of them. Will that be more than 5, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 cinema tickets cost?",
+"a": 15,
+"h": "Each one is ₹5. Work out 3 × 5.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b221",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "4 sticker sheets cost ₹36. How much do 3 sticker sheets cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 sticker sheets",
+"4 sticker sheets",
+"1 sticker sheet"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 sticker sheet cost? Which sum tells us?",
+"o": [
+"36 ÷ 4",
+"36 × 4",
+"4 ÷ 36"
+],
+"a": "36 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 36. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 sticker sheet cost?",
+"a": 9,
+"h": "Share ₹36 between 4. 4 times what makes 36?",
+"pre": "₹",
+"div": [
+36,
+4
+]
+},
+{
+"q": "How much do 3 sticker sheets cost? Which sum tells us?",
+"o": [
+"9 × 3",
+"9 ÷ 3",
+"9 + 3"
+],
+"a": "9 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 9 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 9.",
+"say": "Now we know 1 is 9. We need 3 of them. Will that be more than 9, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 sticker sheets cost?",
+"a": 27,
+"h": "Each one is ₹9. Work out 3 × 9.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b222",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "5 comics cost ₹60. How much do 2 comics cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"2 comics",
+"5 comics",
+"1 comic"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 comic cost? Which sum tells us?",
+"o": [
+"60 ÷ 5",
+"60 × 5",
+"5 ÷ 60"
+],
+"a": "60 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 60. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 comic cost?",
+"a": 12,
+"h": "Share ₹60 between 5. 5 times what makes 60?",
+"pre": "₹",
+"div": [
+60,
+5
+]
+},
+{
+"q": "How much do 2 comics cost? Which sum tells us?",
+"o": [
+"12 × 2",
+"12 ÷ 2",
+"12 + 2"
+],
+"a": "12 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 12 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 12.",
+"say": "Now we know 1 is 12. We need 2 of them. Will that be more than 12, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 2 comics cost?",
+"a": 24,
+"h": "Each one is ₹12. Work out 2 × 12.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b223",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "2 dosas cost ₹30. How much do 3 dosas cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 dosas",
+"2 dosas",
+"1 dosa"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 dosa cost? Which sum tells us?",
+"o": [
+"30 ÷ 2",
+"30 × 2",
+"2 ÷ 30"
+],
+"a": "30 ÷ 2",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 2 together: that is 30. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 dosa cost?",
+"a": 15,
+"h": "Share ₹30 between 2. 2 times what makes 30?",
+"pre": "₹",
+"div": [
+30,
+2
+]
+},
+{
+"q": "How much do 3 dosas cost? Which sum tells us?",
+"o": [
+"15 × 3",
+"15 ÷ 3",
+"15 + 3"
+],
+"a": "15 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 15 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 15.",
+"say": "Now we know 1 is 15. We need 3 of them. Will that be more than 15, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 dosas cost?",
+"a": 45,
+"h": "Each one is ₹15. Work out 3 × 15.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b224",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "10 candles cost ₹120. How much do 4 candles cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"4 candles",
+"10 candles",
+"1 candle"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 candle cost? Which sum tells us?",
+"o": [
+"120 ÷ 10",
+"120 × 10",
+"10 ÷ 120"
+],
+"a": "120 ÷ 10",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 10 together: that is 120. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 candle cost?",
+"a": 12,
+"h": "Share ₹120 between 10. 10 times what makes 120?",
+"pre": "₹",
+"div": [
+120,
+10
+]
+},
+{
+"q": "How much do 4 candles cost? Which sum tells us?",
+"o": [
+"12 × 4",
+"12 ÷ 4",
+"12 + 4"
+],
+"a": "12 × 4",
+"why": [
+"",
+"We divided to find one. Now we want 4 of them. Will that be more or less than one?",
+"We need 12 again and again, 4 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 4 lots of 12.",
+"say": "Now we know 1 is 12. We need 4 of them. Will that be more than 12, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 4 candles cost?",
+"a": 48,
+"h": "Each one is ₹12. Work out 4 × 12.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c225",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "4 masks cost ₹64. How much do 3 masks cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 masks",
+"4 masks",
+"1 mask"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 mask cost? Which sum tells us?",
+"o": [
+"64 ÷ 4",
+"64 × 4",
+"4 ÷ 64"
+],
+"a": "64 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 64. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 mask cost?",
+"a": 16,
+"h": "Share ₹64 between 4. 4 times what makes 64?",
+"pre": "₹",
+"div": [
+64,
+4
+]
+},
+{
+"q": "How much do 3 masks cost? Which sum tells us?",
+"o": [
+"16 × 3",
+"16 ÷ 3",
+"16 + 3"
+],
+"a": "16 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 16 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 16.",
+"say": "Now we know 1 is 16. We need 3 of them. Will that be more than 16, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 masks cost?",
+"a": 48,
+"h": "Each one is ₹16. Work out 3 × 16.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c226",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "3 plants cost ₹51. How much do 2 plants cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"2 plants",
+"3 plants",
+"1 plant"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 plant cost? Which sum tells us?",
+"o": [
+"51 ÷ 3",
+"51 × 3",
+"3 ÷ 51"
+],
+"a": "51 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 51. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 plant cost?",
+"a": 17,
+"h": "Share ₹51 between 3. 3 times what makes 51?",
+"pre": "₹",
+"div": [
+51,
+3
+]
+},
+{
+"q": "How much do 2 plants cost? Which sum tells us?",
+"o": [
+"17 × 2",
+"17 ÷ 2",
+"17 + 2"
+],
+"a": "17 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 17 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 17.",
+"say": "Now we know 1 is 17. We need 2 of them. Will that be more than 17, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 2 plants cost?",
+"a": 34,
+"h": "Each one is ₹17. Work out 2 × 17.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c227",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "5 torches cost ₹70. How much do 3 torches cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 torches",
+"5 torches",
+"1 torch"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 torch cost? Which sum tells us?",
+"o": [
+"70 ÷ 5",
+"70 × 5",
+"5 ÷ 70"
+],
+"a": "70 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 70. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 torch cost?",
+"a": 14,
+"h": "Share ₹70 between 5. 5 times what makes 70?",
+"pre": "₹",
+"div": [
+70,
+5
+]
+},
+{
+"q": "How much do 3 torches cost? Which sum tells us?",
+"o": [
+"14 × 3",
+"14 ÷ 3",
+"14 + 3"
+],
+"a": "14 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 14 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 14.",
+"say": "Now we know 1 is 14. We need 3 of them. Will that be more than 14, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 torches cost?",
+"a": 42,
+"h": "Each one is ₹14. Work out 3 × 14.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c228",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "4 badges cost ₹92. How much do 3 badges cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 badges",
+"4 badges",
+"1 badge"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 badge cost? Which sum tells us?",
+"o": [
+"92 ÷ 4",
+"92 × 4",
+"4 ÷ 92"
+],
+"a": "92 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 92. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 badge cost?",
+"a": 23,
+"h": "Share ₹92 between 4. 4 times what makes 92?",
+"pre": "₹",
+"div": [
+92,
+4
+]
+},
+{
+"q": "How much do 3 badges cost? Which sum tells us?",
+"o": [
+"23 × 3",
+"23 ÷ 3",
+"23 + 3"
+],
+"a": "23 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 23 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 23.",
+"say": "Now we know 1 is 23. We need 3 of them. Will that be more than 23, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 badges cost?",
+"a": 69,
+"h": "Each one is ₹23. Work out 3 × 23.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "c229",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "3 photo frames cost ₹72. How much do 5 photo frames cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"5 photo frames",
+"3 photo frames",
+"1 photo frame"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 photo frame cost? Which sum tells us?",
+"o": [
+"72 ÷ 3",
+"72 × 3",
+"3 ÷ 72"
+],
+"a": "72 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 72. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 photo frame cost?",
+"a": 24,
+"h": "Share ₹72 between 3. 3 times what makes 72?",
+"pre": "₹",
+"div": [
+72,
+3
+]
+},
+{
+"q": "How much do 5 photo frames cost? Which sum tells us?",
+"o": [
+"24 × 5",
+"24 ÷ 5",
+"24 + 5"
+],
+"a": "24 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 24 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 24.",
+"say": "Now we know 1 is 24. We need 5 of them. Will that be more than 24, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 5 photo frames cost?",
+"a": 120,
+"h": "Each one is ₹24. Work out 5 × 24.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "a230",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "2 vans carry 12 boxes. Every van carries the same number. How many boxes for 5 vans?",
+"tip": "Find one van first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"boxes for 5 vans",
+"boxes for 2 vans",
+"vans there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many boxes for 1 van? Which sum tells us?",
+"o": [
+"12 ÷ 2",
+"12 × 2",
+"2 ÷ 12"
+],
+"a": "12 ÷ 2",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 2 together: that is 12. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many boxes for 1 van?",
+"a": 6,
+"h": "2 times what makes 12?",
+"div": [
+12,
+2
+]
+},
+{
+"q": "How many boxes for 5 vans? Which sum tells us?",
+"o": [
+"6 × 5",
+"6 ÷ 5",
+"6 + 5"
+],
+"a": "6 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 6 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 6.",
+"say": "Now we know 1 is 6. We need 5 of them. Will that be more than 6, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many boxes for 5 vans?",
+"a": 30,
+"h": "Each one has 6. Work out 5 × 6."
+}
+]
+},
+{
+"id": "a231",
+"topic": "unitary",
+"lvl": 1,
+"type": "steps",
+"q": "3 packets have 30 biscuits. Every packet is the same. How many biscuits for 2 packets?",
+"tip": "Find one packet first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"biscuits for 2 packets",
+"biscuits for 3 packets",
+"packets there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many biscuits for 1 packet? Which sum tells us?",
+"o": [
+"30 ÷ 3",
+"30 × 3",
+"3 ÷ 30"
+],
+"a": "30 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 30. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many biscuits for 1 packet?",
+"a": 10,
+"h": "3 times what makes 30?",
+"div": [
+30,
+3
+]
+},
+{
+"q": "How many biscuits for 2 packets? Which sum tells us?",
+"o": [
+"10 × 2",
+"10 ÷ 2",
+"10 + 2"
+],
+"a": "10 × 2",
+"why": [
+"",
+"We divided to find one. Now we want 2 of them. Will that be more or less than one?",
+"We need 10 again and again, 2 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 2 lots of 10.",
+"say": "Now we know 1 is 10. We need 2 of them. Will that be more than 10, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many biscuits for 2 packets?",
+"a": 20,
+"h": "Each one has 10. Work out 2 × 10."
+}
+]
+},
+{
+"id": "b232",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "4 trees give 28 coconuts. Every tree gives the same number. How many coconuts for 3 trees?",
+"tip": "Find one tree first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"coconuts for 3 trees",
+"coconuts for 4 trees",
+"trees there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many coconuts for 1 tree? Which sum tells us?",
+"o": [
+"28 ÷ 4",
+"28 × 4",
+"4 ÷ 28"
+],
+"a": "28 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 28. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many coconuts for 1 tree?",
+"a": 7,
+"h": "4 times what makes 28?",
+"div": [
+28,
+4
+]
+},
+{
+"q": "How many coconuts for 3 trees? Which sum tells us?",
+"o": [
+"7 × 3",
+"7 ÷ 3",
+"7 + 3"
+],
+"a": "7 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 7 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 7.",
+"say": "Now we know 1 is 7. We need 3 of them. Will that be more than 7, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many coconuts for 3 trees?",
+"a": 21,
+"h": "Each one has 7. Work out 3 × 7."
+}
+]
+},
+{
+"id": "b233",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "5 pages have 40 pictures. Every page has the same number. How many pictures for 3 pages?",
+"tip": "Find one page first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"pictures for 3 pages",
+"pictures for 5 pages",
+"pages there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many pictures for 1 page? Which sum tells us?",
+"o": [
+"40 ÷ 5",
+"40 × 5",
+"5 ÷ 40"
+],
+"a": "40 ÷ 5",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 5 together: that is 40. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many pictures for 1 page?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "How many pictures for 3 pages? Which sum tells us?",
+"o": [
+"8 × 3",
+"8 ÷ 3",
+"8 + 3"
+],
+"a": "8 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 8 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 8.",
+"say": "Now we know 1 is 8. We need 3 of them. Will that be more than 8, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many pictures for 3 pages?",
+"a": 24,
+"h": "Each one has 8. Work out 3 × 8."
+}
+]
+},
+{
+"id": "c234",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "4 machines make 72 toys. Every machine makes the same number. How many toys for 3 machines?",
+"tip": "Find one machine first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"toys for 3 machines",
+"toys for 4 machines",
+"machines there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many toys for 1 machine? Which sum tells us?",
+"o": [
+"72 ÷ 4",
+"72 × 4",
+"4 ÷ 72"
+],
+"a": "72 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 72. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many toys for 1 machine?",
+"a": 18,
+"h": "4 times what makes 72?",
+"div": [
+72,
+4
+]
+},
+{
+"q": "How many toys for 3 machines? Which sum tells us?",
+"o": [
+"18 × 3",
+"18 ÷ 3",
+"18 + 3"
+],
+"a": "18 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 18 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 18.",
+"say": "Now we know 1 is 18. We need 3 of them. Will that be more than 18, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many toys for 3 machines?",
+"a": 54,
+"h": "Each one has 18. Work out 3 × 18."
+}
+]
+},
+{
+"id": "c235",
+"topic": "unitary",
+"lvl": 3,
+"type": "steps",
+"q": "3 coaches carry 75 fans. Every coach carries the same number. How many fans for 5 coaches?",
+"tip": "Find one coach first. Then multiply.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"fans for 5 coaches",
+"fans for 3 coaches",
+"coaches there are"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many fans for 1 coach? Which sum tells us?",
+"o": [
+"75 ÷ 3",
+"75 × 3",
+"3 ÷ 75"
+],
+"a": "75 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 75. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many fans for 1 coach?",
+"a": 25,
+"h": "3 times what makes 75?",
+"div": [
+75,
+3
+]
+},
+{
+"q": "How many fans for 5 coaches? Which sum tells us?",
+"o": [
+"25 × 5",
+"25 ÷ 5",
+"25 + 5"
+],
+"a": "25 × 5",
+"why": [
+"",
+"We divided to find one. Now we want 5 of them. Will that be more or less than one?",
+"We need 25 again and again, 5 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 5 lots of 25.",
+"say": "Now we know 1 is 25. We need 5 of them. Will that be more than 25, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How many fans for 5 coaches?",
+"a": 125,
+"h": "Each one has 25. Work out 5 × 25."
+}
+]
+},
+{
+"id": "b236",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 3 : 4 equal to 9 : 12?",
+"tip": "3 × 3 = 9 and 4 × 3 = 12. They are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"3 times what makes 9?",
+"Do the same to 4. Do you get 12?"
+]
+},
+{
+"id": "b237",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 5 : 2 equal to 20 : 8?",
+"tip": "5 × 4 = 20 and 2 × 4 = 8. They are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"5 times what makes 20?",
+"Do the same to 2. Do you get 8?"
+]
+},
+{
+"id": "b238",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 1 : 6 equal to 3 : 19?",
+"tip": "1 × 3 = 3 and 6 × 3 = 18. So 3 : 19 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"1 times what makes 3?",
+"Do the same to 6. Do you get 19?"
+]
+},
+{
+"id": "b239",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 4 : 7 equal to 8 : 16?",
+"tip": "4 × 2 = 8 and 7 × 2 = 14. So 8 : 16 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"4 times what makes 8?",
+"Do the same to 7. Do you get 16?"
+]
+},
+{
+"id": "b240",
+"topic": "prop",
+"lvl": 2,
+"type": "mcq",
+"q": "Is 2 : 3 equal to 10 : 16?",
+"tip": "2 × 5 = 10 and 3 × 5 = 15. So 10 : 16 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"2 times what makes 10?",
+"Do the same to 3. Do you get 16?"
+]
+},
+{
+"id": "c241",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 5 : 7 equal to 20 : 28?",
+"tip": "5 × 4 = 20 and 7 × 4 = 28. They are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"5 times what makes 20?",
+"Do the same to 7. Do you get 28?"
+]
+},
+{
+"id": "c242",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 3 : 8 equal to 18 : 48?",
+"tip": "3 × 6 = 18 and 8 × 6 = 48. They are equal.",
+"o": [
+"Yes",
+"No"
+],
+"a": 0,
+"h": [
+"3 times what makes 18?",
+"Do the same to 8. Do you get 48?"
+]
+},
+{
+"id": "c243",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 4 : 9 equal to 20 : 48?",
+"tip": "4 × 5 = 20 and 9 × 5 = 45. So 20 : 48 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"4 times what makes 20?",
+"Do the same to 9. Do you get 48?"
+]
+},
+{
+"id": "c244",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 6 : 7 equal to 18 : 23?",
+"tip": "6 × 3 = 18 and 7 × 3 = 21. So 18 : 23 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"6 times what makes 18?",
+"Do the same to 7. Do you get 23?"
+]
+},
+{
+"id": "c245",
+"topic": "prop",
+"lvl": 3,
+"type": "mcq",
+"q": "Is 7 : 5 equal to 28 : 21?",
+"tip": "7 × 4 = 28 and 5 × 4 = 20. So 28 : 21 is not equal.",
+"o": [
+"No",
+"Yes"
+],
+"a": 0,
+"h": [
+"7 times what makes 28?",
+"Do the same to 5. Do you get 21?"
+]
+},
+{
+"id": "a301",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two brothers, Jai and Rishi, share 12 comics. Jai gets 1 part and Rishi gets 1 part. How many comics does Rishi get?",
+"tip": "2 parts in all. One part is 6. So Rishi gets 1 × 6 = 6.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"comics for Rishi",
+"comics for Jai",
+"comics in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 2,
+"h": "Add 1 and 1. Count the boxes in the picture to check."
+},
+{
+"q": "12 comics fill 2 equal parts. How many in one part?",
+"a": 6,
+"h": "2 times what makes 12?",
+"div": [
+12,
+2
+]
+},
+{
+"q": "Now look at the picture. How many comics does Rishi get?",
+"a": 6,
+"h": "Count only the boxes for Rishi. Each box is 6."
+}
+],
+"pic": {
+"bars": [
+[
+"Jai",
+1
+],
+[
+"Rishi",
+1
+]
+],
+"total": "12 comics"
+}
+},
+{
+"id": "a302",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two friends, Lila and Zoe, share 18 strawberries. Lila gets 1 part and Zoe gets 2 parts. How many strawberries does Zoe get?",
+"tip": "3 parts in all. One part is 6. So Zoe gets 2 × 6 = 12.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"strawberries for Zoe",
+"strawberries for Lila",
+"strawberries in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 1 and 2. Count the boxes in the picture to check."
+},
+{
+"q": "18 strawberries fill 3 equal parts. How many in one part?",
+"a": 6,
+"h": "3 times what makes 18?",
+"div": [
+18,
+3
+]
+},
+{
+"q": "Now look at the picture. How many strawberries does Zoe get?",
+"a": 12,
+"h": "Count only the boxes for Zoe. Each box is 6."
+}
+],
+"pic": {
+"bars": [
+[
+"Lila",
+1
+],
+[
+"Zoe",
+2
+]
+],
+"total": "18 strawberries"
+}
+},
+{
+"id": "a303",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two teams, Reds and Blues, share 15 cones. The Reds get 2 parts and the Blues get 1 part. How many cones do the Reds get?",
+"tip": "3 parts in all. One part is 5. So the Reds get 2 × 5 = 10.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"cones for the Reds",
+"cones for the Blues",
+"cones in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 2 and 1. Count the boxes in the picture to check."
+},
+{
+"q": "15 cones fill 3 equal parts. How many in one part?",
+"a": 5,
+"h": "3 times what makes 15?",
+"div": [
+15,
+3
+]
+},
+{
+"q": "Now look at the picture. How many cones do the Reds get?",
+"a": 10,
+"h": "Count only the boxes for the Reds. Each box is 5."
+}
+],
+"pic": {
+"bars": [
+[
+"The Reds",
+2
+],
+[
+"The Blues",
+1
+]
+],
+"total": "15 cones"
+}
+},
+{
+"id": "a304",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two puppies, Bruno and Coco, share 15 treats. Bruno gets 3 parts and Coco gets 2 parts. How many treats does Bruno get?",
+"tip": "5 parts in all. One part is 3. So Bruno gets 3 × 3 = 9.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"treats for Bruno",
+"treats for Coco",
+"treats in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 3 and 2. Count the boxes in the picture to check."
+},
+{
+"q": "15 treats fill 5 equal parts. How many in one part?",
+"a": 3,
+"h": "5 times what makes 15?",
+"div": [
+15,
+5
+]
+},
+{
+"q": "Now look at the picture. How many treats does Bruno get?",
+"a": 9,
+"h": "Count only the boxes for Bruno. Each box is 3."
+}
+],
+"pic": {
+"bars": [
+[
+"Bruno",
+3
+],
+[
+"Coco",
+2
+]
+],
+"total": "15 treats"
+}
+},
+{
+"id": "a305",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two sisters, Amy and Sue, share 20 hair clips. Amy gets 1 part and Sue gets 3 parts. How many hair clips does Sue get?",
+"tip": "4 parts in all. One part is 5. So Sue gets 3 × 5 = 15.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"hair clips for Sue",
+"hair clips for Amy",
+"hair clips in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 1 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "20 hair clips fill 4 equal parts. How many in one part?",
+"a": 5,
+"h": "4 times what makes 20?",
+"div": [
+20,
+4
+]
+},
+{
+"q": "Now look at the picture. How many hair clips does Sue get?",
+"a": 15,
+"h": "Count only the boxes for Sue. Each box is 5."
+}
+],
+"pic": {
+"bars": [
+[
+"Amy",
+1
+],
+[
+"Sue",
+3
+]
+],
+"total": "20 hair clips"
+}
+},
+{
+"id": "a306",
+"topic": "share",
+"lvl": 1,
+"type": "steps",
+"q": "Two classes, 6A and 6B, share 20 paint pots. 6A gets 1 part and 6B gets 4 parts. How many paint pots does 6A get?",
+"tip": "5 parts in all. One part is 4. So 6A gets 1 × 4 = 4.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"paint pots for 6A",
+"paint pots for 6B",
+"paint pots in all"
+],
+"a": 0,
+"s": 2
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4. Count the boxes in the picture to check."
+},
+{
+"q": "20 paint pots fill 5 equal parts. How many in one part?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Now look at the picture. How many paint pots does 6A get?",
+"a": 4,
+"h": "Count only the boxes for 6A. Each box is 4."
+}
+],
+"pic": {
+"bars": [
+[
+"6A",
+1
+],
+[
+"6B",
+4
+]
+],
+"total": "20 paint pots"
+}
+},
+{
+"id": "b307",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two cousins, Kabir and Riya, share 30 marbles in the ratio 2 : 3. How many marbles does Kabir get?",
+"tip": "5 parts in all. One part is 6. So Kabir gets 2 × 6 = 12.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"marbles for Kabir",
+"marbles for Riya",
+"marbles in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 2 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "30 marbles fill 5 equal parts. How many in one part?",
+"a": 6,
+"h": "5 times what makes 30?",
+"div": [
+30,
+5
+]
+},
+{
+"q": "Now look at the picture. How many marbles does Kabir get?",
+"a": 12,
+"h": "Count only the boxes for Kabir. Each box is 6."
+}
+],
+"pic": {
+"bars": [
+[
+"Kabir",
+2
+],
+[
+"Riya",
+3
+]
+],
+"total": "30 marbles"
+}
+},
+{
+"id": "b308",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two gardeners, Ali and Bela, share 36 seeds in the ratio 3 : 1. How many seeds does Ali get?",
+"tip": "4 parts in all. One part is 9. So Ali gets 3 × 9 = 27.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"seeds for Ali",
+"seeds for Bela",
+"seeds in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 3 and 1. Count the boxes in the picture to check."
+},
+{
+"q": "36 seeds fill 4 equal parts. How many in one part?",
+"a": 9,
+"h": "4 times what makes 36?",
+"div": [
+36,
+4
+]
+},
+{
+"q": "Now look at the picture. How many seeds does Ali get?",
+"a": 27,
+"h": "Count only the boxes for Ali. Each box is 9."
+}
+],
+"pic": {
+"bars": [
+[
+"Ali",
+3
+],
+[
+"Bela",
+1
+]
+],
+"total": "36 seeds"
+}
+},
+{
+"id": "b309",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two bakers, Dan and Eve, share 40 eggs in the ratio 1 : 4. How many eggs does Eve get?",
+"tip": "5 parts in all. One part is 8. So Eve gets 4 × 8 = 32.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"eggs for Eve",
+"eggs for Dan",
+"eggs in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4. Count the boxes in the picture to check."
+},
+{
+"q": "40 eggs fill 5 equal parts. How many in one part?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "Now look at the picture. How many eggs does Eve get?",
+"a": 32,
+"h": "Count only the boxes for Eve. Each box is 8."
+}
+],
+"pic": {
+"bars": [
+[
+"Dan",
+1
+],
+[
+"Eve",
+4
+]
+],
+"total": "40 eggs"
+}
+},
+{
+"id": "b310",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two farmers, Gopal and Hema, share 40 sacks in the ratio 3 : 2. How many sacks does Hema get?",
+"tip": "5 parts in all. One part is 8. So Hema gets 2 × 8 = 16.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"sacks for Hema",
+"sacks for Gopal",
+"sacks in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 3 and 2. Count the boxes in the picture to check."
+},
+{
+"q": "40 sacks fill 5 equal parts. How many in one part?",
+"a": 8,
+"h": "5 times what makes 40?",
+"div": [
+40,
+5
+]
+},
+{
+"q": "Now look at the picture. How many sacks does Hema get?",
+"a": 16,
+"h": "Count only the boxes for Hema. Each box is 8."
+}
+],
+"pic": {
+"bars": [
+[
+"Gopal",
+3
+],
+[
+"Hema",
+2
+]
+],
+"total": "40 sacks"
+}
+},
+{
+"id": "b311",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two artists, Ivy and Jon, share 27 canvases in the ratio 1 : 2. How many canvases does Jon get?",
+"tip": "3 parts in all. One part is 9. So Jon gets 2 × 9 = 18.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"canvases for Jon",
+"canvases for Ivy",
+"canvases in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 1 and 2. Count the boxes in the picture to check."
+},
+{
+"q": "27 canvases fill 3 equal parts. How many in one part?",
+"a": 9,
+"h": "3 times what makes 27?",
+"div": [
+27,
+3
+]
+},
+{
+"q": "Now look at the picture. How many canvases does Jon get?",
+"a": 18,
+"h": "Count only the boxes for Jon. Each box is 9."
+}
+],
+"pic": {
+"bars": [
+[
+"Ivy",
+1
+],
+[
+"Jon",
+2
+]
+],
+"total": "27 canvases"
+}
+},
+{
+"id": "b312",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two shops, Star and Moon, share 30 lamps in the ratio 4 : 1. How many lamps does Star get?",
+"tip": "5 parts in all. One part is 6. So Star gets 4 × 6 = 24.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"lamps for Star",
+"lamps for Moon",
+"lamps in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 4 and 1. Count the boxes in the picture to check."
+},
+{
+"q": "30 lamps fill 5 equal parts. How many in one part?",
+"a": 6,
+"h": "5 times what makes 30?",
+"div": [
+30,
+5
+]
+},
+{
+"q": "Now look at the picture. How many lamps does Star get?",
+"a": 24,
+"h": "Count only the boxes for Star. Each box is 6."
+}
+],
+"pic": {
+"bars": [
+[
+"Star",
+4
+],
+[
+"Moon",
+1
+]
+],
+"total": "30 lamps"
+}
+},
+{
+"id": "b313",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two teachers, Mr Rao and Ms Sen, share 40 notebooks in the ratio 3 : 7. How many notebooks does Ms Sen get?",
+"tip": "10 parts in all. One part is 4. So Ms Sen gets 7 × 4 = 28.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"notebooks for Ms Sen",
+"notebooks for Mr Rao",
+"notebooks in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 10,
+"h": "Add 3 and 7. Count the boxes in the picture to check."
+},
+{
+"q": "40 notebooks fill 10 equal parts. How many in one part?",
+"a": 4,
+"h": "10 times what makes 40?",
+"div": [
+40,
+10
+]
+},
+{
+"q": "Now look at the picture. How many notebooks does Ms Sen get?",
+"a": 28,
+"h": "Count only the boxes for Ms Sen. Each box is 4."
+}
+],
+"pic": {
+"bars": [
+[
+"Mr Rao",
+3
+],
+[
+"Ms Sen",
+7
+]
+],
+"total": "40 notebooks"
+}
+},
+{
+"id": "b314",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two players, Max and Nia, share 40 points in the ratio 1 : 3. How many points does Nia get?",
+"tip": "4 parts in all. One part is 10. So Nia gets 3 × 10 = 30.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"points for Nia",
+"points for Max",
+"points in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 1 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "40 points fill 4 equal parts. How many in one part?",
+"a": 10,
+"h": "4 times what makes 40?",
+"div": [
+40,
+4
+]
+},
+{
+"q": "Now look at the picture. How many points does Nia get?",
+"a": 30,
+"h": "Count only the boxes for Nia. Each box is 10."
+}
+],
+"pic": {
+"bars": [
+[
+"Max",
+1
+],
+[
+"Nia",
+3
+]
+],
+"total": "40 points"
+}
+},
+{
+"id": "b315",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two robots, Zip and Zap, share 30 bolts in the ratio 7 : 3. How many bolts does Zip get?",
+"tip": "10 parts in all. One part is 3. So Zip gets 7 × 3 = 21.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"bolts for Zip",
+"bolts for Zap",
+"bolts in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 10,
+"h": "Add 7 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "30 bolts fill 10 equal parts. How many in one part?",
+"a": 3,
+"h": "10 times what makes 30?",
+"div": [
+30,
+10
+]
+},
+{
+"q": "Now look at the picture. How many bolts does Zip get?",
+"a": 21,
+"h": "Count only the boxes for Zip. Each box is 3."
+}
+],
+"pic": {
+"bars": [
+[
+"Zip",
+7
+],
+[
+"Zap",
+3
+]
+],
+"total": "30 bolts"
+}
+},
+{
+"id": "b316",
+"topic": "share",
+"lvl": 2,
+"type": "steps",
+"q": "Two chefs, Oli and Pam, share 50 tomatoes in the ratio 2 : 3. How many tomatoes does Oli get?",
+"tip": "5 parts in all. One part is 10. So Oli gets 2 × 10 = 20.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"tomatoes for Oli",
+"tomatoes for Pam",
+"tomatoes in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 2 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "50 tomatoes fill 5 equal parts. How many in one part?",
+"a": 10,
+"h": "5 times what makes 50?",
+"div": [
+50,
+5
+]
+},
+{
+"q": "Now look at the picture. How many tomatoes does Oli get?",
+"a": 20,
+"h": "Count only the boxes for Oli. Each box is 10."
+}
+],
+"pic": {
+"bars": [
+[
+"Oli",
+2
+],
+[
+"Pam",
+3
+]
+],
+"total": "50 tomatoes"
+}
+},
+{
+"id": "c317",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Two drivers, Raj and Tom, share 70 parcels in the ratio 3 : 2. How many parcels does Raj get?",
+"tip": "5 parts in all. One part is 14. So Raj gets 3 × 14 = 42.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"parcels for Raj",
+"parcels for Tom",
+"parcels in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 3 and 2. Count the boxes in the picture to check."
+},
+{
+"q": "70 parcels fill 5 equal parts. How many in one part?",
+"a": 14,
+"h": "5 times what makes 70?",
+"div": [
+70,
+5
+]
+},
+{
+"q": "Now look at the picture. How many parcels does Raj get?",
+"a": 42,
+"h": "Count only the boxes for Raj. Each box is 14."
+}
+],
+"pic": {
+"bars": [
+[
+"Raj",
+3
+],
+[
+"Tom",
+2
+]
+],
+"total": "70 parcels"
+}
+},
+{
+"id": "c318",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Two villages, Hilltop and Riverside, share 85 trees in the ratio 1 : 4. How many trees does Riverside get?",
+"tip": "5 parts in all. One part is 17. So Riverside gets 4 × 17 = 68.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"trees for Riverside",
+"trees for Hilltop",
+"trees in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 5,
+"h": "Add 1 and 4. Count the boxes in the picture to check."
+},
+{
+"q": "85 trees fill 5 equal parts. How many in one part?",
+"a": 17,
+"h": "5 times what makes 85?",
+"div": [
+85,
+5
+]
+},
+{
+"q": "Now look at the picture. How many trees does Riverside get?",
+"a": 68,
+"h": "Count only the boxes for Riverside. Each box is 17."
+}
+],
+"pic": {
+"bars": [
+[
+"Hilltop",
+1
+],
+[
+"Riverside",
+4
+]
+],
+"total": "85 trees"
+}
+},
+{
+"id": "c319",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Two libraries, North and South, share 72 books in the ratio 2 : 1. How many books does North get?",
+"tip": "3 parts in all. One part is 24. So North gets 2 × 24 = 48.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"books for North",
+"books for South",
+"books in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 3,
+"h": "Add 2 and 1. Count the boxes in the picture to check."
+},
+{
+"q": "72 books fill 3 equal parts. How many in one part?",
+"a": 24,
+"h": "3 times what makes 72?",
+"div": [
+72,
+3
+]
+},
+{
+"q": "Now look at the picture. How many books does North get?",
+"a": 48,
+"h": "Count only the boxes for North. Each box is 24."
+}
+],
+"pic": {
+"bars": [
+[
+"North",
+2
+],
+[
+"South",
+1
+]
+],
+"total": "72 books"
+}
+},
+{
+"id": "c320",
+"topic": "share",
+"lvl": 3,
+"type": "steps",
+"q": "Two divers, Uma and Vic, share 72 pearls in the ratio 1 : 3. How many pearls does Vic get?",
+"tip": "4 parts in all. One part is 18. So Vic gets 3 × 18 = 54.",
+"read": {
+"q": "I need to find how many…",
+"o": [
+"pearls for Vic",
+"pearls for Uma",
+"pearls in all"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many parts are there in all?",
+"a": 4,
+"h": "Add 1 and 3. Count the boxes in the picture to check."
+},
+{
+"q": "72 pearls fill 4 equal parts. How many in one part?",
+"a": 18,
+"h": "4 times what makes 72?",
+"div": [
+72,
+4
+]
+},
+{
+"q": "Now look at the picture. How many pearls does Vic get?",
+"a": 54,
+"h": "Count only the boxes for Vic. Each box is 18."
+}
+],
+"pic": {
+"bars": [
+[
+"Uma",
+1
+],
+[
+"Vic",
+3
+]
+],
+"total": "72 pearls"
+}
+},
+{
+"id": "b321",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A stall has 21 toy trucks and 9 toy planes. Write the ratio of toy planes to toy trucks in simplest form.",
+"tip": "Start with 9 : 21. Then divide both sides by 3.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Toy planes",
+"Toy trucks"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Toy planes are first. What is 9 ÷ 3?",
+"a": 3,
+"h": "3 times what makes 9?",
+"div": [
+9,
+3
+]
+},
+{
+"q": "Now toy trucks. What is 21 ÷ 3?",
+"a": 7,
+"h": "3 times what makes 21?",
+"div": [
+21,
+3
+]
+},
+{
+"q": "Write toy planes : toy trucks.",
+"a": [
+3,
+7
+],
+"h": "Put toy planes in the first box.",
+"lab": [
+"toy planes",
+"toy trucks"
+]
+}
+]
+},
+{
+"id": "b322",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A cave has 20 bats and 35 spiders. Write the ratio of spiders to bats in simplest form.",
+"tip": "Start with 35 : 20. Then divide both sides by 5.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Spiders",
+"Bats"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Spiders are first. What is 35 ÷ 5?",
+"a": 7,
+"h": "5 times what makes 35?",
+"div": [
+35,
+5
+]
+},
+{
+"q": "Now bats. What is 20 ÷ 5?",
+"a": 4,
+"h": "5 times what makes 20?",
+"div": [
+20,
+5
+]
+},
+{
+"q": "Write spiders : bats.",
+"a": [
+7,
+4
+],
+"h": "Put spiders in the first box.",
+"lab": [
+"spiders",
+"bats"
+]
+}
+]
+},
+{
+"id": "b323",
+"topic": "write",
+"lvl": 2,
+"type": "steps",
+"q": "A van has 28 long pipes and 8 short pipes. Write the ratio of short pipes to long pipes in simplest form.",
+"tip": "Start with 8 : 28. Then divide both sides by 4.",
+"read": {
+"q": "In this ratio, which comes first?",
+"o": [
+"Short pipes",
+"Long pipes"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "Short pipes are first. What is 8 ÷ 4?",
+"a": 2,
+"h": "4 times what makes 8?",
+"div": [
+8,
+4
+]
+},
+{
+"q": "Now long pipes. What is 28 ÷ 4?",
+"a": 7,
+"h": "4 times what makes 28?",
+"div": [
+28,
+4
+]
+},
+{
+"q": "Write short pipes : long pipes.",
+"a": [
+2,
+7
+],
+"h": "Put short pipes in the first box.",
+"lab": [
+"short pipes",
+"long pipes"
+]
+}
+]
+},
+{
+"id": "b324",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A fair has 6 big rides and 14 small rides. Write the ratio of big rides to all the rides in simplest form.",
+"tip": "“All the rides” means big rides and small rides together: 6 + 14 = 20.",
+"read": {
+"q": "We compare big rides with what?",
+"o": [
+"All the rides",
+"Only the small rides"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many rides are there in all?",
+"a": 20,
+"h": "Add the big rides and the small rides."
+},
+{
+"q": "Now write 6 : 20 in simplest form.",
+"a": [
+3,
+10
+],
+"h": "Divide both sides by 2.",
+"lab": [
+"big rides",
+"all"
+]
+}
+]
+},
+{
+"id": "b325",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A box has 10 full bottles and 20 empty bottles. Write the ratio of full bottles to all the bottles in simplest form.",
+"tip": "“All the bottles” means full bottles and empty bottles together: 10 + 20 = 30.",
+"read": {
+"q": "We compare full bottles with what?",
+"o": [
+"All the bottles",
+"Only the empty bottles"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many bottles are there in all?",
+"a": 30,
+"h": "Add the full bottles and the empty bottles."
+},
+{
+"q": "Now write 10 : 30 in simplest form.",
+"a": [
+1,
+3
+],
+"h": "Divide both sides by 10.",
+"lab": [
+"full bottles",
+"all"
+]
+}
+]
+},
+{
+"id": "b326",
+"topic": "whole",
+"lvl": 2,
+"type": "steps",
+"q": "A team has 9 new shirts and 3 old shirts. Write the ratio of new shirts to all the shirts in simplest form.",
+"tip": "“All the shirts” means new shirts and old shirts together: 9 + 3 = 12.",
+"read": {
+"q": "We compare new shirts with what?",
+"o": [
+"All the shirts",
+"Only the old shirts"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How many shirts are there in all?",
+"a": 12,
+"h": "Add the new shirts and the old shirts."
+},
+{
+"q": "Now write 9 : 12 in simplest form.",
+"a": [
+3,
+4
+],
+"h": "Divide both sides by 3.",
+"lab": [
+"new shirts",
+"all"
+]
+}
+]
+},
+{
+"id": "b327",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "4 kites cost ₹48. How much do 3 kites cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 kites",
+"4 kites",
+"1 kite"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 kite cost? Which sum tells us?",
+"o": [
+"48 ÷ 4",
+"48 × 4",
+"4 ÷ 48"
+],
+"a": "48 ÷ 4",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 4 together: that is 48. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 kite cost?",
+"a": 12,
+"h": "Share ₹48 between 4. 4 times what makes 48?",
+"pre": "₹",
+"div": [
+48,
+4
+]
+},
+{
+"q": "How much do 3 kites cost? Which sum tells us?",
+"o": [
+"12 × 3",
+"12 ÷ 3",
+"12 + 3"
+],
+"a": "12 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 12 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 12.",
+"say": "Now we know 1 is 12. We need 3 of them. Will that be more than 12, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 kites cost?",
+"a": 36,
+"h": "Each one is ₹12. Work out 3 × 12.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b328",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "3 water bottles cost ₹60. How much do 4 water bottles cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"4 water bottles",
+"3 water bottles",
+"1 water bottle"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 water bottle cost? Which sum tells us?",
+"o": [
+"60 ÷ 3",
+"60 × 3",
+"3 ÷ 60"
+],
+"a": "60 ÷ 3",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 3 together: that is 60. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 water bottle cost?",
+"a": 20,
+"h": "Share ₹60 between 3. 3 times what makes 60?",
+"pre": "₹",
+"div": [
+60,
+3
+]
+},
+{
+"q": "How much do 4 water bottles cost? Which sum tells us?",
+"o": [
+"20 × 4",
+"20 ÷ 4",
+"20 + 4"
+],
+"a": "20 × 4",
+"why": [
+"",
+"We divided to find one. Now we want 4 of them. Will that be more or less than one?",
+"We need 20 again and again, 4 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 4 lots of 20.",
+"say": "Now we know 1 is 20. We need 4 of them. Will that be more than 20, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 4 water bottles cost?",
+"a": 80,
+"h": "Each one is ₹20. Work out 4 × 20.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b329",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "2 puzzles cost ₹70. How much do 3 puzzles cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"3 puzzles",
+"2 puzzles",
+"1 puzzle"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 puzzle cost? Which sum tells us?",
+"o": [
+"70 ÷ 2",
+"70 × 2",
+"2 ÷ 70"
+],
+"a": "70 ÷ 2",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 2 together: that is 70. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 puzzle cost?",
+"a": 35,
+"h": "Share ₹70 between 2. 2 times what makes 70?",
+"pre": "₹",
+"div": [
+70,
+2
+]
+},
+{
+"q": "How much do 3 puzzles cost? Which sum tells us?",
+"o": [
+"35 × 3",
+"35 ÷ 3",
+"35 + 3"
+],
+"a": "35 × 3",
+"why": [
+"",
+"We divided to find one. Now we want 3 of them. Will that be more or less than one?",
+"We need 35 again and again, 3 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 3 lots of 35.",
+"say": "Now we know 1 is 35. We need 3 of them. Will that be more than 35, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 3 puzzles cost?",
+"a": 105,
+"h": "Each one is ₹35. Work out 3 × 35.",
+"pre": "₹"
+}
+]
+},
+{
+"id": "b330",
+"topic": "unitary",
+"lvl": 2,
+"type": "steps",
+"q": "10 bangles cost ₹60. How much do 4 bangles cost?",
+"tip": "Find the cost of one first. Then multiply.",
+"read": {
+"q": "I need to find the cost of…",
+"o": [
+"4 bangles",
+"10 bangles",
+"1 bangle"
+],
+"a": 0,
+"s": 1
+},
+"steps": [
+{
+"q": "How much does 1 bangle cost? Which sum tells us?",
+"o": [
+"60 ÷ 10",
+"60 × 10",
+"10 ÷ 60"
+],
+"a": "60 ÷ 10",
+"why": [
+"",
+"That would be much bigger. One must be less than all of them.",
+"Dividing is right! But start with the whole amount, the one we split up."
+],
+"h": "Divide to find one. Start with the whole amount.",
+"say": "We know about 10 together: that is 60. Will just 1 be more than that, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much does 1 bangle cost?",
+"a": 6,
+"h": "Share ₹60 between 10. 10 times what makes 60?",
+"pre": "₹",
+"div": [
+60,
+10
+]
+},
+{
+"q": "How much do 4 bangles cost? Which sum tells us?",
+"o": [
+"6 × 4",
+"6 ÷ 4",
+"6 + 4"
+],
+"a": "6 × 4",
+"why": [
+"",
+"We divided to find one. Now we want 4 of them. Will that be more or less than one?",
+"We need 6 again and again, 4 times. Which sum does that?"
+],
+"h": "Multiply to find many. We need 4 lots of 6.",
+"say": "Now we know 1 is 6. We need 4 of them. Will that be more than 6, or less?",
+"chips": [
+"More",
+"Less"
+]
+},
+{
+"q": "How much do 4 bangles cost?",
+"a": 24,
+"h": "Each one is ₹6. Work out 4 × 6.",
+"pre": "₹"
+}
+]
+}
+],
+"lessons": [
+{
+"t": "div",
+"title": "Dividing is sharing",
+"steps": [
+{
+"x": "We have 14 marbles. 2 friends share them equally.",
+"deal": [
+14,
+2
+]
+},
+{
+"x": "Tap “Give one to each” until they are all gone. Then count one bowl."
+},
+{
+"x": "Each friend gets 7. So 14 ÷ 2 = 7."
+},
+{
+"x": "A quick way: think of the 2 times table. 2 × what makes 14?"
+},
+{
+"x": "2 × 7 = 14, so 14 ÷ 2 = 7."
+}
+]
+},
+{
+"t": "write",
+"title": "Order matters",
+"steps": [
+{
+"x": "A box has 2 yellow blocks and 5 green blocks.",
+"p": {
+"balls": [
+[
+2,
+"#facc15",
+"yellow"
+],
+[
+5,
+"#22c55e",
+"green"
+]
+]
+}
+},
+{
+"x": "The ratio of yellow to green is 2 : 5. We say “2 to 5”."
+},
+{
+"x": "The ratio of green to yellow is 5 : 2."
+},
+{
+"x": "So read the words slowly. The thing you read first goes first."
+}
+]
+},
+{
+"t": "whole",
+"title": "What does “all” mean?",
+"steps": [
+{
+"x": "A bag has 1 red block and 4 blue blocks.",
+"p": {
+"balls": [
+[
+1,
+"#ef4444",
+"red"
+],
+[
+4,
+"#3b82f6",
+"blue"
+]
+]
+}
+},
+{
+"x": "Red to blue is 1 : 4."
+},
+{
+"x": "But red to all the blocks is different. “All” counts every block, even the red one."
+},
+{
+"x": "1 + 4 = 5 blocks in all. So red to all is 1 : 5."
+}
+]
+},
+{
+"t": "equiv",
+"title": "Ratios that are the same",
+"steps": [
+{
+"x": "Each toy car needs 1 battery and 4 wheels.",
+"p": {
+"table": [
+[
+"Batteries",
+1,
+2,
+3
+],
+[
+"Wheels",
+4,
+8,
+12
+]
+]
+}
+},
+{
+"x": "2 cars need 2 batteries and 8 wheels."
+},
+{
+"x": "So 1 : 4 is the same as 2 : 8."
+},
+{
+"x": "The rule: do the same thing to both sides."
+}
+]
+},
+{
+"t": "simplest",
+"title": "Making a ratio smaller",
+"steps": [
+{
+"x": "Look at 12 : 15. Can we use smaller numbers?"
+},
+{
+"x": "Find a number that divides both. 3 divides 12 and 15."
+},
+{
+"x": "12 ÷ 3 = 4 and 15 ÷ 3 = 5."
+},
+{
+"x": "So 12 : 15 is the same as 4 : 5. This is called simplest form."
+}
+]
+},
+{
+"t": "share",
+"title": "Sharing in parts",
+"steps": [
+{
+"x": "Pia and Sam share 12 stars in the ratio 1 : 3.",
+"p": {
+"bars": [
+[
+"Pia",
+1
+],
+[
+"Sam",
+3
+]
+],
+"total": "12 stars"
+}
+},
+{
+"x": "Count the parts. 1 + 3 = 4 parts."
+},
+{
+"x": "Find one part. 12 ÷ 4 = 3 stars.",
+"p": {
+"bars": [
+[
+"Pia",
+1,
+3
+],
+[
+"Sam",
+3,
+3
+]
+],
+"total": "12 stars"
+}
+},
+{
+"x": "Pia gets 3 stars. Sam gets 3 × 3 = 9 stars."
+},
+{
+"x": "Check: 3 + 9 = 12. It works!"
+}
+]
+},
+{
+"t": "units",
+"title": "Use the same unit",
+"steps": [
+{
+"x": "A ribbon is 20 cm long. A rope is 1 metre long."
+},
+{
+"x": "20 : 1 is wrong, because cm and metres are different units."
+},
+{
+"x": "1 metre is 100 cm. So write 20 : 100."
+},
+{
+"x": "Divide both sides by 20. The answer is 1 : 5."
+},
+{
+"x": "Good to know:",
+"p": {
+"table": [
+[
+"1 metre",
+"100 cm"
+],
+[
+"₹1",
+"100 paise"
+],
+[
+"1 hour",
+"60 minutes"
+],
+[
+"1 kg",
+"1000 g"
+],
+[
+"1 km",
+"1000 m"
+]
+]
+}
+}
+]
+},
+{
+"t": "unitary",
+"title": "Find one first",
+"steps": [
+{
+"x": "3 toy cars cost ₹21. How much do 2 toy cars cost?",
+"p": {
+"table": [
+[
+"Cars",
+3,
+1,
+2
+],
+[
+"Cost",
+"₹21",
+"₹7",
+"₹14"
+]
+]
+}
+},
+{
+"x": "Find the cost of one car. ₹21 ÷ 3 = ₹7."
+},
+{
+"x": "Now find two cars. 2 × ₹7 = ₹14."
+},
+{
+"x": "Always find one first. Then multiply."
+}
+]
+}
+]
+}

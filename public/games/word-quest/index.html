@@ -312,8 +312,8 @@ function webSpeak(text){
   try {
     if (!('speechSynthesis' in window)) return;
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = .85;
-    const v = speechSynthesis.getVoices().find(v => /en[-_](GB|IN)/i.test(v.lang)); if (v) u.voice = v;
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-IN'; u.rate = .85;
+    const v = speechSynthesis.getVoices().find(v => /en[-_]IN/i.test(v.lang)); if (v) u.voice = v;
     speechSynthesis.speak(u);
   } catch(e) {}
 }
@@ -384,8 +384,8 @@ function render(){
     <div class="side">
       <div class="card side">
         <h2 class="big">${done ? 'You did it today!' : fri ? 'Friday challenge!' : "Today's adventure"}</h2>
-        <p class="muted">${done ? 'Come back tomorrow for the next platform. Want more XP? Try a bonus run.' : `${S.settings.perDay} questions · about 15 minutes${fri ? ' · double coins!' : ''}`}</p>
-        ${done ? '<button class="btn blue" id="bonus">Bonus run (5 questions)</button>' : `<button class="play" id="start">${PLAYI}PLAY</button>`}
+        <p class="muted">${done ? 'Come back tomorrow for the next platform. Want more XP? Do some more practice.' : `${S.settings.perDay} questions · about 15 minutes${fri ? ' · double coins!' : ''}`}</p>
+        ${done ? '<a class="btn blue" href="play/" style="text-align:center;text-decoration:none">More practice</a>' : `<button class="play" id="start">${PLAYI}PLAY</button>`}
         ${done && S.lastSpin !== today() ? '<button class="btn pink" id="spinGo">Spin the prize wheel!</button>' : ''}
       </div>
       <div class="card">${weekBar()}</div>
@@ -415,6 +415,8 @@ function startChallenge(){
   const list = G.challenge.items.map(qById).filter(Boolean);
   if (!list.length) { toast('This challenge has questions that no longer exist.'); G.challenge.done = true; return render(); }
   G.challenge.t0 = Date.now();
+  // challenge questions never come up again in practice
+  const ids = list.filter(q => q.id.startsWith('v2-')).map(q => q.id.slice(3)); S.lab = S.lab || {}; S.lab.seen = [...new Set([...(S.lab.seen || []), ...ids])]; save();
   startQuest(true, list);
 }
 async function finishChallenge(r){
@@ -504,6 +506,7 @@ function drawJumble(q){
   document.getElementById('wb').innerHTML = Q.jb.pool.map(i => chip(i,'pool')).join('');
 }
 function record(q, ok){
+  // items: how a question went. Nothing is ever booked to come back.
   const t = today();
   const d = S.days[t] = S.days[t] || {xp:0,n:0,ok:0,t:{},done:false};
   d.n++; if (ok) d.ok++;
@@ -511,7 +514,7 @@ function record(q, ok){
   const it = S.items[q.id] = S.items[q.id] || {b:0,r:0,w:0,due:null};
   const wasReview = !!it.due;
   if (ok) { it.r++; if (it.due) { it.b++; it.due = it.b >= 3 ? null : addDays(t, [1,2,4][it.b]); } }
-  else { it.w++; it.b = 0; it.due = addDays(t, 1); }
+  else { it.w++; it.b = 0; it.due = null; }
   it.last = t;
   if (G) G.log('answer', {item: q.id, ok, topic: q.topic, lvl: q.lvl});
   return wasReview;
@@ -722,7 +725,7 @@ document.addEventListener('click', e => {
   if (id === 'closeOv') { closeOv(); return render(); }
   if (id === 'spinGo') return openWheel();
   if (id === 'spinNow') return spinNow(b);
-  if (id === 'start') return startQuest(false);
+  if (id === 'start') { location.href = 'play/'; return; } // the daily practice is its own page; the quest below now plays friend challenges
   if (id === 'chal') return startChallenge();
   if (id === 'bonus') return startQuest(true);
   if (id === 'open') return openChest();
@@ -760,6 +763,7 @@ async function boot(){
   app.innerHTML = '<p class="loading">Loading…</p>';
   G = await QA.startGame('english');
   BANK = G.bank;
+  if (G.challenge) BANK = BANK.concat(QA.challengeItems('english', await QA.fetchJSON('/content/english-v2.json')));
   const shared = {};
   for (const k of QA.SHARED_KEYS) if (G.shared && G.shared[k] !== undefined) shared[k] = G.shared[k];
   S = tidy(Object.assign({}, G.data || {}, shared));
@@ -767,7 +771,7 @@ async function boot(){
   lastLvl = playerLvl();
   G.timer.onOver(() => { if (!Q) render(); else toast("Time's up after this round. Great work!", TIMEI); });
   setInterval(() => { const el = document.getElementById('tleft'); if (el) el.textContent = timeText(); }, 15000);
-  render();
+  render(); checkBadges();
 }
 boot().catch(e => { app.innerHTML = `<div class="card" style="margin-top:20vh"><h2>Oops!</h2><p>${esc(QA.friendly(e))}</p><a class="btn" href="/">Back home</a></div>`; });
 }

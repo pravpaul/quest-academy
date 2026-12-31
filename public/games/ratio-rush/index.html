@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ratio Rush</title>
+<title>Maths Quest</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
@@ -162,7 +162,7 @@ a.btn{display:flex;align-items:center;justify-content:center;text-decoration:non
 </style>
 </head>
 <body>
-<div id="app"><h1 style="color:#fff;font-family:Fredoka,sans-serif">Loading Ratio Rush…</h1></div>
+<div id="app"><h1 style="color:#fff;font-family:Fredoka,sans-serif">Loading Maths Quest…</h1></div>
 <nav id="nav"></nav>
 
 <!--
@@ -199,9 +199,9 @@ const BADGES = [
   {id:'streak7',n:'Unstoppable',d:'7-day streak',c:'#ef4444',t:S=>S.streak>=7},
   {id:'combo5',n:'Combo star',d:'5 right in a row',c:'#f97316',t:S=>S.stats.bestCombo>=5},
   {id:'perfect',n:'Perfect run',d:'Get every question right first try',c:'#f5b301',t:S=>S.stats.perfect>=1},
-  {id:'speed10',n:'Speed demon',d:'Get 10 speed bonuses',c:'#ff6fb5',t:S=>S.stats.speed>=10},
+  {old:1,id:'speed10',n:'Speed demon',d:'Get 10 speed bonuses',c:'#ff6fb5',t:S=>S.stats.speed>=10},
   {id:'pad25',n:'Number cruncher',d:'Type 25 right answers',c:'#06b6d4',t:S=>S.stats.numOk>=25},
-  {id:'blitz8',n:'Lightning bolt',d:'Score 8 in a lightning round',c:'#facc15',t:S=>S.stats.blitzBest>=8},
+  {old:1,id:'blitz8',n:'Lightning bolt',d:'Score 8 in a lightning round',c:'#facc15',t:S=>S.stats.blitzBest>=8},
   {id:'fixer',n:'Fix-it pro',d:'Fix 10 mistakes on the second try',c:'#14b8a6',t:S=>S.stats.fixed>=10},
   {id:'hatch',n:'Egg cracker',d:'Hatch your first pet',c:'#fbbf24',t:S=>S.stats.hatched>=1||Object.keys(S.pets).length>=1},
   {id:'pets5',n:'Pet collector',d:'Collect 5 different pets',c:'#a855f7',t:S=>Object.keys(S.pets).length>=5},
@@ -334,8 +334,8 @@ function webSpeak(text){
   try {
     if (!('speechSynthesis' in window)) return;
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = .85;
-    const v = speechSynthesis.getVoices().find(v => /en[-_](GB|IN)/i.test(v.lang)); if (v) u.voice = v;
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-IN'; u.rate = .85;
+    const v = speechSynthesis.getVoices().find(v => /en[-_]IN/i.test(v.lang)); if (v) u.voice = v;
     speechSynthesis.speak(u);
   } catch(e) {}
 }
@@ -372,7 +372,7 @@ function checkLevel(){
 let screen = 'home', Q = null, shopTab = 'skin', resetArm = false;
 
 function hud(){
-  return `<div class="hud"><div class="who"><h1>Ratio Rush</h1><span class="rank">Lv ${playerLvl()} · ${rankName()}</span></div>
+  return `<div class="hud"><div class="who"><h1>Maths Quest</h1><span class="rank">Lv ${playerLvl()} · ${rankName()}</span></div>
     <span class="pill" title="Coins">${COIN}${S.coins}</span>
     <span class="pill" title="Day streak">${FLAME}${S.streak}</span>
     ${timeChip()}<a class="lock" href="/" aria-label="Back to Quest Academy home">${HOMEI}</a></div>`;
@@ -408,7 +408,7 @@ function render(){
       <div class="card side">
         <h2 class="big">${done ? 'You did it today!' : fri ? 'Friday challenge!' : "Today's adventure"}</h2>
         <p class="muted">${done ? `Come back tomorrow for the next platform. Want more XP? Try the lightning round: answer as many as you can in ${BLITZ} seconds, and you always get to finish the last one!` : `${S.settings.perDay} questions · take all the time you need${fri ? ' · double coins!' : ''}`}</p>
-        ${done ? `<button class="btn blue" id="bonus">Lightning round${S.stats.blitzBest ? ` · best ${S.stats.blitzBest}` : ''}</button>` : `<button class="play" id="start">${PLAYI}PLAY</button>`}
+        ${done ? `<a class="btn blue" href="play/" style="text-align:center;text-decoration:none">More practice</a>` : `<button class="play" id="start">${PLAYI}PLAY</button>`}
         ${done && S.lastSpin !== today() ? '<button class="btn pink" id="spinGo">Spin the prize wheel!</button>' : ''}
       </div>
       <div class="card">${weekBar()}</div>
@@ -420,7 +420,7 @@ function render(){
 function renderTimeUp(){
   show(hud() + `<section class="grid2"><div class="card map">${weekMap()}</div><div class="side"><div class="card side">
     <h2 class="big">Great work today!</h2>
-    <p class="muted">You've used your ${G.settings.dailyMinutes} minutes of Ratio Rush for today. Come back tomorrow for more!</p>
+    <p class="muted">You've used your ${G.settings.dailyMinutes} minutes of Maths Quest for today. Come back tomorrow for more!</p>
     <p class="muted">You can still dress up your avatar and look after your pets.</p>
     <a class="btn white" href="/" style="text-align:center;text-decoration:none">Back to Quest Academy</a></div>
     <div class="card">${weekBar()}</div></div></section>`);
@@ -438,6 +438,8 @@ function startChallenge(){
   const list = G.challenge.items.map(qById).filter(Boolean);
   if (!list.length) { toast('This challenge has questions that no longer exist.'); G.challenge.done = true; return render(); }
   G.challenge.t0 = Date.now();
+  // challenge questions never come up again in practice
+  const ids = list.filter(q => q.id.startsWith('v2-')).map(q => q.id.slice(3)); S.lab = S.lab || {}; S.lab.seen2 = Object.assign({}, S.lab.seen2, Object.fromEntries(ids.map(i => [i, 1]))); save();
   startQuest(false, list);
 }
 async function finishChallenge(r){
@@ -610,13 +612,14 @@ function checkNum(q){
   answer(false);
 }
 function record(q, ok){
+  // items: how a question went. Nothing is ever booked to come back.
   const t = today(), d = dayRec(t);
   d.n++; if (ok) d.ok++;
   const tp = d.t[q.topic] = d.t[q.topic] || [0,0]; tp[1]++; if (ok) tp[0]++;
   const it = S.items[q.id] = S.items[q.id] || {b:0,r:0,w:0,due:null};
   const wasReview = !!it.due;
   if (ok) { it.r++; if (it.due) { it.b++; it.due = it.b >= 3 ? null : addDays(t, [1,2,4][it.b]); } }
-  else { it.w++; it.b = 0; it.due = addDays(t, 1); }
+  else { it.w++; it.b = 0; it.due = null; }
   it.last = t;
   if (G) G.log('answer', {item: q.id, ok, topic: q.topic, lvl: q.lvl, sec: Q.blitz ? undefined : Math.round(clockMs()/1000)});
   return wasReview;
@@ -875,9 +878,9 @@ function hatch(kind){
 
 /* ---------- badges ---------- */
 function renderBadges(){
-  show(hud() + `<section class="card side"><h2 class="big">Badges <span class="muted">${S.badges.length} / ${BADGES.length}</span></h2>
+  show(hud() + `<section class="card side"><h2 class="big">Badges <span class="muted">${S.badges.length} / ${BADGES.filter(b => !b.old || S.badges.includes(b.id)).length}</span></h2>
     <div class="stats"><div class="stat"><span>Level</span><b>${playerLvl()}</b></div><div class="stat"><span>Rank</span><b style="font-size:24px">${rankName()}</b></div><div class="stat"><span>Total XP</span><b>${S.xp}</b></div><div class="stat"><span>Quests</span><b>${S.stats.quests}</b></div></div>
-    <div class="badges">${BADGES.map(b => `<div class="bd ${S.badges.includes(b.id)?'':'off'}">${medal(b.c)}<div>${esc(b.n)}</div><p>${esc(b.d)}</p></div>`).join('')}</div>
+    <div class="badges">${BADGES.filter(b => !b.old || S.badges.includes(b.id)).map(b => `<div class="bd ${S.badges.includes(b.id)?'':'off'}">${medal(b.c)}<div>${esc(b.n)}</div><p>${esc(b.d)}</p></div>`).join('')}</div>
     <p class="muted">Next rank: ${(RANKS.find(r => r[0] > playerLvl()) || [0,'You are the top rank!'])[1]}${RANKS.find(r => r[0] > playerLvl()) ? ` at level ${RANKS.find(r => r[0] > playerLvl())[0]}` : ''}</p></section>`);
 }
 
@@ -891,7 +894,7 @@ document.addEventListener('click', e => {
   if (id === 'closeOv') { closeOv(); return render(); }
   if (id === 'spinGo') return openWheel();
   if (id === 'spinNow') return spinNow(b);
-  if (id === 'start') return startQuest(false);
+  if (id === 'start') { location.href = 'play/'; return; } // the daily practice is its own page; the quest below now plays friend challenges
   if (id === 'chal') return startChallenge();
   if (id === 'bonus') { closeOv(); return startQuest(true); }
   if (id === 'open') return openChest();
@@ -931,6 +934,7 @@ async function boot(){
   app.innerHTML = '<p class="loading">Loading…</p>';
   G = await QA.startGame('maths');
   BANK = G.bank;
+  if (G.challenge) BANK = BANK.concat(QA.challengeItems('maths', await QA.fetchJSON('/content/maths-v2.json')));
   const shared = {};
   for (const k of QA.SHARED_KEYS) if (G.shared && G.shared[k] !== undefined) shared[k] = G.shared[k];
   S = tidy(Object.assign({}, G.data || {}, shared));
@@ -938,7 +942,7 @@ async function boot(){
   lastLvl = playerLvl();
   G.timer.onOver(() => { if (!Q) render(); else toast("Time's up after this round. Great work!", TIMEI); });
   setInterval(() => { const el = document.getElementById('tleft'); if (el) el.textContent = timeText(); }, 15000);
-  render();
+  render(); checkBadges();
 }
 boot().catch(e => { app.innerHTML = `<div class="card" style="margin-top:20vh"><h2>Oops!</h2><p>${esc(QA.friendly(e))}</p><a class="btn" href="/">Back home</a></div>`; });
 }
