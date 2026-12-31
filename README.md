@@ -2,13 +2,14 @@
 
 Game-style English and Maths practice for Grade 6 ICSE, with logins for children and parents.
 
-- **Word Quest** (English): grammar, punctuation, sentence building, spelling.
-- **Ratio Rush** (Maths): timed ratio and proportion.
+- **Word Quest** (English): a grammar quest, reading aloud, fix-the-passage and a lesson.
+- **Maths Quest** (Maths): division, then ratio and proportion, with reading checks, lessons and Bob the helper. (Its folder is still `ratio-rush`, so old links keep working.)
+- Parents pick Easy, Medium or Hard. No question is ever given twice, there is no countdown on a question, and answers show only when asked for.
 - Children log in with a username and password. Parents log in with email.
 - Parents see a weekly summary per subject, set a daily time limit and weekly target per subject, approve friends and switch leaderboards on or off.
 - Friend challenges (same 8 questions, best score wins) and weekly leaderboards for children who joined with the same invite code.
 
-It is a plain static site (no build step) on **Netlify**, with **Supabase** for logins and saved progress.
+It is a plain static site (no build step) plus one small function on **Netlify**, with **Supabase** for logins and saved progress.
 
 ```
 public/                  the website Netlify serves
@@ -17,11 +18,13 @@ public/                  the website Netlify serves
   privacy.html
   config.js              Supabase URL + anon key
   js/qa.js               logins, saving, time limits, answer log (used by every page)
+  js/play.js             links the practice pages to the login, settings, coins and round notes
   js/avatar.js           avatar, pet and world drawings shared by all games
-  games/word-quest/      English game
-  games/ratio-rush/      Maths game
-  content/english.json   English questions
-  content/maths.json     Maths questions
+  games/<game>/          the map, avatar, pets, badges and friend challenges
+  games/<game>/play/     the daily practice
+  content/*-v2.json      the questions now in use
+  content/english.json, maths.json   the first set, kept for older challenges and records
+netlify/functions/bob.mjs  Bob's AI replies
 supabase/migrations/     database changes, run in order
 tests/                   database tests and a local end-to-end test
 ```
@@ -44,6 +47,16 @@ tests/                   database tests and a local end-to-end test
 The first code is `ALEYNA-FRIENDS` (50 sign-ups). Add or switch off codes in **Supabase → Table Editor → invite_codes**. Share sign-up links like `https://quest-academy.netlify.app/?invite=ALEYNA-FRIENDS`.
 
 Parent ideas from the "Send ideas" box are in **Table Editor → feedback**.
+
+## Bob the helper
+
+Bob gives written hints. If a parent ticks "Let Bob the helper talk using AI" in Settings (off by default), `netlify/functions/bob.mjs` asks Claude through Netlify's AI Gateway, which uses the site's Netlify credits, so no key is stored here. It needs a logged-in child, that setting, and allows 40 replies per child in 24 hours. Optional Netlify environment variables: `BOB_MODEL`, `BOB_DAILY`.
+
+## Easy-to-change choices
+
+- Reading voice: Voice 1, recorded in `games/word-quest/play/audio/`. Changing it means making new clips.
+- Hints per fix-the-passage text: `hintsPerPassage` in `content/english-v2.json` (now 2).
+- When Bob says which reading choice to tap: `TELL_AFTER` in `games/ratio-rush/play/tutor.js` (now the 3rd ask, 99 = never).
 
 ## Adding questions
 
@@ -84,5 +97,7 @@ from progress_backups b where b.id = 123 and progress.child_id = b.child_id and 
 - **Time limits.** Each game counts active minutes (screen on, touched in the last 90 seconds) per subject per day. Once the parent's limit is reached, the daily quest locks until tomorrow. A round already in progress can finish.
 
 ## Tests
+
+`npm install`, then `node tests/smoke/smoke.mjs [screenshot folder]` plays both games, Bob, a challenge and the parent page in about 30 seconds against an in-memory stand-in for Supabase and Claude (needs Playwright). The older `tests/local/e2e.js` was written for the first version of the games.
 
 `tests/db_test.sql` checks the database rules against a local Postgres. `tests/local/` runs the whole site locally with real Supabase Auth (GoTrue) and PostgREST, and drives two families through sign-up, play, friends, a challenge and the time limit in Chrome. See `tests/README.md`.

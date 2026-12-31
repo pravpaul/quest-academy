@@ -1,0 +1,6230 @@
+{
+"levels": {
+"1": "Easy",
+"2": "Medium",
+"3": "Hard"
+},
+"levelInfo": {
+"1": "Grade 6 basics",
+"2": "Grade 6 exam standard: voice, reported speech, tags, joining sentences",
+"3": "Stretch: Grade 7 style transformations, idioms, tricky agreement"
+},
+"topics": {
+"spelling": "Spelling",
+"tense": "Tenses",
+"sva": "Subject–verb agreement",
+"article": "Articles",
+"prep": "Prepositions",
+"punct": "Punctuation & capitals",
+"order": "Sentence building",
+"adj": "Comparisons",
+"pron": "Pronouns",
+"voice": "Active & passive",
+"speech": "Reported speech",
+"tag": "Question tags",
+"conj": "Joining sentences",
+"vocab": "Vocabulary",
+"read": "Reading",
+"fix": "Fix the passage"
+},
+"items": [
+{
+"id": "ea1",
+"lvl": 1,
+"type": "mcq",
+"topic": "tense",
+"q": "He ___ his lunch an hour ago.",
+"o": [
+"ate",
+"eats",
+"has eaten",
+"is eating"
+],
+"a": 0,
+"tip": "\"An hour ago\" is finished time: simple past."
+},
+{
+"id": "ea2",
+"lvl": 1,
+"type": "mcq",
+"topic": "tense",
+"q": "Listen! Someone ___ at the door.",
+"o": [
+"is knocking",
+"knocks",
+"knocked",
+"knock"
+],
+"a": 0,
+"tip": "\"Listen!\" means it is happening now: is + -ing."
+},
+{
+"id": "ea3",
+"lvl": 1,
+"type": "mcq",
+"topic": "tense",
+"q": "We ___ to the lake next Saturday.",
+"o": [
+"will go",
+"went",
+"have gone",
+"goes"
+],
+"a": 0,
+"tip": "\"Next Saturday\" is the future: will + verb."
+},
+{
+"id": "ea4",
+"lvl": 1,
+"type": "mcq",
+"topic": "tense",
+"q": "My aunt ___ tea every morning.",
+"o": [
+"drinks",
+"drink",
+"drinking",
+"drunk"
+],
+"a": 0,
+"tip": "A habit takes the simple present: she drinks."
+},
+{
+"id": "ea5",
+"lvl": 1,
+"type": "mcq",
+"topic": "sva",
+"q": "These mangoes ___ very sweet.",
+"o": [
+"are",
+"is"
+],
+"a": 0,
+"tip": "\"These mangoes\" is plural: are."
+},
+{
+"id": "ea8",
+"lvl": 1,
+"type": "mcq",
+"topic": "article",
+"q": "She bought ___ umbrella.",
+"o": [
+"an",
+"a"
+],
+"a": 0,
+"tip": "\"Umbrella\" starts with a vowel sound: an."
+},
+{
+"id": "ea11",
+"lvl": 1,
+"type": "mcq",
+"topic": "adj",
+"q": "An elephant is ___ than a horse.",
+"o": [
+"bigger",
+"big",
+"biggest",
+"more bigger"
+],
+"a": 0,
+"tip": "Comparing two: big → bigger."
+},
+{
+"id": "ea12",
+"lvl": 1,
+"type": "mcq",
+"topic": "adj",
+"q": "Mount Everest is the ___ mountain in the world.",
+"o": [
+"highest",
+"higher",
+"high",
+"most highest"
+],
+"a": 0,
+"tip": "Comparing more than two: the highest."
+},
+{
+"id": "ea15",
+"lvl": 1,
+"type": "mcq",
+"topic": "conj",
+"q": "I wanted to play, ___ it was raining.",
+"o": [
+"but",
+"because",
+"or",
+"if"
+],
+"a": 0,
+"tip": "\"But\" joins two ideas that pull different ways."
+},
+{
+"id": "eb4",
+"lvl": 1,
+"type": "spot",
+"topic": "sva",
+"parts": [
+"They",
+"is waiting",
+"outside."
+],
+"a": 1,
+"fix": "They are waiting outside.",
+"tip": "\"They\" takes \"are\"."
+},
+{
+"id": "ec2",
+"lvl": 1,
+"type": "jumble",
+"topic": "order",
+"w": [
+"The",
+"baby",
+"laughed",
+"at",
+"the",
+"funny",
+"clown."
+],
+"alt": [
+"The funny baby laughed at the clown."
+]
+},
+{
+"id": "es2",
+"lvl": 1,
+"type": "spell",
+"topic": "spelling",
+"w": "minute",
+"s": "Wait a minute, please.",
+"syl": [
+"min",
+"ute"
+],
+"say": [
+"min",
+"it"
+],
+"st": 0
+},
+{
+"id": "es3",
+"lvl": 1,
+"type": "spell",
+"topic": "spelling",
+"w": "castle",
+"s": "The king lived in a castle.",
+"syl": [
+"cas",
+"tle"
+],
+"say": [
+"car",
+"sull"
+],
+"st": 0
+},
+{
+"id": "es4",
+"lvl": 1,
+"type": "spell",
+"topic": "spelling",
+"w": "answer",
+"s": "Write the answer in your notebook.",
+"syl": [
+"an",
+"swer"
+],
+"say": [
+"arn",
+"sir"
+],
+"st": 0
+},
+{
+"id": "ma1",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "We ___ in this house since 2015, and we still love it.",
+"o": [
+"have lived",
+"are living",
+"lived",
+"live"
+],
+"a": 0,
+"tip": "\"Since 2015\" up to now: have + past participle."
+},
+{
+"id": "ma2",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "While I ___ my homework, the doorbell rang.",
+"o": [
+"was doing",
+"am doing",
+"have done",
+"do"
+],
+"a": 0,
+"tip": "A longer action interrupted in the past: was/were + -ing."
+},
+{
+"id": "ma3",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "The match ___ before we found our seats.",
+"o": [
+"had started",
+"has started",
+"starts",
+"is starting"
+],
+"a": 0,
+"tip": "The earlier of two past actions: had + past participle."
+},
+{
+"id": "ma4",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "Look at those dark clouds! It ___.",
+"o": [
+"is going to rain",
+"has rained",
+"rained",
+"rains"
+],
+"a": 0,
+"tip": "We can see it coming, so use \"going to\"."
+},
+{
+"id": "ma5",
+"lvl": 2,
+"type": "mcq",
+"topic": "voice",
+"q": "Which is the passive form of: \"The gardener waters the plants.\"",
+"o": [
+"The plants are watered by the gardener.",
+"The plants were watered by the gardener.",
+"The plants are watering the gardener.",
+"The plants have watered by the gardener."
+],
+"a": 0,
+"tip": "Simple present passive: is/are + past participle."
+},
+{
+"id": "ma7",
+"lvl": 2,
+"type": "mcq",
+"topic": "speech",
+"q": "Which is the reported form of: He said, \"I like football.\"",
+"o": [
+"He said that he liked football.",
+"He said that I liked football.",
+"He told that he likes football.",
+"He said me that he liked football."
+],
+"a": 0,
+"tip": "I → he, like → liked."
+},
+{
+"id": "ma8",
+"lvl": 2,
+"type": "mcq",
+"topic": "speech",
+"q": "Which is the reported form of: Mother said to me, \"Do not touch the stove.\"",
+"o": [
+"Mother told me not to touch the stove.",
+"Mother told me do not touch the stove.",
+"Mother said me to not touch the stove.",
+"Mother told to me not touching the stove."
+],
+"a": 0,
+"tip": "A negative order: told + person + not to + verb."
+},
+{
+"id": "ma9",
+"lvl": 2,
+"type": "mcq",
+"topic": "tag",
+"q": "Your brother plays the guitar, ___?",
+"o": [
+"doesn't he",
+"isn't he",
+"don't he",
+"does he"
+],
+"a": 0,
+"tip": "\"Plays\" uses the hidden helper \"does\": doesn't he?"
+},
+{
+"id": "ma10",
+"lvl": 2,
+"type": "mcq",
+"topic": "tag",
+"q": "They haven't eaten yet, ___?",
+"o": [
+"have they",
+"haven't they",
+"did they",
+"do they"
+],
+"a": 0,
+"tip": "Negative sentence → positive tag."
+},
+{
+"id": "ma11",
+"lvl": 2,
+"type": "mcq",
+"topic": "conj",
+"q": "Take an umbrella ___ it rains later.",
+"o": [
+"in case",
+"unless",
+"so that",
+"although"
+],
+"a": 0,
+"tip": "\"In case\" means because something might happen."
+},
+{
+"id": "ma12",
+"lvl": 2,
+"type": "mcq",
+"topic": "conj",
+"q": "He spoke softly ___ the baby would not wake up.",
+"o": [
+"so that",
+"because",
+"although",
+"unless"
+],
+"a": 0,
+"tip": "\"So that\" shows the purpose."
+},
+{
+"id": "ma13",
+"lvl": 2,
+"type": "mcq",
+"topic": "adj",
+"q": "Gold is ___ than silver.",
+"o": [
+"more expensive",
+"most expensive",
+"expensiver",
+"much expensive"
+],
+"a": 0,
+"tip": "Long adjectives take \"more\" when comparing two."
+},
+{
+"id": "ma14",
+"lvl": 2,
+"type": "mcq",
+"topic": "adj",
+"q": "Of all my cousins, Dev is ___.",
+"o": [
+"the funniest",
+"the most funniest",
+"the funnier",
+"most funny"
+],
+"a": 0,
+"tip": "More than two: the funniest. Never add \"most\" to an -est word."
+},
+{
+"id": "ma15",
+"lvl": 2,
+"type": "mcq",
+"topic": "sva",
+"q": "Every student ___ a library card.",
+"o": [
+"has",
+"have"
+],
+"a": 0,
+"tip": "\"Every\" is singular: has."
+},
+{
+"id": "ma16",
+"lvl": 2,
+"type": "mcq",
+"topic": "sva",
+"q": "A bunch of keys ___ lying near the door.",
+"o": [
+"is",
+"are"
+],
+"a": 0,
+"tip": "The subject is \"bunch\", which is singular."
+},
+{
+"id": "ma17",
+"lvl": 2,
+"type": "mcq",
+"topic": "sva",
+"q": "Five hundred rupees ___ enough for the tickets.",
+"o": [
+"is",
+"are"
+],
+"a": 0,
+"tip": "A sum of money is treated as one amount."
+},
+{
+"id": "ma18",
+"lvl": 2,
+"type": "mcq",
+"topic": "prep",
+"q": "She apologised ___ being late.",
+"o": [
+"for",
+"of",
+"about",
+"on"
+],
+"a": 0,
+"tip": "We apologise for something."
+},
+{
+"id": "ma20",
+"lvl": 2,
+"type": "mcq",
+"topic": "prep",
+"q": "I am tired of ___ for the bus.",
+"o": [
+"waiting",
+"wait",
+"to wait",
+"waited"
+],
+"a": 0,
+"tip": "After a preposition (of), use the -ing form."
+},
+{
+"id": "ma21",
+"lvl": 2,
+"type": "mcq",
+"topic": "prep",
+"q": "They left without ___ goodbye.",
+"o": [
+"saying",
+"say",
+"to say",
+"said"
+],
+"a": 0,
+"tip": "After a preposition (without), use the -ing form."
+},
+{
+"id": "ma22",
+"lvl": 2,
+"type": "mcq",
+"topic": "article",
+"q": "She is ___ university student.",
+"o": [
+"a",
+"an"
+],
+"a": 0,
+"tip": "\"University\" starts with a \"yoo\" sound, so use \"a\"."
+},
+{
+"id": "ma23",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "___ bag is this?",
+"o": [
+"Whose",
+"Who's",
+"Whos",
+"Whom"
+],
+"a": 0,
+"tip": "\"Whose\" asks about the owner. \"Who's\" = who is."
+},
+{
+"id": "ma24",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "Which word means nearly the same as \"courageous\"?",
+"o": [
+"brave",
+"polite",
+"clumsy",
+"wealthy"
+],
+"a": 0,
+"tip": "Courage = bravery."
+},
+{
+"id": "ma25",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "Which word is the opposite of \"expand\"?",
+"o": [
+"shrink",
+"explain",
+"stretch",
+"escape"
+],
+"a": 0,
+"tip": "Expand = get bigger. Shrink = get smaller."
+},
+{
+"id": "ma27",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "Which of these words is an adverb?",
+"o": [
+"gently",
+"gentle",
+"gentleness",
+"gentler"
+],
+"a": 0,
+"tip": "Adverbs tell us how something is done, and often end in -ly."
+},
+{
+"id": "ma28",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "You look tired. Please ___ down and rest.",
+"o": [
+"lie",
+"lay",
+"laid",
+"lain"
+],
+"a": 0,
+"tip": "To rest = lie. \"Lay\" needs an object: lay the book down."
+},
+{
+"id": "ma29",
+"lvl": 2,
+"type": "mcq",
+"topic": "vocab",
+"q": "Our brown hen ___ an egg every morning.",
+"o": [
+"lays",
+"lies",
+"lain",
+"lying"
+],
+"a": 0,
+"tip": "\"Lay\" means put or produce something: lays an egg."
+},
+{
+"id": "mb1",
+"lvl": 2,
+"type": "spot",
+"topic": "sva",
+"parts": [
+"There is",
+"many books",
+"on the shelf."
+],
+"a": 0,
+"fix": "There are many books on the shelf.",
+"tip": "Many books: there are."
+},
+{
+"id": "mb2",
+"lvl": 2,
+"type": "spot",
+"topic": "tense",
+"parts": [
+"He did not",
+"told me",
+"the truth."
+],
+"a": 1,
+"fix": "He did not tell me the truth.",
+"tip": "After did not, use the base verb: tell."
+},
+{
+"id": "mb3",
+"lvl": 2,
+"type": "spot",
+"topic": "prep",
+"parts": [
+"I prefer tea",
+"than",
+"coffee."
+],
+"a": 1,
+"fix": "I prefer tea to coffee.",
+"tip": "We prefer one thing to another."
+},
+{
+"id": "mb5",
+"lvl": 2,
+"type": "spot",
+"topic": "punct",
+"parts": [
+"The dog wagged",
+"it's tail",
+"happily."
+],
+"a": 1,
+"fix": "The dog wagged its tail happily.",
+"tip": "It's = it is. Its = belonging to it."
+},
+{
+"id": "mb6",
+"lvl": 2,
+"type": "spot",
+"topic": "tense",
+"parts": [
+"I have",
+"saw that film",
+"twice."
+],
+"a": 1,
+"fix": "I have seen that film twice.",
+"tip": "After have, use the past participle: seen."
+},
+{
+"id": "mc1",
+"lvl": 2,
+"type": "jumble",
+"topic": "order",
+"w": [
+"My",
+"uncle,",
+"who",
+"lives",
+"in",
+"Mumbai,",
+"is",
+"a",
+"pilot."
+],
+"alt": []
+},
+{
+"id": "mc2",
+"lvl": 2,
+"type": "jumble",
+"topic": "order",
+"w": [
+"How",
+"long",
+"have",
+"you",
+"been",
+"waiting",
+"here?"
+],
+"alt": []
+},
+{
+"id": "mc3",
+"lvl": 2,
+"type": "jumble",
+"topic": "order",
+"w": [
+"We",
+"stayed",
+"indoors",
+"because",
+"it",
+"was",
+"raining."
+],
+"alt": []
+},
+{
+"id": "md2",
+"lvl": 2,
+"type": "rewrite",
+"topic": "speech",
+"q": "Change into reported speech.",
+"s": "Rahul said, \"I am hungry.\"",
+"a": [
+"Rahul said that he was hungry.",
+"Rahul said he was hungry."
+],
+"tip": "I → he, am → was, and no quotation marks."
+},
+{
+"id": "md3",
+"lvl": 2,
+"type": "rewrite",
+"topic": "conj",
+"q": "Join using \"too … to\".",
+"s": "The box is very heavy. I cannot lift it.",
+"a": [
+"The box is too heavy to lift.",
+"The box is too heavy for me to lift."
+],
+"tip": "too + adjective + to + verb."
+},
+{
+"id": "md4",
+"lvl": 2,
+"type": "rewrite",
+"topic": "conj",
+"q": "Join using \"because\".",
+"s": "Tara missed the bus. She was late for school.",
+"a": [
+"Tara was late for school because she missed the bus.",
+"Tara was late for school because she had missed the bus.",
+"Because Tara missed the bus, she was late for school.",
+"Because she missed the bus, Tara was late for school.",
+"She was late for school because Tara missed the bus."
+],
+"tip": "\"Because\" comes before the reason."
+},
+{
+"id": "md6",
+"lvl": 2,
+"type": "rewrite",
+"topic": "punct",
+"q": "Rewrite with capital letters and all the punctuation.",
+"s": "i packed a torch a map and a blanket",
+"a": [
+"I packed a torch, a map and a blanket.",
+"I packed a torch, a map, and a blanket."
+],
+"tip": "Commas separate the things in a list."
+},
+{
+"id": "ms1",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "calendar",
+"s": "Mark the date on the calendar.",
+"syl": [
+"cal",
+"en",
+"dar"
+],
+"say": [
+"cal",
+"in",
+"der"
+],
+"st": 0
+},
+{
+"id": "ms2",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "grammar",
+"s": "Good grammar makes writing clear.",
+"syl": [
+"gram",
+"mar"
+],
+"say": [
+"gram",
+"mer"
+],
+"st": 0
+},
+{
+"id": "ms3",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "surprise",
+"s": "The party was a surprise.",
+"syl": [
+"sur",
+"prise"
+],
+"say": [
+"sir",
+"prize"
+],
+"st": 1
+},
+{
+"id": "ms5",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "argument",
+"s": "They had an argument about the game.",
+"syl": [
+"ar",
+"gu",
+"ment"
+],
+"say": [
+"are",
+"gew",
+"ment"
+],
+"st": 0
+},
+{
+"id": "ms6",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "disappoint",
+"s": "I do not want to disappoint you.",
+"syl": [
+"dis",
+"ap",
+"point"
+],
+"say": [
+"diss",
+"uh",
+"point"
+],
+"st": 2
+},
+{
+"id": "ms8",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "excellent",
+"s": "Your painting is excellent.",
+"syl": [
+"ex",
+"cel",
+"lent"
+],
+"say": [
+"ex",
+"uh",
+"lent"
+],
+"st": 0
+},
+{
+"id": "ms9",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "swimming",
+"s": "We go swimming on Fridays.",
+"syl": [
+"swim",
+"ming"
+],
+"say": [
+"swim",
+"ing"
+],
+"st": 0
+},
+{
+"id": "ms10",
+"lvl": 2,
+"type": "spell",
+"topic": "spelling",
+"w": "balloon",
+"s": "The red balloon floated away.",
+"syl": [
+"bal",
+"loon"
+],
+"say": [
+"buh",
+"loon"
+],
+"st": 1
+},
+{
+"id": "ha1",
+"lvl": 3,
+"type": "mcq",
+"topic": "tense",
+"q": "By next June, she ___ here for ten years.",
+"o": [
+"will have worked",
+"will work",
+"has worked",
+"had worked"
+],
+"a": 0,
+"tip": "Finished by a point in the future: will have + past participle."
+},
+{
+"id": "ha2",
+"lvl": 3,
+"type": "mcq",
+"topic": "tense",
+"q": "If you had told me earlier, I ___ you.",
+"o": [
+"would have helped",
+"will have helped",
+"will help",
+"had helped"
+],
+"a": 0,
+"tip": "If + had … → would have + past participle."
+},
+{
+"id": "ha3",
+"lvl": 3,
+"type": "mcq",
+"topic": "tense",
+"q": "It is high time we ___ home.",
+"o": [
+"went",
+"will go",
+"gone",
+"going"
+],
+"a": 0,
+"tip": "\"It is high time\" is followed by the past tense."
+},
+{
+"id": "ha4",
+"lvl": 3,
+"type": "mcq",
+"topic": "conj",
+"q": "She had scarcely sat down ___ the phone rang.",
+"o": [
+"when",
+"than",
+"then",
+"that"
+],
+"a": 0,
+"tip": "Scarcely … when."
+},
+{
+"id": "ha5",
+"lvl": 3,
+"type": "mcq",
+"topic": "adj",
+"q": "The harder you practise, ___ you will play.",
+"o": [
+"the better",
+"the best",
+"better",
+"the more better"
+],
+"a": 0,
+"tip": "The + comparative, the + comparative."
+},
+{
+"id": "ha6",
+"lvl": 3,
+"type": "mcq",
+"topic": "speech",
+"q": "Which is the reported form of: Riya said, \"I saw a snake yesterday.\"",
+"o": [
+"Riya said that she had seen a snake the day before.",
+"Riya said that I had seen a snake the day before.",
+"Riya said that she has seen a snake the next day.",
+"Riya told that she had saw a snake the day before."
+],
+"a": 0,
+"tip": "saw → had seen, yesterday → the day before."
+},
+{
+"id": "ha7",
+"lvl": 3,
+"type": "mcq",
+"topic": "speech",
+"q": "Which is the reported form of: He said to her, \"Can you drive?\"",
+"o": [
+"He asked her if she could drive.",
+"He asked her if could she drive.",
+"He asked her that she could drive.",
+"He said her whether she can drive."
+],
+"a": 0,
+"tip": "Yes/no questions: asked + if/whether + subject + verb."
+},
+{
+"id": "ha8",
+"lvl": 3,
+"type": "mcq",
+"topic": "voice",
+"q": "Which is the passive form of: \"The workers are repairing the road.\"",
+"o": [
+"The road is being repaired by the workers.",
+"The road is been repaired by the workers.",
+"The road was being repaired by the workers.",
+"The road has being repaired by the workers."
+],
+"a": 0,
+"tip": "is/are + being + past participle."
+},
+{
+"id": "ha9",
+"lvl": 3,
+"type": "mcq",
+"topic": "voice",
+"q": "Which is the passive form of: \"Open the window.\"",
+"o": [
+"Let the window be opened.",
+"Let the window opened.",
+"Let the window to be opened.",
+"Let the window is opened."
+],
+"a": 0,
+"tip": "Orders: Let + object + be + past participle."
+},
+{
+"id": "ha10",
+"lvl": 3,
+"type": "mcq",
+"topic": "sva",
+"q": "The quality of these mangoes ___ excellent.",
+"o": [
+"is",
+"are"
+],
+"a": 0,
+"tip": "The subject is \"quality\", not \"mangoes\"."
+},
+{
+"id": "ha11",
+"lvl": 3,
+"type": "mcq",
+"topic": "sva",
+"q": "Not only the players but also the coach ___ nervous.",
+"o": [
+"was",
+"were"
+],
+"a": 0,
+"tip": "The verb agrees with the nearer subject: the coach was."
+},
+{
+"id": "ha12",
+"lvl": 3,
+"type": "mcq",
+"topic": "sva",
+"q": "Many a student ___ made this mistake.",
+"o": [
+"has",
+"have"
+],
+"a": 0,
+"tip": "\"Many a\" means many, but takes a singular verb."
+},
+{
+"id": "ha13",
+"lvl": 3,
+"type": "mcq",
+"topic": "sva",
+"q": "The captain, as well as his players, ___ tired.",
+"o": [
+"is",
+"are"
+],
+"a": 0,
+"tip": "\"As well as\" does not change the subject: the captain is."
+},
+{
+"id": "ha14",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "Yesterday afternoon I ___ on the grass and watched the clouds.",
+"o": [
+"lay",
+"laid",
+"lied",
+"lain"
+],
+"a": 0,
+"tip": "lie (rest) → lay → lain."
+},
+{
+"id": "ha15",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "The mason has ___ a hundred bricks today.",
+"o": [
+"laid",
+"lain",
+"lay",
+"lied"
+],
+"a": 0,
+"tip": "lay (put) → laid → laid."
+},
+{
+"id": "ha16",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "He ___ to his teacher about the broken window.",
+"o": [
+"lied",
+"lay",
+"laid",
+"lain"
+],
+"a": 0,
+"tip": "lie (tell an untruth) → lied → lied."
+},
+{
+"id": "ha17",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "The old map has ___ in that drawer for years.",
+"o": [
+"lain",
+"laid",
+"lied",
+"lay"
+],
+"a": 0,
+"tip": "lie (rest) → lay → lain."
+},
+{
+"id": "ha18",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "\"To burn the midnight oil\" means:",
+"o": [
+"to work late at night",
+"to waste a lot of money",
+"to start a fire by accident",
+"to be afraid of the dark"
+],
+"a": 0,
+"tip": "Before electricity, people worked at night by oil lamp."
+},
+{
+"id": "ha19",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "\"A piece of cake\" means:",
+"o": [
+"something very easy",
+"a reward for hard work",
+"something shared equally",
+"a sweet surprise"
+],
+"a": 0,
+"tip": "If it is a piece of cake, it takes no effort."
+},
+{
+"id": "ha20",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "She ___ her grandmother; they have the same smile.",
+"o": [
+"takes after",
+"takes off",
+"takes over",
+"takes up"
+],
+"a": 0,
+"tip": "Take after = be like an older relative."
+},
+{
+"id": "ha21",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "The firemen quickly ___ the fire.",
+"o": [
+"put out",
+"put off",
+"put up",
+"put on"
+],
+"a": 0,
+"tip": "Put out = stop something burning."
+},
+{
+"id": "ha22",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "Which word means nearly the same as \"abundant\"?",
+"o": [
+"plentiful",
+"scarce",
+"heavy",
+"hidden"
+],
+"a": 0,
+"tip": "Abundant = more than enough."
+},
+{
+"id": "ha23",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "Which word is the opposite of \"transparent\"?",
+"o": [
+"opaque",
+"clear",
+"fragile",
+"shiny"
+],
+"a": 0,
+"tip": "You can see through transparent things, not opaque ones."
+},
+{
+"id": "ha24",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "One word for \"someone who writes the story of another person's life\":",
+"o": [
+"biographer",
+"geographer",
+"autobiographer",
+"photographer"
+],
+"a": 0,
+"tip": "bio = life, graph = write. An autobiographer writes about their own life."
+},
+{
+"id": "ha25",
+"lvl": 3,
+"type": "mcq",
+"topic": "vocab",
+"q": "The shop sells pens, paper and other ___.",
+"o": [
+"stationery",
+"stationary"
+],
+"a": 0,
+"tip": "StationEry has e for envelope. StationAry = not moving."
+},
+{
+"id": "ha26",
+"lvl": 3,
+"type": "mcq",
+"topic": "prep",
+"q": "I am not used to ___ so early.",
+"o": [
+"waking",
+"wake",
+"woke",
+"woken"
+],
+"a": 0,
+"tip": "\"Used to\" (accustomed) is followed by an -ing word."
+},
+{
+"id": "ha27",
+"lvl": 3,
+"type": "mcq",
+"topic": "prep",
+"q": "They succeeded in ___ the summit.",
+"o": [
+"reaching",
+"reach",
+"to reach",
+"reached"
+],
+"a": 0,
+"tip": "After a preposition (in), use the -ing form."
+},
+{
+"id": "ha28",
+"lvl": 3,
+"type": "mcq",
+"topic": "prep",
+"q": "He was fined for ___ too fast.",
+"o": [
+"driving",
+"drive",
+"to drive",
+"drove"
+],
+"a": 0,
+"tip": "After a preposition (for), use the -ing form."
+},
+{
+"id": "ha29",
+"lvl": 3,
+"type": "mcq",
+"topic": "punct",
+"q": "Which sentence is correct?",
+"o": [
+"\"I can't come,\" said Arun, \"because I am ill.\"",
+"\"I can't come\" said Arun, \"because I am ill.\"",
+"\"I can't come,\" said Arun, \"Because I am ill.\"",
+"\"I cant come,\" said Arun, \"because I am ill.\""
+],
+"a": 0,
+"tip": "One sentence split in two: comma inside the first marks, small letter when it goes on."
+},
+{
+"id": "ha30",
+"lvl": 3,
+"type": "mcq",
+"topic": "punct",
+"q": "Which sentence is correct?",
+"o": [
+"The children's toys were on the floor.",
+"The childrens' toys were on the floor.",
+"The childrens toys were on the floor.",
+"The childrens's toys were on the floor."
+],
+"a": 0,
+"tip": "\"Children\" is already plural, so add 's."
+},
+{
+"id": "hb1",
+"lvl": 3,
+"type": "spot",
+"topic": "conj",
+"parts": [
+"No sooner had he spoken",
+"when",
+"the lights went out."
+],
+"a": 1,
+"fix": "No sooner had he spoken than the lights went out.",
+"tip": "No sooner … than."
+},
+{
+"id": "hb2",
+"lvl": 3,
+"type": "spot",
+"topic": "conj",
+"parts": [
+"She was",
+"such tired",
+"that she fell asleep."
+],
+"a": 1,
+"fix": "She was so tired that she fell asleep.",
+"tip": "so + adjective + that. \"Such\" goes before a noun: such a tired girl."
+},
+{
+"id": "hb3",
+"lvl": 3,
+"type": "spot",
+"topic": "sva",
+"parts": [
+"One of the boys",
+"have lost",
+"his ticket."
+],
+"a": 1,
+"fix": "One of the boys has lost his ticket.",
+"tip": "The subject is \"one\": has."
+},
+{
+"id": "hb4",
+"lvl": 3,
+"type": "spot",
+"topic": "prep",
+"parts": [
+"Despite of the rain,",
+"we finished",
+"the match."
+],
+"a": 0,
+"fix": "Despite the rain, we finished the match.",
+"tip": "\"Despite\" never takes \"of\". \"In spite of\" does."
+},
+{
+"id": "hb5",
+"lvl": 3,
+"type": "spot",
+"topic": "tense",
+"parts": [
+"I would rather",
+"to stay",
+"at home."
+],
+"a": 1,
+"fix": "I would rather stay at home.",
+"tip": "\"Would rather\" takes the base verb."
+},
+{
+"id": "hb6",
+"lvl": 3,
+"type": "spot",
+"topic": "tense",
+"parts": [
+"The teacher made us",
+"to write",
+"the essay again."
+],
+"a": 1,
+"fix": "The teacher made us write the essay again.",
+"tip": "make + person + base verb."
+},
+{
+"id": "hb7",
+"lvl": 3,
+"type": "spot",
+"topic": "prep",
+"parts": [
+"She has been ill",
+"since",
+"three days."
+],
+"a": 1,
+"fix": "She has been ill for three days.",
+"tip": "\"For\" + a length of time. \"Since\" + a starting point."
+},
+{
+"id": "hb8",
+"lvl": 3,
+"type": "spot",
+"topic": "adj",
+"parts": [
+"I have made",
+"less mistakes",
+"than last time."
+],
+"a": 1,
+"fix": "I have made fewer mistakes than last time.",
+"tip": "Fewer with things you can count."
+},
+{
+"id": "hb9",
+"lvl": 3,
+"type": "spot",
+"topic": "tense",
+"parts": [
+"He gave up",
+"to play",
+"the violin."
+],
+"a": 1,
+"fix": "He gave up playing the violin.",
+"tip": "\"Give up\" is followed by an -ing word."
+},
+{
+"id": "hc1",
+"lvl": 3,
+"type": "jumble",
+"topic": "order",
+"w": [
+"Rarely",
+"have",
+"I",
+"seen",
+"such",
+"a",
+"beautiful",
+"sunset."
+],
+"alt": []
+},
+{
+"id": "hc2",
+"lvl": 3,
+"type": "jumble",
+"topic": "order",
+"w": [
+"Despite",
+"being",
+"tired,",
+"he",
+"finished",
+"the",
+"marathon."
+],
+"alt": []
+},
+{
+"id": "hc3",
+"lvl": 3,
+"type": "jumble",
+"topic": "order",
+"w": [
+"The",
+"book",
+"that",
+"you",
+"lent",
+"me",
+"was",
+"fascinating."
+],
+"alt": []
+},
+{
+"id": "hd1",
+"lvl": 3,
+"type": "rewrite",
+"topic": "voice",
+"q": "Change into the passive voice.",
+"s": "The storm has damaged the roof.",
+"a": [
+"The roof has been damaged by the storm."
+],
+"tip": "has damaged → has been damaged."
+},
+{
+"id": "hd2",
+"lvl": 3,
+"type": "rewrite",
+"topic": "speech",
+"q": "Change into reported speech.",
+"s": "Arun said, \"I am leaving tomorrow.\"",
+"a": [
+"Arun said that he was leaving the next day.",
+"Arun said that he was leaving the following day.",
+"Arun said he was leaving the next day.",
+"Arun said he was leaving the following day."
+],
+"tip": "I → he, am → was, tomorrow → the next day."
+},
+{
+"id": "hd3",
+"lvl": 3,
+"type": "rewrite",
+"topic": "speech",
+"q": "Change into reported speech.",
+"s": "She said to me, \"Do you like music?\"",
+"a": [
+"She asked me if I liked music.",
+"She asked me whether I liked music."
+],
+"tip": "asked + if/whether, and it ends with a full stop."
+},
+{
+"id": "hd4",
+"lvl": 3,
+"type": "rewrite",
+"topic": "conj",
+"q": "Rewrite using \"too … to\".",
+"s": "He was so tired that he could not stand.",
+"a": [
+"He was too tired to stand."
+],
+"tip": "so … that … not → too … to."
+},
+{
+"id": "hd5",
+"lvl": 3,
+"type": "rewrite",
+"topic": "conj",
+"q": "Join using \"whose\".",
+"s": "I know a boy. His father is a pilot.",
+"a": [
+"I know a boy whose father is a pilot."
+],
+"tip": "\"Whose\" replaces \"his\"."
+},
+{
+"id": "hd6",
+"lvl": 3,
+"type": "rewrite",
+"topic": "conj",
+"q": "Rewrite, beginning with \"Hardly\".",
+"s": "As soon as I sat down, the phone rang.",
+"a": [
+"Hardly had I sat down when the phone rang."
+],
+"tip": "Hardly had + subject + past participle … when …"
+},
+{
+"id": "hd7",
+"lvl": 3,
+"type": "rewrite",
+"topic": "adj",
+"q": "Rewrite, beginning with \"Asha\".",
+"s": "No other singer in the choir is as good as Asha.",
+"a": [
+"Asha is the best singer in the choir."
+],
+"tip": "No other … as good as → the best."
+},
+{
+"id": "hd8",
+"lvl": 3,
+"type": "rewrite",
+"topic": "punct",
+"q": "Rewrite with capital letters and all the punctuation.",
+"s": "after the rain stopped we went outside",
+"a": [
+"After the rain stopped, we went outside."
+],
+"tip": "Put a comma after an opening \"after…\" part."
+},
+{
+"id": "hd9",
+"lvl": 3,
+"type": "rewrite",
+"topic": "punct",
+"q": "Rewrite with capital letters and all the punctuation.",
+"s": "where is my pen asked nina",
+"a": [
+"\"Where is my pen?\" asked Nina."
+],
+"tip": "The question mark goes inside the quotation marks, and \"asked\" keeps a small a."
+},
+{
+"id": "hs1",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "rehearsal",
+"s": "The play has its last rehearsal today.",
+"syl": [
+"re",
+"hear",
+"sal"
+],
+"say": [
+"ree",
+"her",
+"sull"
+],
+"st": 1
+},
+{
+"id": "hs2",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "parliament",
+"s": "The law was passed in parliament.",
+"syl": [
+"par",
+"lia",
+"ment"
+],
+"say": [
+"par",
+"la",
+"ment"
+],
+"st": 0
+},
+{
+"id": "hs3",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "exhibition",
+"s": "We visited an art exhibition.",
+"syl": [
+"ex",
+"hi",
+"bi",
+"tion"
+],
+"say": [
+"ex",
+"uh",
+"bish",
+"un"
+],
+"st": 2
+},
+{
+"id": "hs4",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "souvenir",
+"s": "I bought a souvenir from Goa.",
+"syl": [
+"sou",
+"ve",
+"nir"
+],
+"say": [
+"sue",
+"vuh",
+"near"
+],
+"st": 2
+},
+{
+"id": "hs5",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "camouflage",
+"s": "Stripes give the tiger good camouflage.",
+"syl": [
+"cam",
+"ou",
+"flage"
+],
+"say": [
+"cam",
+"uh",
+"flarj"
+],
+"st": 0
+},
+{
+"id": "hs6",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "catastrophe",
+"s": "The flood was a catastrophe.",
+"syl": [
+"ca",
+"tas",
+"tro",
+"phe"
+],
+"say": [
+"cuh",
+"tass",
+"truh",
+"fee"
+],
+"st": 1
+},
+{
+"id": "hs8",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "maintenance",
+"s": "The lift is closed for maintenance.",
+"syl": [
+"main",
+"te",
+"nance"
+],
+"say": [
+"main",
+"ten",
+"ants"
+],
+"st": 0
+},
+{
+"id": "hs9",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "possession",
+"s": "This ring is her dearest possession.",
+"syl": [
+"pos",
+"ses",
+"sion"
+],
+"say": [
+"puh",
+"zesh",
+"un"
+],
+"st": 1
+},
+{
+"id": "hs10",
+"lvl": 3,
+"type": "spell",
+"topic": "spelling",
+"w": "correspondence",
+"s": "She keeps her correspondence in a box.",
+"syl": [
+"cor",
+"re",
+"spon",
+"dence"
+],
+"say": [
+"core",
+"uh",
+"spond",
+"dense"
+],
+"st": 2
+},
+{
+"id": "ea16",
+"lvl": 1,
+"type": "mcq",
+"topic": "voice",
+"q": "Active or passive? \"The ball was kicked by Sam.\"",
+"o": [
+"passive",
+"active"
+],
+"a": 0,
+"tip": "The ball did not do anything. The kick happened to it, so it is passive."
+},
+{
+"id": "ea17",
+"lvl": 1,
+"type": "mcq",
+"topic": "voice",
+"q": "Active or passive? \"Nisha opened the door.\"",
+"o": [
+"active",
+"passive"
+],
+"a": 0,
+"tip": "Nisha comes first and she did the action, so it is active."
+},
+{
+"id": "ea18",
+"lvl": 1,
+"type": "mcq",
+"topic": "voice",
+"q": "Who did the action? \"The postman was chased by the dog.\"",
+"o": [
+"the dog",
+"the postman"
+],
+"a": 0,
+"tip": "Look after the word \"by\" to find the doer."
+},
+{
+"id": "ea19",
+"lvl": 1,
+"type": "mcq",
+"topic": "voice",
+"q": "The cake ___ by my aunt yesterday.",
+"o": [
+"was made",
+"made",
+"was make",
+"is making"
+],
+"a": 0,
+"tip": "One cake, yesterday: was + made."
+},
+{
+"id": "ea20",
+"lvl": 1,
+"type": "mcq",
+"topic": "voice",
+"q": "The letters ___ by the postman every morning.",
+"o": [
+"are brought",
+"is brought",
+"are bring",
+"bringing"
+],
+"a": 0,
+"tip": "Many letters, every morning: are + brought."
+},
+{
+"id": "ma31",
+"lvl": 2,
+"type": "mcq",
+"topic": "voice",
+"q": "The tests ___ by our teacher yesterday.",
+"o": [
+"were checked",
+"was checked",
+"are checked",
+"were check"
+],
+"a": 0,
+"tip": "Many tests, yesterday: were + checked."
+},
+{
+"id": "ma32",
+"lvl": 2,
+"type": "mcq",
+"topic": "voice",
+"q": "This house ___ by my grandfather in 1970.",
+"o": [
+"was built",
+"were built",
+"is built",
+"was build"
+],
+"a": 0,
+"tip": "One house, in the past: was + built."
+},
+{
+"id": "ma33",
+"lvl": 2,
+"type": "mcq",
+"topic": "voice",
+"q": "Which is the passive form of: \"The boys broke the window.\"",
+"o": [
+"The window was broken by the boys.",
+"The window was broke by the boys.",
+"The window were broken by the boys.",
+"The boys were broken by the window."
+],
+"a": 0,
+"tip": "One window: was. Then the third form: broken."
+},
+{
+"id": "md7",
+"lvl": 2,
+"type": "rewrite",
+"topic": "voice",
+"q": "Change into the passive voice.",
+"s": "Anil painted the gate.",
+"a": [
+"The gate was painted by Anil."
+],
+"tip": "The gate goes first, then was + painted, then by Anil."
+},
+{
+"id": "md8",
+"lvl": 2,
+"type": "rewrite",
+"topic": "voice",
+"q": "Change into the active voice.",
+"s": "The song was sung by Zara.",
+"a": [
+"Zara sang the song."
+],
+"tip": "The doer comes after \"by\". Put the doer first: Zara sang…"
+},
+{
+"id": "md9",
+"lvl": 2,
+"type": "rewrite",
+"topic": "voice",
+"q": "Change into the passive voice.",
+"s": "The farmer grows these vegetables.",
+"a": [
+"These vegetables are grown by the farmer."
+],
+"tip": "\"Grows\" is the present and vegetables are many: are + grown."
+},
+{
+"id": "ea21",
+"lvl": 1,
+"type": "mcq",
+"topic": "tense",
+"q": "Yesterday the choir ___ two songs.",
+"o": [
+"sang",
+"sung",
+"sing",
+"singed"
+],
+"a": 0,
+"tip": "sing, sang, sung. With no helping word, use the second form: sang."
+},
+{
+"id": "ea22",
+"lvl": 1,
+"type": "mcq",
+"topic": "punct",
+"q": "Which of these is written correctly?",
+"o": [
+"My cat sleeps on Riya's bed.",
+"my cat sleeps on Riya's bed.",
+"My cat sleeps on riya's bed.",
+"My cat sleeps on Riyas bed."
+],
+"a": 0,
+"tip": "Capital at the start, capital for the name, and 's because the bed belongs to Riya."
+},
+{
+"id": "ea23",
+"lvl": 1,
+"type": "mcq",
+"topic": "punct",
+"q": "Which question is written correctly?",
+"o": [
+"Where is my blue pen?",
+"Where is my blue pen.",
+"where is my blue pen?",
+"Where is My blue pen?"
+],
+"a": 0,
+"tip": "One capital at the start, and a question mark at the end."
+},
+{
+"id": "ma34",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "The national anthem was ___ by everyone.",
+"o": [
+"sung",
+"sang",
+"sing",
+"singing"
+],
+"a": 0,
+"tip": "sing, sang, sung. After \"was\", use the third form: sung."
+},
+{
+"id": "ma35",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "The bell has ___ twice.",
+"o": [
+"rung",
+"rang",
+"ring",
+"ringed"
+],
+"a": 0,
+"tip": "ring, rang, rung. After \"has\", use the third form: rung."
+},
+{
+"id": "ma36",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "She ___ across the lake last summer.",
+"o": [
+"swam",
+"swum",
+"swim",
+"swimmed"
+],
+"a": 0,
+"tip": "swim, swam, swum. With no helping word, use the second form: swam."
+},
+{
+"id": "ma37",
+"lvl": 2,
+"type": "mcq",
+"topic": "tense",
+"q": "All the juice was ___ by my cousins.",
+"o": [
+"drunk",
+"drank",
+"drink",
+"drinked"
+],
+"a": 0,
+"tip": "drink, drank, drunk. After \"was\", use the third form: drunk."
+},
+{
+"id": "ma38",
+"lvl": 2,
+"type": "mcq",
+"topic": "punct",
+"q": "Which of these is written correctly?",
+"o": [
+"The boys' shoes are wet, so they are staying inside.",
+"The boys shoes are wet, so they are staying inside.",
+"The boys' shoes are wet so, they are staying inside.",
+"The boys' shoes are wet, so They are staying inside."
+],
+"a": 0,
+"tip": "Many boys own the shoes: boys'. The comma goes before \"so\"."
+},
+{
+"id": "ma39",
+"lvl": 2,
+"type": "mcq",
+"topic": "punct",
+"q": "Which of these is written correctly?",
+"o": [
+"\"Sit down, please,\" said the doctor.",
+"\"Sit down, please\" said the doctor.",
+"\"sit down, please,\" said the doctor.",
+"\"Sit down, please,\" Said the doctor."
+],
+"a": 0,
+"tip": "Capital for the first spoken word, comma before the closing marks, small s for \"said\"."
+},
+{
+"id": "ma40",
+"lvl": 2,
+"type": "mcq",
+"topic": "punct",
+"q": "Which of these is written correctly?",
+"o": [
+"It's a pity that the bird has hurt its wing.",
+"Its a pity that the bird has hurt its wing.",
+"It's a pity that the bird has hurt it's wing.",
+"It's a pity that The bird has hurt its wing."
+],
+"a": 0,
+"tip": "It's = it is. Its = belonging to it."
+}
+],
+"read": [
+{
+"id": "r18",
+"lvl": 1,
+"title": "The paper boat",
+"text": "It had rained all night, and a small stream was running down the lane. Kabir folded a sheet of newspaper into a boat and set it on the water. The boat sailed past the tea stall and under a parked scooter. Then it stopped beside a heap of wet leaves. Kabir ran to free it, but he found something else. A tiny kitten was shivering under the leaves. He wrapped it in his scarf and carried it home. That evening, the kitten slept in a shoebox, and Kabir drew a paper boat on the lid.",
+"names": [
+"Kabir"
+],
+"qs": [
+{
+"q": "What stopped the boat?",
+"o": [
+"A heap of leaves",
+"The tea stall",
+"A big stone in the stream",
+"The kitten"
+],
+"a": 0,
+"tip": "\"It stopped beside a heap of wet leaves.\""
+},
+{
+"q": "Why did Kabir wrap the kitten in his scarf?",
+"o": [
+"It was cold.",
+"It was trying to scratch him.",
+"He wanted to hide it.",
+"It was asleep."
+],
+"a": 0,
+"tip": "The kitten was shivering, so it was cold."
+},
+{
+"q": "Why do you think he drew a boat on the lid?",
+"o": [
+"The boat led him to the kitten.",
+"The kitten liked to play in water.",
+"He had lost his paper boat.",
+"The shoebox could float."
+],
+"a": 0,
+"tip": "He found the kitten only because the boat stopped there."
+}
+]
+},
+{
+"id": "r19",
+"lvl": 1,
+"title": "Lights in the garden",
+"text": "Ria and her brother were camping in the garden. Their tent was made from an old bedsheet and four sticks. At nine o'clock, the torch went out. Ria was a little scared, but her brother pointed at the bushes. Small green lights were blinking on and off. \"Fireflies!\" he whispered. They lay on their backs and counted them until they fell asleep. In the morning, Father offered to buy a new torch. \"No, thank you,\" said Ria. \"We like the dark now.\"",
+"names": [
+"Ria"
+],
+"qs": [
+{
+"q": "What was the tent made from?",
+"o": [
+"A bedsheet and sticks",
+"An old blanket and ropes",
+"Leaves and branches",
+"Newspaper"
+],
+"a": 0,
+"tip": "\"an old bedsheet and four sticks.\""
+},
+{
+"q": "What were the green lights?",
+"o": [
+"Fireflies",
+"Torches in the next garden",
+"Stars in the sky",
+"Cats' eyes"
+],
+"a": 0,
+"tip": "Her brother whispered, \"Fireflies!\""
+},
+{
+"q": "How did Ria change during the night?",
+"o": [
+"She stopped being afraid of the dark.",
+"She grew tired of the garden.",
+"She became angry with her brother.",
+"She wanted to go indoors."
+],
+"a": 0,
+"tip": "At first she was scared. By morning she liked the dark."
+}
+]
+},
+{
+"id": "r20",
+"lvl": 2,
+"title": "The wrong parcel",
+"text": "When the doorbell rang, Zubin signed for the parcel without reading the label. It was exactly the size of the telescope he had been saving for. He tore off the paper, and his face fell. Inside lay twelve pairs of tiny woollen socks and a note: \"For the babies, with love.\" Only then did he look at the address. The parcel belonged to Mrs Nair, the nurse on the fourth floor. Zubin folded the paper as neatly as he could, climbed the stairs and explained everything. Mrs Nair was not angry. She told him that old patients knitted the socks for newborn babies at the hospital. A week later, his telescope arrived. This time, Zubin read the label twice.",
+"names": [
+"Zubin",
+"Nair"
+],
+"qs": [
+{
+"q": "Why did Zubin open the parcel?",
+"o": [
+"He thought it was his telescope.",
+"He knew that Mrs Nair was away from home.",
+"The label had fallen off.",
+"He wanted some new socks."
+],
+"a": 0,
+"tip": "It was the size of the telescope he was saving for, and he did not read the label."
+},
+{
+"q": "\"His face fell\" means that he…",
+"o": [
+"looked disappointed",
+"tripped on the stairs",
+"began to laugh",
+"turned away quickly"
+],
+"a": 0,
+"tip": "He expected a telescope and found socks."
+},
+{
+"q": "What sort of person is Mrs Nair?",
+"o": [
+"understanding",
+"forgetful",
+"bad-tempered",
+"lonely"
+],
+"a": 0,
+"tip": "She was not angry, and she explained about the socks."
+},
+{
+"q": "How do we know Zubin learnt his lesson?",
+"o": [
+"He read the next label twice.",
+"He gave Mrs Nair his telescope.",
+"He never opened another parcel.",
+"He learnt how to knit socks."
+],
+"a": 0,
+"tip": "Look at the last sentence."
+}
+]
+},
+{
+"id": "r21",
+"lvl": 2,
+"title": "The secret colours of leaves",
+"text": "Leaves look green because they are full of chlorophyll, the substance that helps a plant make food from sunlight. Yet many leaves hide other colours too. In places with cold winters, the days grow shorter in autumn, and trees begin to save their energy. They stop making chlorophyll, and the green slowly fades. Yellow and orange, which were there all summer, can finally be seen. Some trees also make a fresh red colour at this time of year. At last the leaves drop, so the tree does not lose precious water through them during the frozen months. In much of southern India, where winters are mild, many trees stay green all year, although some shed their leaves in the dry season for the same reason: to save water.",
+"names": [
+"chlorophyll"
+],
+"qs": [
+{
+"q": "Why do yellow and orange appear in autumn?",
+"o": [
+"The green that hid them fades.",
+"The sun paints the leaves as it sets.",
+"The tree drinks more water.",
+"New leaves grow in those colours."
+],
+"a": 0,
+"tip": "They \"were there all summer\", hidden by the green."
+},
+{
+"q": "How does dropping its leaves help a tree?",
+"o": [
+"It saves water.",
+"It makes room for birds to build nests.",
+"It keeps the roots warm.",
+"It helps the tree make food."
+],
+"a": 0,
+"tip": "\"so the tree does not lose precious water through them\"."
+},
+{
+"q": "\"Shed\" in the last sentence means…",
+"o": [
+"let fall",
+"hide",
+"build",
+"water"
+],
+"a": 0,
+"tip": "To shed leaves is to lose them."
+},
+{
+"q": "What do trees in cold places and dry places have in common?",
+"o": [
+"Both may drop leaves to save water.",
+"Both turn red in the summer.",
+"Both have very short days.",
+"Both stay green all year."
+],
+"a": 0,
+"tip": "The passage says \"for the same reason: to save water\"."
+}
+]
+},
+{
+"id": "r22",
+"lvl": 2,
+"title": "The silent radio",
+"text": "Mrs Iyer's old radio had been silent for years, but she refused to throw it away. Ishaan, who loved taking things apart, begged for a chance to mend it. He expected to find a broken wire. Instead, he found a folded cinema ticket tucked behind the battery. The date on it was nearly fifty years old. When he handed it to her, Mrs Iyer sat down slowly. \"My husband and I saw our first film together that evening,\" she said. Ishaan cleaned the rusty springs and put in new batteries. The radio crackled, coughed and then began to play an old Tamil song. Mrs Iyer turned up the volume, but she was looking at the ticket.",
+"names": [
+"Iyer",
+"Ishaan",
+"Tamil"
+],
+"qs": [
+{
+"q": "What did Ishaan find inside the radio?",
+"o": [
+"A cinema ticket",
+"A broken wire",
+"A letter from her husband",
+"An old photograph"
+],
+"a": 0,
+"tip": "\"he found a folded cinema ticket tucked behind the battery.\""
+},
+{
+"q": "Why did Mrs Iyer sit down slowly?",
+"o": [
+"The ticket brought back memories.",
+"She was angry that the radio was broken.",
+"Her legs were hurting.",
+"She wanted to hear the song."
+],
+"a": 0,
+"tip": "It was from the first film she saw with her husband."
+},
+{
+"q": "\"The radio coughed\" means that it…",
+"o": [
+"made rough, broken sounds",
+"had caught a cold",
+"was full of water",
+"fell to the floor"
+],
+"a": 0,
+"tip": "The writer makes the radio sound like a person."
+},
+{
+"q": "What does the last sentence suggest?",
+"o": [
+"The ticket mattered more than the radio.",
+"She did not like the old song.",
+"She could not hear the music.",
+"She wanted to go to the cinema."
+],
+"a": 0,
+"tip": "The music was playing, \"but she was looking at the ticket\"."
+}
+]
+},
+{
+"id": "r23",
+"lvl": 3,
+"title": "The last ferry",
+"text": "The river had been rising since noon, and by dusk the ferryman, Arvind, had tied up his boat. Then a woman came running down the steps with a sleeping child in her arms. The hospital was on the other bank. Arvind glanced at the brown water, at the branches racing past, and at the sky. He said nothing about the danger. Instead, he handed her a lifejacket that was far too large and told her to sit low. The crossing usually took ten minutes; that evening it took forty. Twice the current swung them round, and twice he hauled the boat straight again. When they finally bumped against the far bank, the woman fumbled in her bag for money. Arvind was already pushing off. \"Pay me when he can walk down those steps himself,\" he called. Three weeks later, a small boy appeared at the landing, clutching a coin.",
+"names": [
+"Arvind"
+],
+"qs": [
+{
+"q": "Why had Arvind tied up his boat?",
+"o": [
+"The river was unsafe.",
+"He had finished his supper and gone home.",
+"The boat had a hole in it.",
+"Nobody ever crossed in the evening."
+],
+"a": 0,
+"tip": "The river \"had been rising since noon\"."
+},
+{
+"q": "How can you tell that the crossing was difficult?",
+"o": [
+"It took four times as long as usual.",
+"The woman shouted at him to turn back.",
+"The boat sank near the far bank.",
+"Arvind asked for more money than usual."
+],
+"a": 0,
+"tip": "Ten minutes became forty, and the current swung them round twice."
+},
+{
+"q": "\"Hauled\" means…",
+"o": [
+"pulled with great effort",
+"painted very carefully",
+"pushed gently with one finger",
+"tied up with a rope"
+],
+"a": 0,
+"tip": "He had to fight a strong current."
+},
+{
+"q": "What does the ending tell us?",
+"o": [
+"The child got better.",
+"The woman had forgotten to thank him.",
+"The boy wanted to become a ferryman.",
+"Arvind had been waiting for his money."
+],
+"a": 0,
+"tip": "The boy walked down the steps himself, just as Arvind had said."
+}
+]
+},
+{
+"id": "r24",
+"lvl": 3,
+"title": "How ants find their way",
+"text": "An ant that discovers a crumb cannot call its friends, for ants have no voices to shout with. What it can do is write a message in scent. As it hurries home, it touches the ground again and again, leaving tiny drops of a chemical behind. Other ants smell the trail with their feelers and follow it to the food. If they find something worth eating, they add their own scent on the way back, so a good path grows stronger. If the food runs out, nobody renews the trail, and it fades within the hour. This simple rule has a surprising result. When there are two routes to the same meal, ants on the shorter one return sooner, so its scent builds up faster. Before long, nearly the whole column is using the quicker road, although no single ant has ever compared the two. Engineers have borrowed the idea to plan routes for delivery vans.",
+"names": [],
+"qs": [
+{
+"q": "How does an ant tell the others about food?",
+"o": [
+"It leaves a trail of scent.",
+"It makes a sound too high for people to hear.",
+"It carries each friend to the food.",
+"It dances outside the nest."
+],
+"a": 0,
+"tip": "It leaves \"tiny drops of a chemical behind\"."
+},
+{
+"q": "Why does a trail disappear when the food is gone?",
+"o": [
+"No ant adds fresh scent to it.",
+"The rain always washes it away in an hour.",
+"The ants rub it out with their feet.",
+"Other insects eat the chemical."
+],
+"a": 0,
+"tip": "\"nobody renews the trail, and it fades\"."
+},
+{
+"q": "\"Renews\" means…",
+"o": [
+"makes fresh again",
+"reads out loud",
+"throws away for ever",
+"moves to another place"
+],
+"a": 0,
+"tip": "Without new scent, the trail fades."
+},
+{
+"q": "What is surprising about the way ants choose the shorter road?",
+"o": [
+"No ant actually works out which is shorter.",
+"The oldest ant measures both of the roads first.",
+"They always pick the longer road at night.",
+"Engineers teach them which road to use."
+],
+"a": 0,
+"tip": "\"no single ant has ever compared the two.\""
+}
+]
+},
+{
+"id": "r25",
+"lvl": 3,
+"title": "The understudy",
+"text": "For two months, Nila had known every line of the play, and nobody had asked her to say one. She was the understudy, which meant that she learned the queen's part in case Farah fell ill. Farah was never ill. So Nila swept the stage, sewed buttons on costumes and whispered the words from the wings. On the opening night, halfway through the second act, Farah stopped. The silence stretched. Her eyes were wide, and her hands had begun to shake. Nila could have walked on; she was even wearing the spare cloak. For one second, she imagined the lights on her face. Then she leaned forward and whispered, clearly and calmly, \"My lords, the bridge has fallen.\" Farah blinked, breathed and went on. At the end, the hall rose to its feet. Farah did not bow. She marched into the wings, seized Nila by the wrist and pulled her out into the light.",
+"names": [
+"Nila",
+"Farah"
+],
+"qs": [
+{
+"q": "What is an understudy?",
+"o": [
+"Someone who learns a part in case the actor cannot perform",
+"Someone who writes the words of a play and chooses the actors for every part",
+"Someone who studies under a stage",
+"Someone who sells tickets at the door"
+],
+"a": 0,
+"tip": "She \"learned the queen's part in case Farah fell ill\"."
+},
+{
+"q": "Why did Farah stop in the second act?",
+"o": [
+"She had forgotten her words.",
+"She had seen a friend in the hall.",
+"The bridge on the stage had fallen down.",
+"The lights had gone out."
+],
+"a": 0,
+"tip": "She froze until Nila whispered the line."
+},
+{
+"q": "What did Nila give up when she whispered the line?",
+"o": [
+"A chance to be on stage herself",
+"Her job of sewing buttons on costumes",
+"Her place in the front row",
+"The spare cloak she was wearing"
+],
+"a": 0,
+"tip": "She \"could have walked on\" and imagined the lights on her face."
+},
+{
+"q": "Why did Farah pull Nila into the light?",
+"o": [
+"To share the applause with her",
+"To show everyone who had made the mistake",
+"To make her sweep the stage",
+"To ask her for the next line"
+],
+"a": 0,
+"tip": "Farah knew that Nila had saved the play."
+}
+]
+}
+],
+"fix": [
+{
+"id": "f13",
+"lvl": 1,
+"title": "The school bus",
+"text": "Every morning, the school bus {stop|stops|One bus: it stops.} near our gate. The driver is called {mr|Mr|Titles such as Mr and Mrs start with a capital.} Das, and he {know|knows|He knows: he, she and it take -s.} every child by name. Yesterday it was raining, so he {gived|gave|The past of give is \"gave\".} me his umbrella. I thanked him and {runned|ran|The past of run is \"ran\".} to the gate."
+},
+{
+"id": "f14",
+"lvl": 2,
+"title": "The cooking contest",
+"text": "On {saturday|Saturday|Days of the week start with a capital letter.}, our street held a cooking contest. My {mothers|mother's|The rice belongs to my mother: mother's.} lemon rice stood beside eight other dishes. The three {judge's|judges|Just more than one judge. Nothing belongs to them here, so no apostrophe.} tasted everything slowly and wrote notes. While we waited, an old song was {sang|sung|sing, sang, sung. After \"was\", use the third form.} by the tabla teacher. At last, the winner was {chose|chosen|choose, chose, chosen. After \"was\", use the third form.}. It was not us, but my sister and {i|I|The word \"I\" is always a capital.} cheered anyway, because the winning sweets were shared with everybody."
+},
+{
+"id": "f15",
+"lvl": 2,
+"title": "The lost notebook",
+"text": "Tanvi could not find her notebook, so she {emptyed|emptied|Change y to i before -ed: emptied.} her whole bag. It was not {laying|lying|Resting on something is \"lying\". \"Laying\" is putting something down.} on the desk, and nobody had {took|taken|take, took, taken. After \"had\", use the third form.} it. \"Where did you {used|use|After \"did\", use the base verb: use.} it last?\" asked her father. She thought {careful|carefully|How did she think? Carefully.} and remembered the balcony. There it was, under a flowerpot, {to|too|\"Too\" means more than it should be.} wet to write in. Father {hanged|hung|Things are hung: hang, hung, hung.} it on the line with two pegs."
+},
+{
+"id": "f16",
+"lvl": 2,
+"title": "The power of a seed",
+"text": "In {june|June|Months start with a capital letter.}, Rohan planted a pumpkin seed in an old bucket. He watered it every morning, but nothing {happend|happened|happen + ed: happened.}. His cousin said that the seed had been {ate|eaten|eat, ate, eaten. After \"been\", use the third form.} by a mouse. Rohan did not {gave|give|After \"did not\", use the base verb: give.} up. After ten days, a green shoot pushed {it's|its|\"Its\" shows belonging. \"It's\" means it is.} way out of the soil. By August, the plant had {grew|grown|grow, grew, grown. After \"had\", use the third form.} over the wall and into the {neighbours|neighbour's|The garden belongs to the neighbour: neighbour's.} garden."
+},
+{
+"id": "f17",
+"lvl": 3,
+"title": "The night train",
+"text": "The night train to Madurai was already moving when we jumped aboard. Neither my uncle nor I {were|was|With \"neither ... nor\", the verb agrees with the nearer word: I was.} carrying the tickets, because each of us thought the other had {brung|brought|bring, brought, brought. \"Brung\" is not a word.} them. The ticket inspector, {which|who|Use \"who\" for people.} had a splendid moustache, listened {patient|patiently|How did he listen? Patiently.} to our story. \"If you {would have|had|After \"if\", use \"had\": if you had looked.} looked in the side pocket,\" he said, \"you would have found them.\" He was right. The tickets had been {hid|hidden|hide, hid, hidden. After \"been\", use the third form.} there all along. My uncle was so {embarassed|embarrassed|Double r and double s: embarrassed.} that he pretended to {fell|fall|After \"to\", use the base verb: fall.} asleep."
+},
+{
+"id": "f18",
+"lvl": 3,
+"title": "The borrowed telescope",
+"text": "My aunt, {who's|whose|\"Whose\" shows belonging. \"Who's\" means who is.} hobby is astronomy, lent me her telescope for a week. \"Treat it {careful|carefully|How should I treat it? Carefully.},\" she warned. The first two nights were cloudy, {witch|which|A \"witch\" has a broomstick. The joining word is \"which\".} was very disappointing. On the third night, the sky cleared, and I saw the rings of Saturn for the first time. They were more {beautifuller|beautiful|For long words, use \"more beautiful\".} than any picture. I {should of|should have|\"Should of\" is never correct. It is \"should have\".} gone to bed, but I could not stop looking. The number of stars {were|was|\"The number of\" is singular: was.} astonishing. By the time my mother {finded|found|find, found, found.} me, the sun had nearly {rose|risen|rise, rose, risen. After \"had\", use the third form.}."
+}
+],
+"hintsPerPassage": 2,
+"audio": {
+"f13": [
+"f13",
+0.0,
+14.461
+],
+"f14": [
+"f14",
+0.0,
+24.849
+],
+"f15": [
+"f15",
+0.0,
+22.634
+],
+"f16": [
+"f16",
+0.0,
+22.299
+],
+"f17": [
+"f17",
+0.0,
+30.106
+],
+"f18": [
+"f18",
+0.0,
+30.529
+],
+"sing, sang, sung.": [
+"lesson",
+0.0,
+4.922
+],
+"ring, rang, rung.": [
+"lesson",
+5.072,
+4.831
+],
+"drink, drank, drunk.": [
+"lesson",
+10.053,
+5.269
+],
+"begin, began, begun.": [
+"lesson",
+15.473,
+5.396
+],
+"eat, ate, eaten.": [
+"lesson",
+21.019,
+5.036
+],
+"write, wrote, written.": [
+"lesson",
+26.205,
+5.049
+],
+"break, broke, broken.": [
+"lesson",
+31.404,
+5.139
+],
+"take, took, taken.": [
+"lesson",
+36.693,
+5.061
+],
+"give, gave, given.": [
+"lesson",
+41.904,
+5.017
+],
+"choose, chose, chosen.": [
+"lesson",
+47.071,
+5.264
+],
+"know, knew, known.": [
+"lesson",
+52.485,
+4.74
+],
+"The monkey ate the banana.": [
+"lesson",
+57.375,
+1.902
+],
+"The banana was eaten by the monkey.": [
+"lesson",
+59.427,
+2.542
+],
+"w|Arvind": [
+"new0",
+0.0,
+0.659
+],
+"w|Nila": [
+"new0",
+0.809,
+0.565
+],
+"w|again": [
+"new0",
+1.524,
+0.592
+],
+"w|bank": [
+"new0",
+2.267,
+0.453
+],
+"w|breathed": [
+"new0",
+2.869,
+0.581
+],
+"w|bumped": [
+"new0",
+3.6,
+0.304
+],
+"w|calmly": [
+"new0",
+4.054,
+0.948
+],
+"w|chemical": [
+"new0",
+5.152,
+0.275
+],
+"w|clutching": [
+"new0",
+5.577,
+0.252
+],
+"w|crossing": [
+"new0",
+5.979,
+0.351
+],
+"w|delivery": [
+"new0",
+6.48,
+1.193
+],
+"w|eating": [
+"new0",
+7.823,
+0.527
+],
+"w|faster": [
+"new0",
+8.5,
+0.555
+],
+"w|follow": [
+"new0",
+9.205,
+0.403
+],
+"w|fumbled": [
+"new0",
+9.758,
+0.806
+],
+"w|halfway": [
+"new0",
+10.714,
+0.207
+],
+"w|himself": [
+"new0",
+11.071,
+0.688
+],
+"w|imagined": [
+"new0",
+11.909,
+0.888
+],
+"w|leaving": [
+"new0",
+12.947,
+0.653
+],
+"w|lords": [
+"new0",
+13.751,
+0.654
+],
+"w|message": [
+"new0",
+14.555,
+0.662
+],
+"w|nobody": [
+"new0",
+15.367,
+0.668
+],
+"w|part": [
+"new0",
+16.185,
+0.41
+],
+"w|pushing": [
+"new0",
+16.746,
+0.526
+],
+"w|renews": [
+"new0",
+17.422,
+0.78
+],
+"w|river": [
+"new0",
+18.352,
+0.529
+],
+"w|rule": [
+"new0",
+19.031,
+0.515
+],
+"w|sewed": [
+"new0",
+19.697,
+0.521
+],
+"w|single": [
+"new0",
+20.368,
+0.577
+],
+"w|spare": [
+"new0",
+21.096,
+0.388
+],
+"w|stretched": [
+"new0",
+21.634,
+0.239
+],
+"w|swung": [
+"new0",
+22.023,
+0.529
+],
+"w|touches": [
+"new0",
+22.701,
+0.68
+],
+"w|vans": [
+"new0",
+23.531,
+0.624
+],
+"w|whole": [
+"new0",
+24.305,
+0.437
+],
+"w|woman": [
+"new0",
+24.892,
+0.515
+],
+"w|write": [
+"new0",
+25.556,
+0.531
+],
+"w|Before": [
+"new1",
+0.0,
+0.511
+],
+"w|Other": [
+"new1",
+0.661,
+0.342
+],
+"w|against": [
+"new1",
+1.152,
+0.611
+],
+"w|begun": [
+"new1",
+1.913,
+0.543
+],
+"w|bridge": [
+"new1",
+2.607,
+0.607
+],
+"w|buttons": [
+"new1",
+3.364,
+0.724
+],
+"w|came": [
+"new1",
+4.238,
+0.517
+],
+"w|child": [
+"new1",
+4.905,
+0.603
+],
+"w|coin": [
+"new1",
+5.658,
+0.52
+],
+"w|crumb": [
+"new1",
+6.328,
+0.477
+],
+"w|discovers": [
+"new1",
+6.956,
+0.519
+],
+"w|ever": [
+"new1",
+7.625,
+0.473
+],
+"w|feelers": [
+"new1",
+8.248,
+0.596
+],
+"w|forty": [
+"new1",
+8.994,
+0.632
+],
+"w|good": [
+"new1",
+9.775,
+0.467
+],
+"w|hall": [
+"new1",
+10.392,
+0.471
+],
+"w|hour": [
+"new1",
+11.014,
+0.506
+],
+"w|known": [
+"new1",
+11.67,
+0.57
+],
+"w|lifejacket": [
+"new1",
+12.389,
+0.525
+],
+"w|marched": [
+"new1",
+13.065,
+0.221
+],
+"w|minutes": [
+"new1",
+13.435,
+0.372
+],
+"w|noon": [
+"new1",
+13.957,
+0.604
+],
+"w|path": [
+"new1",
+14.712,
+0.363
+],
+"w|queen's": [
+"new1",
+15.225,
+0.632
+],
+"w|result": [
+"new1",
+16.006,
+0.611
+],
+"w|road": [
+"new1",
+16.768,
+0.555
+],
+"w|runs": [
+"new1",
+17.473,
+0.642
+],
+"w|shake": [
+"new1",
+18.266,
+1.207
+],
+"w|sleeping": [
+"new1",
+19.623,
+0.319
+],
+"w|stage": [
+"new1",
+20.092,
+0.277
+],
+"w|stronger": [
+"new1",
+20.519,
+0.58
+],
+"w|those": [
+"new1",
+21.25,
+1.107
+],
+"w|trail": [
+"new1",
+22.506,
+0.575
+],
+"w|walk": [
+"new1",
+23.231,
+0.405
+],
+"w|wide": [
+"new1",
+23.786,
+0.522
+],
+"w|words": [
+"new1",
+24.458,
+0.638
+],
+"w|Engineers": [
+"new2",
+0.0,
+0.772
+],
+"w|Twice": [
+"new2",
+0.922,
+0.479
+],
+"w|ants": [
+"new2",
+1.551,
+0.411
+],
+"w|blinked": [
+"new2",
+2.112,
+0.447
+],
+"w|brown": [
+"new2",
+2.709,
+0.576
+],
+"w|call": [
+"new2",
+3.435,
+0.461
+],
+"w|cannot": [
+"new2",
+4.046,
+0.486
+],
+"w|clearly": [
+"new2",
+4.681,
+0.638
+],
+"w|compared": [
+"new2",
+5.469,
+0.644
+],
+"w|current": [
+"new2",
+6.263,
+0.501
+],
+"w|drops": [
+"new2",
+6.914,
+0.446
+],
+"w|eyes": [
+"new2",
+7.51,
+0.587
+],
+"w|feet": [
+"new2",
+8.247,
+0.333
+],
+"w|forward": [
+"new2",
+8.73,
+0.601
+],
+"w|ground": [
+"new2",
+9.481,
+0.666
+],
+"w|hands": [
+"new2",
+10.297,
+0.61
+],
+"w|hurries": [
+"new2",
+11.057,
+0.878
+],
+"w|landing": [
+"new2",
+12.085,
+0.734
+],
+"w|light": [
+"new2",
+12.969,
+1.207
+],
+"w|meal": [
+"new2",
+14.326,
+0.93
+],
+"w|money": [
+"new2",
+15.406,
+0.762
+],
+"w|nothing": [
+"new2",
+16.318,
+0.366
+],
+"w|plan": [
+"new2",
+16.833,
+0.624
+],
+"w|quicker": [
+"new2",
+17.608,
+0.256
+],
+"w|return": [
+"new2",
+18.014,
+0.756
+],
+"w|round": [
+"new2",
+18.919,
+0.593
+],
+"w|scent": [
+"new2",
+19.662,
+0.518
+],
+"w|silence": [
+"new2",
+20.33,
+0.775
+],
+"w|smell": [
+"new2",
+21.255,
+0.546
+],
+"w|steps": [
+"new2",
+21.951,
+0.356
+],
+"w|surprising": [
+"new2",
+22.457,
+0.963
+],
+"w|tied": [
+"new2",
+23.57,
+0.469
+],
+"w|understudy": [
+"new2",
+24.189,
+0.945
+],
+"w|wearing": [
+"new2",
+25.284,
+0.619
+],
+"w|wings": [
+"new2",
+26.053,
+0.578
+],
+"w|worth": [
+"new2",
+26.781,
+0.506
+],
+"w|Farah": [
+"new3",
+0.0,
+0.415
+],
+"w|What": [
+"new3",
+0.565,
+0.936
+],
+"w|appeared": [
+"new3",
+1.652,
+0.423
+],
+"w|borrowed": [
+"new3",
+2.225,
+0.631
+],
+"w|builds": [
+"new3",
+3.006,
+0.528
+],
+"w|called": [
+"new3",
+3.685,
+0.463
+],
+"w|case": [
+"new3",
+4.297,
+0.375
+],
+"w|cloak": [
+"new3",
+4.823,
+0.334
+],
+"w|costumes": [
+"new3",
+5.306,
+0.306
+],
+"w|danger": [
+"new3",
+5.763,
+0.404
+],
+"w|dusk": [
+"new3",
+6.317,
+0.992
+],
+"w|fallen": [
+"new3",
+7.459,
+0.508
+],
+"w|ferryman": [
+"new3",
+8.117,
+0.64
+],
+"w|friends": [
+"new3",
+8.906,
+0.671
+],
+"w|grows": [
+"new3",
+9.727,
+0.603
+],
+"w|hauled": [
+"new3",
+10.48,
+0.541
+],
+"w|idea": [
+"new3",
+11.171,
+0.686
+],
+"w|leaned": [
+"new3",
+12.006,
+0.58
+],
+"w|line": [
+"new3",
+12.736,
+0.595
+],
+"w|meant": [
+"new3",
+13.481,
+0.99
+],
+"w|never": [
+"new3",
+14.621,
+0.5
+],
+"w|opening": [
+"new3",
+15.272,
+0.621
+],
+"w|pulled": [
+"new3",
+16.042,
+0.511
+],
+"w|racing": [
+"new3",
+16.703,
+0.696
+],
+"w|rising": [
+"new3",
+17.549,
+0.751
+],
+"w|routes": [
+"new3",
+18.45,
+0.417
+],
+"w|seized": [
+"new3",
+19.017,
+0.525
+],
+"w|simple": [
+"new3",
+19.692,
+0.654
+],
+"w|sooner": [
+"new3",
+20.496,
+0.53
+],
+"w|straight": [
+"new3",
+21.177,
+0.4
+],
+"w|swept": [
+"new3",
+21.726,
+0.843
+],
+"w|took": [
+"new3",
+22.72,
+0.242
+],
+"w|using": [
+"new3",
+23.111,
+0.679
+],
+"w|when": [
+"new3",
+23.94,
+0.952
+],
+"w|within": [
+"new3",
+25.043,
+0.641
+],
+"w|wrist": [
+"new3",
+25.833,
+0.443
+],
+"r18": [
+"r18",
+0.0,
+32.101
+],
+"r19": [
+"r19",
+0.0,
+33.05
+],
+"r20": [
+"r20",
+0.0,
+45.74
+],
+"r21": [
+"r21",
+0.0,
+46.829
+],
+"r22": [
+"r22",
+0.0,
+44.176
+],
+"r23": [
+"r23",
+0.0,
+54.908
+],
+"r24": [
+"r24",
+0.0,
+54.947
+],
+"r25": [
+"r25",
+0.0,
+57.792
+],
+"sample|hf_beta": [
+"samples",
+0.0,
+8.571
+],
+"sample|hf_alpha": [
+"samples",
+8.721,
+10.235
+],
+"sample|hm_psi": [
+"samples",
+19.106,
+10.038
+],
+"minute|word": [
+"spell0",
+0.0,
+0.477
+],
+"minute|say": [
+"spell0",
+0.627,
+3.437
+],
+"grammar|word": [
+"spell0",
+4.213,
+0.602
+],
+"grammar|say": [
+"spell0",
+4.965,
+4.183
+],
+"excellent|word": [
+"spell0",
+9.298,
+0.802
+],
+"excellent|say": [
+"spell0",
+10.25,
+4.373
+],
+"parliament|word": [
+"spell0",
+14.773,
+0.759
+],
+"parliament|say": [
+"spell0",
+15.682,
+4.454
+],
+"catastrophe|word": [
+"spell0",
+20.286,
+1.112
+],
+"catastrophe|say": [
+"spell0",
+21.548,
+5.187
+],
+"correspondence|word": [
+"spell0",
+26.885,
+1.154
+],
+"correspondence|say": [
+"spell0",
+28.188,
+5.585
+],
+"minute|0": [
+"spell0",
+33.924,
+1.09
+],
+"minute|1": [
+"spell0",
+35.163,
+0.5
+],
+"grammar|0": [
+"spell0",
+35.814,
+0.319
+],
+"grammar|1": [
+"spell0",
+36.282,
+0.854
+],
+"excellent|0": [
+"spell0",
+37.286,
+0.326
+],
+"excellent|1": [
+"spell0",
+37.763,
+0.346
+],
+"excellent|2": [
+"spell0",
+38.259,
+0.536
+],
+"parliament|0": [
+"spell0",
+38.945,
+0.584
+],
+"parliament|1": [
+"spell0",
+39.679,
+0.287
+],
+"parliament|2": [
+"spell0",
+40.116,
+0.488
+],
+"catastrophe|0": [
+"spell0",
+40.754,
+0.239
+],
+"catastrophe|1": [
+"spell0",
+41.143,
+0.581
+],
+"catastrophe|2": [
+"spell0",
+41.874,
+0.293
+],
+"catastrophe|3": [
+"spell0",
+42.317,
+0.501
+],
+"correspondence|0": [
+"spell0",
+42.968,
+0.251
+],
+"correspondence|1": [
+"spell0",
+43.369,
+0.511
+],
+"correspondence|2": [
+"spell0",
+44.029,
+0.423
+],
+"correspondence|3": [
+"spell0",
+44.603,
+0.511
+],
+"castle|word": [
+"spell1",
+0.0,
+0.65
+],
+"castle|say": [
+"spell1",
+0.8,
+3.937
+],
+"surprise|word": [
+"spell1",
+4.888,
+0.932
+],
+"surprise|say": [
+"spell1",
+5.97,
+4.747
+],
+"swimming|word": [
+"spell1",
+10.867,
+0.657
+],
+"swimming|say": [
+"spell1",
+11.674,
+4.265
+],
+"exhibition|word": [
+"spell1",
+16.089,
+1.044
+],
+"exhibition|say": [
+"spell1",
+17.282,
+5.191
+],
+"thorough|word": [
+"spell1",
+22.624,
+0.52
+],
+"thorough|say": [
+"spell1",
+23.293,
+3.925
+],
+"opportunity|word": [
+"spell1",
+27.368,
+1.081
+],
+"castle|0": [
+"spell1",
+28.599,
+0.361
+],
+"castle|1": [
+"spell1",
+29.11,
+0.346
+],
+"surprise|0": [
+"spell1",
+29.606,
+0.31
+],
+"surprise|1": [
+"spell1",
+30.066,
+0.756
+],
+"swimming|0": [
+"spell1",
+30.972,
+0.624
+],
+"swimming|1": [
+"spell1",
+31.747,
+0.437
+],
+"exhibition|0": [
+"spell1",
+32.334,
+0.216
+],
+"exhibition|1": [
+"spell1",
+32.7,
+0.303
+],
+"exhibition|2": [
+"spell1",
+33.153,
+0.384
+],
+"exhibition|3": [
+"spell1",
+33.687,
+0.509
+],
+"thorough|0": [
+"spell1",
+34.346,
+0.379
+],
+"thorough|1": [
+"spell1",
+34.874,
+0.306
+],
+"opportunity|0": [
+"spell1",
+35.33,
+0.291
+],
+"opportunity|1": [
+"spell1",
+35.771,
+0.281
+],
+"opportunity|2": [
+"spell1",
+36.202,
+0.406
+],
+"opportunity|3": [
+"spell1",
+36.758,
+0.291
+],
+"opportunity|4": [
+"spell1",
+37.199,
+0.542
+],
+"answer|word": [
+"spell2",
+0.0,
+0.642
+],
+"answer|say": [
+"spell2",
+0.792,
+4.237
+],
+"argument|word": [
+"spell2",
+5.178,
+0.839
+],
+"argument|say": [
+"spell2",
+6.168,
+4.991
+],
+"balloon|word": [
+"spell2",
+11.309,
+0.742
+],
+"balloon|say": [
+"spell2",
+12.201,
+4.29
+],
+"souvenir|word": [
+"spell2",
+16.641,
+0.846
+],
+"souvenir|say": [
+"spell2",
+17.636,
+4.595
+],
+"maintenance|word": [
+"spell2",
+22.381,
+1.018
+],
+"maintenance|say": [
+"spell2",
+23.549,
+5.101
+],
+"answer|0": [
+"spell2",
+28.8,
+0.619
+],
+"answer|1": [
+"spell2",
+29.569,
+0.414
+],
+"argument|0": [
+"spell2",
+30.133,
+0.573
+],
+"argument|1": [
+"spell2",
+30.856,
+0.369
+],
+"argument|2": [
+"spell2",
+31.375,
+0.488
+],
+"balloon|0": [
+"spell2",
+32.013,
+0.293
+],
+"balloon|1": [
+"spell2",
+32.456,
+0.682
+],
+"souvenir|0": [
+"spell2",
+33.288,
+1.25
+],
+"souvenir|1": [
+"spell2",
+34.688,
+0.252
+],
+"souvenir|2": [
+"spell2",
+35.09,
+0.52
+],
+"maintenance|0": [
+"spell2",
+35.76,
+0.677
+],
+"maintenance|1": [
+"spell2",
+36.588,
+0.435
+],
+"maintenance|2": [
+"spell2",
+37.173,
+0.506
+],
+"calendar|word": [
+"spell3",
+0.0,
+0.721
+],
+"calendar|say": [
+"spell3",
+0.871,
+4.297
+],
+"disappoint|word": [
+"spell3",
+5.317,
+0.897
+],
+"disappoint|say": [
+"spell3",
+6.364,
+4.892
+],
+"rehearsal|word": [
+"spell3",
+11.406,
+0.878
+],
+"rehearsal|say": [
+"spell3",
+12.434,
+5.14
+],
+"camouflage|word": [
+"spell3",
+17.724,
+0.89
+],
+"camouflage|say": [
+"spell3",
+18.765,
+5.178
+],
+"possession|word": [
+"spell3",
+24.093,
+0.793
+],
+"possession|say": [
+"spell3",
+25.036,
+4.821
+],
+"calendar|0": [
+"spell3",
+30.007,
+0.541
+],
+"calendar|1": [
+"spell3",
+30.698,
+0.393
+],
+"calendar|2": [
+"spell3",
+31.241,
+0.379
+],
+"disappoint|0": [
+"spell3",
+31.771,
+0.449
+],
+"disappoint|1": [
+"spell3",
+32.37,
+0.258
+],
+"disappoint|2": [
+"spell3",
+32.779,
+0.619
+],
+"rehearsal|0": [
+"spell3",
+33.547,
+0.294
+],
+"rehearsal|1": [
+"spell3",
+33.991,
+0.327
+],
+"rehearsal|2": [
+"spell3",
+34.468,
+0.358
+],
+"camouflage|0": [
+"spell3",
+34.976,
+0.452
+],
+"camouflage|1": [
+"spell3",
+35.578,
+0.238
+],
+"camouflage|2": [
+"spell3",
+35.966,
+0.708
+],
+"possession|0": [
+"spell3",
+36.824,
+1.065
+],
+"possession|1": [
+"spell3",
+38.039,
+0.637
+],
+"possession|2": [
+"spell3",
+38.825,
+0.543
+],
+"w|Bose": [
+"words0",
+0.0,
+0.858
+],
+"w|India": [
+"words0",
+1.008,
+0.603
+],
+"w|Iyer": [
+"words0",
+1.761,
+0.582
+],
+"w|Leaves": [
+"words0",
+2.492,
+1.195
+],
+"w|Nobody": [
+"words0",
+3.837,
+0.705
+],
+"w|Scratched": [
+"words0",
+4.692,
+0.225
+],
+"w|Stranger": [
+"words0",
+5.066,
+0.788
+],
+"w|Then": [
+"words0",
+6.005,
+0.436
+],
+"w|When": [
+"words0",
+6.591,
+0.952
+],
+"w|above": [
+"words0",
+7.693,
+0.514
+],
+"w|alien": [
+"words0",
+8.357,
+0.662
+],
+"w|also": [
+"words0",
+9.169,
+0.625
+],
+"w|apart": [
+"words0",
+9.944,
+0.325
+],
+"w|arrived": [
+"words0",
+10.419,
+0.661
+],
+"w|away": [
+"words0",
+11.23,
+0.488
+],
+"w|badly": [
+"words0",
+11.868,
+0.597
+],
+"w|beak": [
+"words0",
+12.615,
+0.435
+],
+"w|began": [
+"words0",
+13.2,
+0.671
+],
+"w|bell": [
+"words0",
+14.021,
+0.404
+],
+"w|blinking": [
+"words0",
+14.575,
+0.712
+],
+"w|bones": [
+"words0",
+15.437,
+0.655
+],
+"w|brother": [
+"words0",
+16.242,
+0.538
+],
+"w|cells": [
+"words0",
+16.93,
+0.605
+],
+"w|children": [
+"words0",
+17.685,
+0.747
+],
+"w|cleaned": [
+"words0",
+18.582,
+0.485
+],
+"w|closed": [
+"words0",
+19.217,
+0.509
+],
+"w|colours": [
+"words0",
+19.876,
+0.482
+],
+"w|coughed": [
+"words0",
+20.508,
+0.297
+],
+"w|cracked": [
+"words0",
+20.955,
+0.423
+],
+"w|days": [
+"words0",
+21.528,
+0.539
+],
+"w|divided": [
+"words0",
+22.217,
+0.822
+],
+"w|down": [
+"words0",
+23.189,
+0.532
+],
+"w|each": [
+"words0",
+23.871,
+0.414
+],
+"w|eleven": [
+"words0",
+24.435,
+0.639
+],
+"w|evening": [
+"words0",
+25.224,
+1.057
+],
+"w|exactly": [
+"words0",
+26.431,
+0.309
+],
+"w|face": [
+"words0",
+26.89,
+0.357
+],
+"w|fifty": [
+"words0",
+27.396,
+0.487
+],
+"w|find": [
+"words0",
+28.034,
+0.47
+],
+"w|folded": [
+"words0",
+28.654,
+0.521
+],
+"w|fourth": [
+"words0",
+29.325,
+0.432
+],
+"w|frozen": [
+"words0",
+29.907,
+0.615
+],
+"w|gave": [
+"words0",
+30.672,
+0.535
+],
+"w|grandfather's": [
+"words0",
+31.357,
+0.576
+],
+"w|half": [
+"words0",
+32.082,
+0.676
+],
+"w|hatch": [
+"words0",
+32.908,
+0.377
+],
+"w|helps": [
+"words0",
+33.435,
+0.385
+],
+"w|hospital": [
+"words0",
+33.97,
+0.431
+],
+"w|independently": [
+"words0",
+34.551,
+1.213
+],
+"w|into": [
+"words0",
+35.914,
+0.614
+],
+"w|knew": [
+"words0",
+36.678,
+0.757
+],
+"w|large": [
+"words0",
+37.585,
+0.685
+],
+"w|learned": [
+"words0",
+38.42,
+0.584
+],
+"w|life": [
+"words0",
+39.154,
+0.472
+],
+"w|long": [
+"words0",
+39.776,
+0.553
+],
+"w|love": [
+"words0",
+40.479,
+0.434
+],
+"w|making": [
+"words0",
+41.063,
+0.328
+],
+"w|masters": [
+"words0",
+41.541,
+0.298
+],
+"w|might": [
+"words0",
+41.989,
+1.261
+],
+"w|morning": [
+"words0",
+43.4,
+0.618
+],
+"w|nearly": [
+"words0",
+44.169,
+0.908
+],
+"w|newspaper": [
+"words0",
+45.227,
+0.884
+],
+"w|note": [
+"words0",
+46.261,
+0.989
+],
+"w|octopus": [
+"words0",
+47.4,
+0.531
+],
+"w|only": [
+"words0",
+48.08,
+0.548
+],
+"w|over": [
+"words0",
+48.779,
+0.408
+],
+"w|parcel": [
+"words0",
+49.337,
+0.535
+],
+"w|patients": [
+"words0",
+50.022,
+0.584
+],
+"w|plant": [
+"words0",
+50.756,
+0.466
+],
+"w|polished": [
+"words0",
+51.372,
+0.475
+],
+"w|quarter": [
+"words0",
+51.996,
+0.227
+],
+"w|rained": [
+"words0",
+52.373,
+0.657
+],
+"w|reading": [
+"words0",
+53.18,
+0.664
+],
+"w|repairing": [
+"words0",
+53.994,
+0.52
+],
+"w|roots": [
+"words0",
+54.664,
+0.417
+],
+"w|said": [
+"words0",
+55.231,
+0.512
+],
+"w|saved": [
+"words0",
+55.893,
+0.529
+],
+"w|scarf": [
+"words0",
+56.572,
+0.484
+],
+"w|seen": [
+"words0",
+57.206,
+0.578
+],
+"w|shed": [
+"words0",
+57.934,
+1.045
+],
+"w|shop": [
+"words0",
+59.129,
+0.382
+],
+"w|shout": [
+"words0",
+59.661,
+0.522
+],
+"w|simply": [
+"words0",
+60.333,
+0.671
+],
+"w|slip": [
+"words0",
+61.155,
+0.385
+],
+"w|solve": [
+"words0",
+61.69,
+0.484
+],
+"w|southern": [
+"words0",
+62.324,
+0.597
+],
+"w|springs": [
+"words0",
+63.071,
+0.585
+],
+"w|stay": [
+"words0",
+63.806,
+1.005
+],
+"w|stood": [
+"words0",
+64.962,
+0.347
+],
+"w|stream": [
+"words0",
+65.459,
+0.581
+],
+"w|sunlight": [
+"words0",
+66.19,
+0.696
+],
+"w|tanks": [
+"words0",
+67.036,
+0.538
+],
+"w|than": [
+"words0",
+67.724,
+0.423
+],
+"w|them": [
+"words0",
+68.297,
+0.453
+],
+"w|they": [
+"words0",
+68.9,
+0.272
+],
+"w|three": [
+"words0",
+69.322,
+0.451
+],
+"w|thumped": [
+"words0",
+69.923,
+0.466
+],
+"w|times": [
+"words0",
+70.539,
+0.53
+],
+"w|told": [
+"words0",
+71.22,
+0.406
+],
+"w|trade": [
+"words0",
+71.776,
+0.401
+],
+"w|tucked": [
+"words0",
+72.327,
+0.265
+],
+"w|under": [
+"words0",
+72.741,
+0.518
+],
+"w|usually": [
+"words0",
+73.409,
+0.752
+],
+"w|walked": [
+"words0",
+74.311,
+1.222
+],
+"w|water": [
+"words0",
+75.683,
+0.288
+],
+"w|went": [
+"words0",
+76.121,
+0.502
+],
+"w|which": [
+"words0",
+76.773,
+0.232
+],
+"w|wire": [
+"words0",
+77.155,
+0.519
+],
+"w|worked": [
+"words0",
+77.825,
+0.326
+],
+"w|year": [
+"words0",
+78.301,
+0.414
+],
+"w|Bose's": [
+"words1",
+0.0,
+0.363
+],
+"w|Inside": [
+"words1",
+0.513,
+0.785
+],
+"w|Iyer's": [
+"words1",
+1.448,
+0.925
+],
+"w|More": [
+"words1",
+2.523,
+1.169
+],
+"w|Only": [
+"words1",
+3.843,
+0.57
+],
+"w|Sharmas'": [
+"words1",
+4.562,
+0.791
+],
+"w|Tamil": [
+"words1",
+5.503,
+0.572
+],
+"w|They": [
+"words1",
+6.225,
+0.272
+],
+"w|Yellow": [
+"words1",
+6.647,
+0.554
+],
+"w|address": [
+"words1",
+7.351,
+0.738
+],
+"w|allows": [
+"words1",
+8.239,
+0.757
+],
+"w|although": [
+"words1",
+9.146,
+0.589
+],
+"w|aquariums": [
+"words1",
+9.885,
+1.003
+],
+"w|asked": [
+"words1",
+11.038,
+0.469
+],
+"w|babies": [
+"words1",
+11.656,
+0.656
+],
+"w|basket": [
+"words1",
+12.462,
+0.223
+],
+"w|because": [
+"words1",
+12.835,
+0.449
+],
+"w|begged": [
+"words1",
+13.434,
+1.135
+],
+"w|belonged": [
+"words1",
+14.719,
+0.569
+],
+"w|blood": [
+"words1",
+15.437,
+0.395
+],
+"w|brain": [
+"words1",
+15.982,
+0.962
+],
+"w|bushes": [
+"words1",
+17.094,
+0.489
+],
+"w|chance": [
+"words1",
+17.733,
+0.458
+],
+"w|chlorophyll": [
+"words1",
+18.34,
+0.285
+],
+"w|cleared": [
+"words1",
+18.775,
+0.461
+],
+"w|coaxed": [
+"words1",
+19.386,
+0.446
+],
+"w|column": [
+"words1",
+19.983,
+0.476
+],
+"w|could": [
+"words1",
+20.609,
+0.331
+],
+"w|crackled": [
+"words1",
+21.09,
+0.643
+],
+"w|dented": [
+"words1",
+21.884,
+0.55
+],
+"w|does": [
+"words1",
+22.584,
+0.511
+],
+"w|drew": [
+"words1",
+23.245,
+0.384
+],
+"w|eggs": [
+"words1",
+23.778,
+0.568
+],
+"w|else": [
+"words1",
+24.496,
+0.496
+],
+"w|every": [
+"words1",
+25.143,
+0.621
+],
+"w|expected": [
+"words1",
+25.914,
+0.301
+],
+"w|faded": [
+"words1",
+26.365,
+0.474
+],
+"w|figure": [
+"words1",
+26.989,
+0.383
+],
+"w|first": [
+"words1",
+27.522,
+0.398
+],
+"w|food": [
+"words1",
+28.069,
+0.415
+],
+"w|free": [
+"words1",
+28.634,
+0.4
+],
+"w|fruit": [
+"words1",
+29.183,
+0.378
+],
+"w|gently": [
+"words1",
+29.711,
+0.716
+],
+"w|green": [
+"words1",
+30.577,
+0.599
+],
+"w|hand": [
+"words1",
+31.326,
+0.497
+],
+"w|have": [
+"words1",
+31.973,
+0.428
+],
+"w|hide": [
+"words1",
+32.551,
+1.087
+],
+"w|house": [
+"words1",
+33.788,
+0.818
+],
+"w|inside": [
+"words1",
+34.756,
+0.785
+],
+"w|invent": [
+"words1",
+35.691,
+0.691
+],
+"w|knitted": [
+"words1",
+36.531,
+0.521
+],
+"w|last": [
+"words1",
+37.203,
+1.09
+],
+"w|leaves": [
+"words1",
+38.442,
+1.195
+],
+"w|lights": [
+"words1",
+39.787,
+0.467
+],
+"w|look": [
+"words1",
+40.404,
+1.176
+],
+"w|loved": [
+"words1",
+41.731,
+0.456
+],
+"w|mango": [
+"words1",
+42.337,
+0.666
+],
+"w|mazes": [
+"words1",
+43.153,
+0.72
+],
+"w|mild": [
+"words1",
+44.023,
+0.704
+],
+"w|much": [
+"words1",
+44.877,
+0.207
+],
+"w|neatly": [
+"words1",
+45.234,
+0.343
+],
+"w|next": [
+"words1",
+45.727,
+0.226
+],
+"w|nurse": [
+"words1",
+46.104,
+0.58
+],
+"w|octopuses": [
+"words1",
+46.834,
+1.011
+],
+"w|opened": [
+"words1",
+47.995,
+0.511
+],
+"w|paid": [
+"words1",
+48.656,
+0.31
+],
+"w|parents": [
+"words1",
+49.116,
+0.566
+],
+"w|phones": [
+"words1",
+49.833,
+0.543
+],
+"w|play": [
+"words1",
+50.526,
+0.391
+],
+"w|precious": [
+"words1",
+51.066,
+0.664
+],
+"w|question": [
+"words1",
+51.88,
+0.367
+],
+"w|rang": [
+"words1",
+52.397,
+0.548
+],
+"w|reason": [
+"words1",
+53.096,
+0.615
+],
+"w|residents'": [
+"words1",
+53.861,
+0.767
+],
+"w|rose": [
+"words1",
+54.779,
+0.568
+],
+"w|sailed": [
+"words1",
+55.497,
+0.614
+],
+"w|saving": [
+"words1",
+56.261,
+0.62
+],
+"w|scooter": [
+"words1",
+57.031,
+0.53
+],
+"w|seldom": [
+"words1",
+57.711,
+0.682
+],
+"w|sheet": [
+"words1",
+58.543,
+0.923
+],
+"w|shops": [
+"words1",
+59.615,
+1.334
+],
+"w|sign": [
+"words1",
+61.099,
+0.596
+],
+"w|since": [
+"words1",
+61.845,
+0.481
+],
+"w|slowly": [
+"words1",
+62.477,
+0.67
+],
+"w|some": [
+"words1",
+63.296,
+0.969
+],
+"w|species": [
+"words1",
+64.415,
+0.753
+],
+"w|squeeze": [
+"words1",
+65.318,
+0.682
+],
+"w|steadily": [
+"words1",
+66.15,
+0.72
+],
+"w|stop": [
+"words1",
+67.02,
+0.361
+],
+"w|studied": [
+"words1",
+67.531,
+0.629
+],
+"w|survive": [
+"words1",
+68.31,
+0.667
+],
+"w|taste": [
+"words1",
+69.127,
+0.418
+],
+"w|thank": [
+"words1",
+69.695,
+0.432
+],
+"w|themselves": [
+"words1",
+70.277,
+0.875
+],
+"w|things": [
+"words1",
+71.301,
+0.627
+],
+"w|throat": [
+"words1",
+72.078,
+0.452
+],
+"w|ticket": [
+"words1",
+72.68,
+0.446
+],
+"w|timid": [
+"words1",
+73.276,
+0.485
+],
+"w|torch": [
+"words1",
+73.912,
+0.434
+],
+"w|tree": [
+"words1",
+74.496,
+0.344
+],
+"w|turned": [
+"words1",
+74.989,
+0.537
+],
+"w|unrolled": [
+"words1",
+75.676,
+0.778
+],
+"w|very": [
+"words1",
+76.605,
+0.588
+],
+"w|wall": [
+"words1",
+77.343,
+1.051
+],
+"w|week": [
+"words1",
+78.544,
+1.253
+],
+"w|were": [
+"words1",
+79.947,
+0.888
+],
+"w|whispered": [
+"words1",
+80.985,
+0.262
+],
+"w|with": [
+"words1",
+81.397,
+0.393
+],
+"w|wrapped": [
+"words1",
+81.939,
+0.391
+],
+"w|years": [
+"words1",
+82.481,
+0.573
+],
+"w|Father": [
+"words2",
+0.0,
+0.54
+],
+"w|Instead": [
+"words2",
+0.69,
+0.724
+],
+"w|Kabir": [
+"words2",
+1.564,
+0.639
+],
+"w|Most": [
+"words2",
+2.353,
+1.366
+],
+"w|People": [
+"words2",
+3.869,
+0.535
+],
+"w|Small": [
+"words2",
+4.553,
+0.597
+],
+"w|That": [
+"words2",
+5.3,
+0.331
+],
+"w|This": [
+"words2",
+5.782,
+0.406
+],
+"w|Zubin": [
+"words2",
+6.338,
+0.841
+],
+"w|after": [
+"words2",
+7.329,
+0.224
+],
+"w|almost": [
+"words2",
+7.703,
+0.613
+],
+"w|angry": [
+"words2",
+8.466,
+0.526
+],
+"w|arms": [
+"words2",
+9.141,
+0.651
+],
+"w|asleep": [
+"words2",
+9.943,
+0.601
+],
+"w|back": [
+"words2",
+10.693,
+0.32
+],
+"w|batteries": [
+"words2",
+11.163,
+0.832
+],
+"w|bedsheet": [
+"words2",
+12.145,
+0.304
+],
+"w|begin": [
+"words2",
+12.599,
+0.36
+],
+"w|beside": [
+"words2",
+13.109,
+1.076
+],
+"w|blue": [
+"words2",
+14.335,
+0.322
+],
+"w|branches": [
+"words2",
+14.806,
+0.788
+],
+"w|camping": [
+"words2",
+15.744,
+0.63
+],
+"w|changing": [
+"words2",
+16.524,
+0.784
+],
+"w|cinema": [
+"words2",
+17.458,
+0.601
+],
+"w|climbed": [
+"words2",
+18.209,
+0.541
+],
+"w|cold": [
+"words2",
+18.9,
+0.43
+],
+"w|coral": [
+"words2",
+19.48,
+0.461
+],
+"w|counted": [
+"words2",
+20.091,
+0.571
+],
+"w|dark": [
+"words2",
+20.812,
+0.356
+],
+"w|design": [
+"words2",
+21.318,
+0.733
+],
+"w|door": [
+"words2",
+22.201,
+0.34
+],
+"w|drop": [
+"words2",
+22.691,
+0.311
+],
+"w|eight": [
+"words2",
+23.152,
+0.967
+],
+"w|energy": [
+"words2",
+24.27,
+0.709
+],
+"w|everyone": [
+"words2",
+25.129,
+0.344
+],
+"w|explained": [
+"words2",
+25.622,
+0.485
+],
+"w|fades": [
+"words2",
+26.257,
+0.48
+],
+"w|film": [
+"words2",
+26.887,
+0.362
+],
+"w|fists": [
+"words2",
+27.399,
+0.263
+],
+"w|found": [
+"words2",
+27.812,
+0.532
+],
+"w|fresh": [
+"words2",
+28.493,
+0.481
+],
+"w|full": [
+"words2",
+29.124,
+0.407
+],
+"w|girl": [
+"words2",
+29.681,
+0.543
+],
+"w|grow": [
+"words2",
+30.374,
+0.346
+],
+"w|handed": [
+"words2",
+30.87,
+0.606
+],
+"w|heap": [
+"words2",
+31.626,
+0.416
+],
+"w|home": [
+"words2",
+32.193,
+0.479
+],
+"w|however": [
+"words2",
+32.821,
+0.937
+],
+"w|instead": [
+"words2",
+33.908,
+0.724
+],
+"w|jars": [
+"words2",
+34.782,
+0.645
+],
+"w|label": [
+"words2",
+35.577,
+0.542
+],
+"w|later": [
+"words2",
+36.269,
+0.572
+],
+"w|less": [
+"words2",
+36.991,
+0.53
+],
+"w|like": [
+"words2",
+37.671,
+0.961
+],
+"w|looking": [
+"words2",
+38.782,
+0.351
+],
+"w|made": [
+"words2",
+39.282,
+0.853
+],
+"w|mangoes": [
+"words2",
+40.286,
+0.889
+],
+"w|meeting": [
+"words2",
+41.324,
+0.322
+],
+"w|moment": [
+"words2",
+41.796,
+0.598
+],
+"w|must": [
+"words2",
+42.544,
+0.999
+],
+"w|nerve": [
+"words2",
+43.693,
+0.462
+],
+"w|night": [
+"words2",
+44.305,
+1.31
+],
+"w|o'clock": [
+"words2",
+45.765,
+0.326
+],
+"w|offered": [
+"words2",
+46.241,
+0.505
+],
+"w|orange": [
+"words2",
+46.896,
+0.662
+],
+"w|pairs": [
+"words2",
+47.708,
+0.561
+],
+"w|parked": [
+"words2",
+48.419,
+0.347
+],
+"w|placed": [
+"words2",
+48.916,
+0.534
+],
+"w|pocket": [
+"words2",
+49.601,
+0.235
+],
+"w|price": [
+"words2",
+49.985,
+0.571
+],
+"w|quietly": [
+"words2",
+50.706,
+0.816
+],
+"w|rather": [
+"words2",
+51.672,
+0.601
+],
+"w|refused": [
+"words2",
+52.422,
+0.259
+],
+"w|returned": [
+"words2",
+52.832,
+0.42
+],
+"w|running": [
+"words2",
+53.402,
+0.222
+],
+"w|same": [
+"words2",
+53.774,
+1.365
+],
+"w|scarcely": [
+"words2",
+55.289,
+0.777
+],
+"w|season": [
+"words2",
+56.217,
+0.631
+],
+"w|sell": [
+"words2",
+56.998,
+1.009
+],
+"w|shivering": [
+"words2",
+58.157,
+0.755
+],
+"w|short-lived": [
+"words2",
+59.061,
+0.312
+],
+"w|signed": [
+"words2",
+59.523,
+0.338
+],
+"w|size": [
+"words2",
+60.012,
+1.092
+],
+"w|small": [
+"words2",
+61.254,
+0.525
+],
+"w|something": [
+"words2",
+61.929,
+0.707
+],
+"w|spent": [
+"words2",
+62.787,
+0.439
+],
+"w|stairs": [
+"words2",
+63.376,
+0.638
+],
+"w|sticks": [
+"words2",
+64.164,
+0.357
+],
+"w|stopped": [
+"words2",
+64.672,
+0.337
+],
+"w|substance": [
+"words2",
+65.158,
+0.735
+],
+"w|table": [
+"words2",
+66.043,
+0.887
+],
+"w|telescope": [
+"words2",
+67.081,
+0.273
+],
+"w|that": [
+"words2",
+67.504,
+0.331
+],
+"w|then": [
+"words2",
+67.985,
+0.436
+],
+"w|thinks": [
+"words2",
+68.571,
+0.596
+],
+"w|through": [
+"words2",
+69.317,
+0.447
+],
+"w|ticking": [
+"words2",
+69.914,
+0.487
+],
+"w|tiny": [
+"words2",
+70.551,
+0.473
+],
+"w|tore": [
+"words2",
+71.174,
+0.294
+],
+"w|trees": [
+"words2",
+71.618,
+0.516
+],
+"w|twelve": [
+"words2",
+72.284,
+0.519
+],
+"w|unscrew": [
+"words2",
+72.953,
+0.752
+],
+"w|voices": [
+"words2",
+73.856,
+0.759
+],
+"w|wanted": [
+"words2",
+74.765,
+0.609
+],
+"w|weeks": [
+"words2",
+75.525,
+0.26
+],
+"w|where": [
+"words2",
+75.934,
+0.427
+],
+"w|wider": [
+"words2",
+76.511,
+0.602
+],
+"w|without": [
+"words2",
+77.263,
+0.659
+],
+"w|wrists": [
+"words2",
+78.073,
+0.383
+],
+"w|young": [
+"words2",
+78.606,
+0.52
+],
+"w|Fireflies": [
+"words3",
+0.0,
+0.396
+],
+"w|Ishaan": [
+"words3",
+0.546,
+0.441
+],
+"w|Lately": [
+"words3",
+1.137,
+0.896
+],
+"w|Nair": [
+"words3",
+2.182,
+0.691
+],
+"w|Pinto": [
+"words3",
+3.023,
+0.59
+],
+"w|Some": [
+"words3",
+3.763,
+0.969
+],
+"w|Their": [
+"words3",
+4.882,
+0.352
+],
+"w|Three": [
+"words3",
+5.384,
+0.451
+],
+"w|about": [
+"words3",
+5.985,
+0.555
+],
+"w|afternoon": [
+"words3",
+6.69,
+0.232
+],
+"w|already": [
+"words3",
+7.072,
+1.084
+],
+"w|answer": [
+"words3",
+8.305,
+0.6
+],
+"w|around": [
+"words3",
+9.055,
+0.669
+],
+"w|autumn": [
+"words3",
+9.874,
+0.237
+],
+"w|backs": [
+"words3",
+10.261,
+0.524
+],
+"w|battery": [
+"words3",
+10.935,
+0.736
+],
+"w|been": [
+"words3",
+11.822,
+0.486
+],
+"w|behind": [
+"words3",
+12.458,
+0.696
+],
+"w|blend": [
+"words3",
+13.304,
+0.544
+],
+"w|boat": [
+"words3",
+13.998,
+1.016
+],
+"w|broken": [
+"words3",
+15.164,
+0.666
+],
+"w|carried": [
+"words3",
+15.981,
+0.522
+],
+"w|chart": [
+"words3",
+16.653,
+0.452
+],
+"w|class": [
+"words3",
+17.255,
+0.576
+],
+"w|clocks": [
+"words3",
+17.981,
+0.594
+],
+"w|colour": [
+"words3",
+18.725,
+0.42
+],
+"w|cost": [
+"words3",
+19.295,
+0.425
+],
+"w|counter": [
+"words3",
+19.87,
+0.642
+],
+"w|date": [
+"words3",
+20.662,
+0.299
+],
+"w|disguise": [
+"words3",
+21.111,
+0.849
+],
+"w|doorbell": [
+"words3",
+22.11,
+0.581
+],
+"w|during": [
+"words3",
+22.841,
+0.552
+],
+"w|electricity": [
+"words3",
+23.543,
+0.311
+],
+"w|even": [
+"words3",
+24.004,
+0.652
+],
+"w|everything": [
+"words3",
+24.806,
+0.548
+],
+"w|explore": [
+"words3",
+25.503,
+1.506
+],
+"w|fell": [
+"words3",
+27.159,
+0.277
+],
+"w|finally": [
+"words3",
+27.586,
+0.559
+],
+"w|floor": [
+"words3",
+28.295,
+0.338
+],
+"w|four": [
+"words3",
+28.783,
+0.29
+],
+"w|from": [
+"words3",
+29.223,
+0.353
+],
+"w|garden": [
+"words3",
+29.726,
+0.657
+],
+"w|glanced": [
+"words3",
+30.533,
+0.6
+],
+"w|gruffly": [
+"words3",
+31.283,
+0.708
+],
+"w|hard": [
+"words3",
+32.141,
+0.49
+],
+"w|hearts": [
+"words3",
+32.782,
+0.285
+],
+"w|horrified": [
+"words3",
+33.217,
+0.749
+],
+"w|husband": [
+"words3",
+34.116,
+0.703
+],
+"w|intelligence": [
+"words3",
+34.969,
+1.045
+],
+"w|kitten": [
+"words3",
+36.164,
+0.573
+],
+"w|lane": [
+"words3",
+36.887,
+0.537
+],
+"w|learn": [
+"words3",
+37.574,
+0.527
+],
+"w|letters": [
+"words3",
+38.251,
+0.664
+],
+"w|little": [
+"words3",
+39.065,
+0.578
+],
+"w|lose": [
+"words3",
+39.793,
+1.384
+],
+"w|make": [
+"words3",
+41.327,
+1.263
+],
+"w|many": [
+"words3",
+42.74,
+1.311
+],
+"w|mend": [
+"words3",
+44.201,
+0.872
+],
+"w|months": [
+"words3",
+45.223,
+0.518
+],
+"w|name": [
+"words3",
+45.891,
+0.559
+],
+"w|newborn": [
+"words3",
+46.6,
+1.278
+],
+"w|nine": [
+"words3",
+48.029,
+0.532
+],
+"w|occasion": [
+"words3",
+48.71,
+0.239
+],
+"w|often": [
+"words3",
+49.099,
+0.277
+],
+"w|other": [
+"words3",
+49.527,
+0.44
+],
+"w|paper": [
+"words3",
+50.116,
+0.528
+],
+"w|past": [
+"words3",
+50.794,
+0.444
+],
+"w|places": [
+"words3",
+51.388,
+0.643
+],
+"w|pointed": [
+"words3",
+52.18,
+0.691
+],
+"w|purse": [
+"words3",
+53.021,
+0.468
+],
+"w|radio": [
+"words3",
+53.639,
+0.655
+],
+"w|read": [
+"words3",
+54.444,
+0.549
+],
+"w|remarkable": [
+"words3",
+55.143,
+0.899
+],
+"w|rock": [
+"words3",
+56.192,
+0.347
+],
+"w|rusty": [
+"words3",
+56.689,
+0.309
+],
+"w|save": [
+"words3",
+57.148,
+0.493
+],
+"w|scared": [
+"words3",
+57.791,
+0.622
+],
+"w|second": [
+"words3",
+58.563,
+0.696
+],
+"w|shade": [
+"words3",
+59.409,
+1.143
+],
+"w|shoebox": [
+"words3",
+60.702,
+0.622
+],
+"w|shorter": [
+"words3",
+61.474,
+0.299
+],
+"w|silent": [
+"words3",
+61.923,
+0.73
+],
+"w|slept": [
+"words3",
+62.804,
+0.433
+],
+"w|socks": [
+"words3",
+63.387,
+0.633
+],
+"w|song": [
+"words3",
+64.17,
+0.535
+],
+"w|spoke": [
+"words3",
+64.855,
+0.261
+],
+"w|stall": [
+"words3",
+65.265,
+0.591
+],
+"w|still": [
+"words3",
+66.006,
+0.342
+],
+"w|strangers": [
+"words3",
+66.498,
+0.746
+],
+"w|summer": [
+"words3",
+67.393,
+0.45
+],
+"w|taking": [
+"words3",
+67.994,
+0.214
+],
+"w|tent": [
+"words3",
+68.357,
+0.658
+],
+"w|their": [
+"words3",
+69.165,
+0.352
+],
+"w|there": [
+"words3",
+69.667,
+0.426
+],
+"w|this": [
+"words3",
+70.243,
+0.406
+],
+"w|throw": [
+"words3",
+70.799,
+0.448
+],
+"w|time": [
+"words3",
+71.397,
+0.429
+],
+"w|together": [
+"words3",
+71.976,
+0.524
+],
+"w|touch": [
+"words3",
+72.651,
+0.375
+],
+"w|tremble": [
+"words3",
+73.175,
+0.541
+],
+"w|twice": [
+"words3",
+73.866,
+0.547
+],
+"w|until": [
+"words3",
+74.563,
+0.382
+],
+"w|volume": [
+"words3",
+75.095,
+0.715
+],
+"w|watch": [
+"words3",
+75.961,
+0.216
+],
+"w|well": [
+"words3",
+76.327,
+1.196
+],
+"w|whether": [
+"words3",
+77.674,
+0.51
+],
+"w|winters": [
+"words3",
+78.333,
+0.692
+],
+"w|woollen": [
+"words3",
+79.175,
+0.507
+],
+"w|written": [
+"words3",
+79.832,
+0.651
+]
+},
+"lesson": [
+"sing, sang, sung.",
+"ring, rang, rung.",
+"drink, drank, drunk.",
+"begin, began, begun.",
+"eat, ate, eaten.",
+"write, wrote, written.",
+"break, broke, broken.",
+"take, took, taken.",
+"give, gave, given.",
+"choose, chose, chosen.",
+"know, knew, known.",
+"The monkey ate the banana.",
+"The banana was eaten by the monkey."
+]
+}

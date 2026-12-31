@@ -171,8 +171,11 @@
     const friend = document.getElementById('chFriend').value;
     btn.disabled = true;
     try {
-      const content = await QA.fetchJSON(`/content/${game}.json`);
-      const pool = content.items.filter(q => !q.retired && q.lvl <= 2);
+      const [v2, old, d] = await Promise.all([QA.fetchJSON(`/content/${game}-v2.json`), QA.fetchJSON(`/content/${game}.json`), QA.progressFor(K.uid).then(r => (r.find(x => x.game === game) || {}).data, () => null)]);
+      const seen = QA.seenIn(d);
+      // questions this child has not met in practice; only if those run out, the first set
+      let pool = QA.challengeItems(game, v2).filter(q => q.lvl <= 2 && !seen.has(q.id.slice(3)));
+      if (pool.length < 8) pool = pool.concat(old.items.filter(q => !q.retired && q.lvl === 1));
       for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
       const items = pool.slice(0, 8).map(q => q.id);
       const id = await QA.createChallenge(friend, game, items);

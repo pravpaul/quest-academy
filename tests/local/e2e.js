@@ -27,16 +27,18 @@ async function kidLogin(p, user, pw) {
   await p.fill('input[name=u]', user); await p.fill('input[name=p]', pw); await p.click('button[type=submit]');
   await p.waitForSelector('#challenges', { timeout: 15000 });
 }
+// Ratio Rush keeps a question open after a wrong try until she asks for the answer.
+async function askAnswer(p) { await sleep(100); if (!(await p.$('#next')) && await p.$('#reveal')) await p.click('#reveal'); }
 async function playRound(p, max = 40) {
   for (let i = 0; i < max; i++) {
     await sleep(150);
     if (await p.$('#next')) { await p.click('#next'); continue; }
     if (!(await p.$('#qa'))) return i;
-    if (await p.$('.opt:not([disabled])')) { await p.click('.opt >> nth=1'); continue; }
+    if (await p.$('.opt:not([disabled])')) { await p.click('.opt >> nth=1'); await askAnswer(p); continue; }
     if (await p.$('.part:not([disabled])')) { await p.click('.part >> nth=0'); continue; }
     if (await p.$('#wb .w')) { while (await p.$('#wb .w')) await p.click('#wb .w >> nth=0'); await p.click('#check'); continue; }
     if (await p.$('#sp')) { await p.fill('#sp', 'word'); await p.click('#check'); continue; }
-    if (await p.$('.pad button[data-k="1"]:not([disabled])')) { await p.click('.pad button[data-k="1"]'); await p.click('#check'); await sleep(100); if (!(await p.$('#next'))) { await p.click('.pad button[data-k="clr"]'); await p.click('.pad button[data-k="7"]'); await p.click('#check'); } continue; }
+    if (await p.$('.pad button[data-k="1"]:not([disabled])')) { await p.click('.pad button[data-k="1"]'); await p.click('#check'); await sleep(100); if (!(await p.$('#next'))) { await p.click('.pad button[data-k="clr"]'); await p.click('.pad button[data-k="7"]'); await p.click('#check'); await askAnswer(p); } continue; }
   }
   return max;
 }
